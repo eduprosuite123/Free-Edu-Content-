@@ -467,5 +467,12 @@
     "platform": "Instagram",
     "type": "Reel",
     "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-11-28T22:35:32.685569+00:00",
+    "slot_id": "pinterest_static_1",
+    "platform": "Pinterest",
+    "type": "Static Pin 2:3",
+    "mode": "live"
   }
 ]
