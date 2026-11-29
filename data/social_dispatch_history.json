@@ -488,5 +488,12 @@
     "platform": "YouTube",
     "type": "Shorts",
     "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-11-29T00:10:05.818415+00:00",
+    "slot_id": "pinterest_static_2",
+    "platform": "Pinterest",
+    "type": "Static Pin 2:3",
+    "mode": "live"
   }
 ]
