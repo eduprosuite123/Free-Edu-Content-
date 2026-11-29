@@ -1,19 +1,19 @@
 {
-  "title": "The Golden Gate Math: Hyperbolic Cosine Catenary \ud83c\udfa7",
-  "short_title": "The Hanging Catenary y = cosh(x) #Shorts",
+  "title": "Maria Agnesi's Geometric Bell: Witch of Agnesi \ud83c\udfa7",
+  "short_title": "Witch of Agnesi Curve Sound #Shorts",
   "file": "/home/runner/work/Free-Edu-Content-/Free-Edu-Content-/output/acoustic_math_short.mp4",
   "video_path": "/home/runner/work/Free-Edu-Content-/Free-Edu-Content-/output/acoustic_math_short.mp4",
-  "description": "WHY BRIDGES DON'T COLLAPSE: - The Hanging Chain Catenary\nCalculus of Variations: Minimum Potential\n\nIn calculus, taking the derivative of y = x^x yields y' = x^x(1 + ln(x)). Setting y' = 0 reveals an unexpected local minimum at x = 1/e \u2248 0.368, y \u2248 0.692.\n\nUsing Desmos audio sonification, vertical Y values map directly to audio frequency pitch. As x glides from 0 to 3.2, you can distinctly hear the pitch dip to its lowest point at x = 1/e before rocketing exponentially into high frequencies!\n\n\ud83c\udfa7 Full 10-Equation Masterclass (Watch Here):\nhttps://youtu.be/eUna7yEAdYc\n\nDownload Formula Sheets & Interactive Desmos Tools:\nhttps://eduprosuite.pro/\n\n#Shorts #Calculus #Mathematics #APCalculus #Desmos #AcousticMath #Science #STEM #AudioTrace",
+  "description": "THE HISTORIC 1748 BELL: - The Witch of Agnesi (Versiera)\nMaria Gaetana Agnesi (1748 Classic)\n\nIn calculus, taking the derivative of y = x^x yields y' = x^x(1 + ln(x)). Setting y' = 0 reveals an unexpected local minimum at x = 1/e \u2248 0.368, y \u2248 0.692.\n\nUsing Desmos audio sonification, vertical Y values map directly to audio frequency pitch. As x glides from 0 to 3.2, you can distinctly hear the pitch dip to its lowest point at x = 1/e before rocketing exponentially into high frequencies!\n\n\ud83c\udfa7 Full 10-Equation Masterclass (Watch Here):\nhttps://youtu.be/eUna7yEAdYc\n\nDownload Formula Sheets & Interactive Desmos Tools:\nhttps://eduprosuite.pro/\n\n#Shorts #Calculus #Mathematics #APCalculus #Desmos #AcousticMath #Science #STEM #AudioTrace",
   "tags": [
-    "catenary curve",
-    "hyperbolic functions",
-    "calculus of variations",
-    "bridge engineering",
+    "witch of agnesi",
+    "history of math",
+    "calculus curves",
+    "desmos sound",
     "shorts",
     "Shorts",
     "Acoustic Math",
     "STEM",
     "Calculus"
   ],
-  "duration": 40.89
+  "duration": 41.045986
 }
