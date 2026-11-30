@@ -1,19 +1,19 @@
 {
-  "title": "Fourier Pulse Train: The Dirichlet Kernel \ud83c\udfa7",
-  "short_title": "Dirichlet Fourier Kernel #Shorts",
+  "title": "The Optical Diffraction Chirp: Fresnel Wave \ud83c\udfa7",
+  "short_title": "Fresnel Diffraction Wave #Shorts",
   "file": "/home/runner/work/Free-Edu-Content-/Free-Edu-Content-/output/acoustic_math_short.mp4",
   "video_path": "/home/runner/work/Free-Edu-Content-/Free-Edu-Content-/output/acoustic_math_short.mp4",
-  "description": "HOW SOUND BREAKS DOWN: - The Dirichlet Fourier Kernel\nTrigonometric Polynomial Summation\n\nIn calculus, taking the derivative of y = x^x yields y' = x^x(1 + ln(x)). Setting y' = 0 reveals an unexpected local minimum at x = 1/e \u2248 0.368, y \u2248 0.692.\n\nUsing Desmos audio sonification, vertical Y values map directly to audio frequency pitch. As x glides from 0 to 3.2, you can distinctly hear the pitch dip to its lowest point at x = 1/e before rocketing exponentially into high frequencies!\n\n\ud83c\udfa7 Full 10-Equation Masterclass (Watch Here):\nhttps://youtu.be/eUna7yEAdYc\n\nDownload Formula Sheets & Interactive Desmos Tools:\nhttps://eduprosuite.pro/\n\n#Shorts #Calculus #Mathematics #APCalculus #Desmos #AcousticMath #Science #STEM #AudioTrace",
+  "description": "WHEN LIGHT BENDS: - Fresnel Cubic Phase Integral\nQuadratic Acceleration of Zero Crossings\n\nIn calculus, taking the derivative of y = x^x yields y' = x^x(1 + ln(x)). Setting y' = 0 reveals an unexpected local minimum at x = 1/e \u2248 0.368, y \u2248 0.692.\n\nUsing Desmos audio sonification, vertical Y values map directly to audio frequency pitch. As x glides from 0 to 3.2, you can distinctly hear the pitch dip to its lowest point at x = 1/e before rocketing exponentially into high frequencies!\n\n\ud83c\udfa7 Full 10-Equation Masterclass (Watch Here):\nhttps://youtu.be/eUna7yEAdYc\n\nDownload Formula Sheets & Interactive Desmos Tools:\nhttps://eduprosuite.pro/\n\n#Shorts #Calculus #Mathematics #APCalculus #Desmos #AcousticMath #Science #STEM #AudioTrace",
   "tags": [
-    "fourier series",
-    "dirichlet kernel",
-    "harmonic analysis",
-    "math sound",
+    "optics",
+    "fresnel diffraction",
+    "calculus",
+    "chirp wave",
     "shorts",
     "Shorts",
     "Acoustic Math",
     "STEM",
     "Calculus"
   ],
-  "duration": 38.721995
+  "duration": 38.930998
 }
