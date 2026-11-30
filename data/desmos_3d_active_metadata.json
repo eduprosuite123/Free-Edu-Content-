@@ -1,20 +1,20 @@
 {
-  "episode_number": 7,
-  "id": "ep007_helicoid_vs_catenoid",
-  "title": "The Isometric Morph: Helicoid into Catenoid Animation in Desmos",
-  "short_title": "Helicoid to Catenoid in Desmos #Shorts",
-  "file": "/home/runner/work/Free-Edu-Content-/Free-Edu-Content-/output/desmos_3d_episode_007_ep007_helicoid_vs_catenoid.mp4",
-  "description": "The Isometric Morph: Helicoid into Catenoid Animation in Desmos\n\nIn this Desmos 3D Masterclass, we explore 3D Wireframe & Mesh Engines using pure multivariable calculus and linear algebra inside the Desmos Graphing Calculator.\n\n\ud83d\udcd0 Mathematical Architecture:\n- Core Formula: x = \\cos\\alpha \\sinh v \\sin u + \\sin\\alpha \\cosh v \\cos u, \\quad z = u\\cos\\alpha + v\\sin\\alpha\n- Concepts: Bonnet Family of Minimal Surfaces, Isometric Deformation, Gauss Curvature Invariance\n- Pedagogical Lesson: The catenoid and helicoid are locally isometric minimal surfaces. By varying parameter alpha from 0 to pi/2, the surface seamlessly bends without stretching or compressing any distances on the surface.\n\n\ud83d\udc49 Open & Explore Interactive Desmos Tools:\nhttps://eduprosuite.pro/\n\n#Desmos #Desmos3D #Calculus #LinearAlgebra #Mathematics #STEM #ComputerGraphics #MathVisualizer",
+  "episode_number": 8,
+  "id": "ep008_hyperbolic_paraboloid_pringle",
+  "title": "Why Pringles Are Math: The Hyperbolic Paraboloid in Desmos",
+  "short_title": "Pringle Math in Desmos #Shorts",
+  "file": "/home/runner/work/Free-Edu-Content-/Free-Edu-Content-/output/desmos_3d_episode_008_ep008_hyperbolic_paraboloid_pringle.mp4",
+  "description": "Why Pringles Are Math: The Hyperbolic Paraboloid in Desmos\n\nIn this Desmos 3D Masterclass, we explore 3D Wireframe & Mesh Engines using pure multivariable calculus and linear algebra inside the Desmos Graphing Calculator.\n\n\ud83d\udcd0 Mathematical Architecture:\n- Core Formula: z = \\frac{x^2}{a^2} - \\frac{y^2}{b^2}\n- Concepts: Doubly Ruled Surface, Saddle Point, Quadric Surfaces\n- Pedagogical Lesson: A hyperbolic paraboloid is a quadric surface shaped like a saddle. Despite being curved everywhere, it is a doubly ruled surface, meaning it can be built entirely from intersecting straight lines.\n\n\ud83d\udc49 Open & Explore Interactive Desmos Tools:\nhttps://eduprosuite.pro/\n\n#Desmos #Desmos3D #Calculus #LinearAlgebra #Mathematics #STEM #ComputerGraphics #MathVisualizer",
   "tags": [
-    "differential geometry",
     "desmos math",
+    "calculus visualizer",
     "desmos 3d",
     "stem education",
-    "calculus visualizer",
-    "helicoid",
-    "catenoid",
-    "isometric transformation",
-    "desmos animation"
+    "quadric surfaces",
+    "saddle point",
+    "hyperbolic paraboloid",
+    "calculus 3",
+    "pringle math"
   ],
   "duration": 35.0
 }
