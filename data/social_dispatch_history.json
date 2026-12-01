@@ -754,5 +754,12 @@
     "platform": "YouTube",
     "type": "Long Video",
     "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-01T19:16:09.618257+00:00",
+    "slot_id": "youtube_long",
+    "platform": "YouTube",
+    "type": "Long Video",
+    "mode": "live"
   }
 ]
