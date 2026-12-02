@@ -1,13 +1,13 @@
 {
-  "title": "The Resonant Spectral Line: Cauchy-Lorentz \ud83c\udfa7",
-  "short_title": "Cauchy-Lorentz Distribution #Shorts",
+  "title": "Gamma Energy Distribution: x\u00b3 e^(-x) \ud83c\udfa7",
+  "short_title": "Gamma Distribution Peak #Shorts",
   "file": "/home/runner/work/Free-Edu-Content-/Free-Edu-Content-/output/acoustic_math_short.mp4",
   "video_path": "/home/runner/work/Free-Edu-Content-/Free-Edu-Content-/output/acoustic_math_short.mp4",
-  "description": "WHY ATOMS ABSORB LIGHT: - Cauchy-Lorentz Resonance Peak\nHeavy-Tailed Distribution with Undefined Mean\n\nIn calculus, taking the derivative of y = x^x yields y' = x^x(1 + ln(x)). Setting y' = 0 reveals an unexpected local minimum at x = 1/e \u2248 0.368, y \u2248 0.692.\n\nUsing Desmos audio sonification, vertical Y values map directly to audio frequency pitch. As x glides from 0 to 3.2, you can distinctly hear the pitch dip to its lowest point at x = 1/e before rocketing exponentially into high frequencies!\n\n\ud83c\udfa7 Full 10-Equation Masterclass (Watch Here):\nhttps://youtu.be/eUna7yEAdYc\n\nDownload Formula Sheets & Interactive Desmos Tools:\nhttps://eduprosuite.pro/\n\n#Shorts #Calculus #Mathematics #APCalculus #Desmos #AcousticMath #Science #STEM #AudioTrace",
+  "description": "RADIATION ENERGY PEAK: - Gamma Poisson Pulse\nGlobal Maximum at x = 3\n\nIn calculus, taking the derivative of y = x^x yields y' = x^x(1 + ln(x)). Setting y' = 0 reveals an unexpected local minimum at x = 1/e \u2248 0.368, y \u2248 0.692.\n\nUsing Desmos audio sonification, vertical Y values map directly to audio frequency pitch. As x glides from 0 to 3.2, you can distinctly hear the pitch dip to its lowest point at x = 1/e before rocketing exponentially into high frequencies!\n\n\ud83c\udfa7 Full 10-Equation Masterclass (Watch Here):\nhttps://youtu.be/eUna7yEAdYc\n\nDownload Formula Sheets & Interactive Desmos Tools:\nhttps://eduprosuite.pro/\n\n#Shorts #Calculus #Mathematics #APCalculus #Desmos #AcousticMath #Science #STEM #AudioTrace",
   "tags": [
-    "cauchy distribution",
-    "quantum mechanics",
-    "spectroscopy",
+    "gamma distribution",
+    "calculus optimization",
+    "probability",
     "desmos sound",
     "shorts",
     "Shorts",
@@ -15,5 +15,5 @@
     "STEM",
     "Calculus"
   ],
-  "duration": 38.433991
+  "duration": 39.086984
 }
