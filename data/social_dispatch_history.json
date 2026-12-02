@@ -796,5 +796,12 @@
     "platform": "Pinterest",
     "type": "Static Pin 2:3",
     "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-02T00:37:54.498554+00:00",
+    "slot_id": "pinterest_static_2",
+    "platform": "Pinterest",
+    "type": "Static Pin 2:3",
+    "mode": "live"
   }
 ]
