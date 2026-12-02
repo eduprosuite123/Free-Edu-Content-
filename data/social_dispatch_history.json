@@ -845,5 +845,12 @@
     "platform": "Instagram",
     "type": "Carousel",
     "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-02T17:29:33.223876+00:00",
+    "slot_id": "pinterest_video",
+    "platform": "Pinterest",
+    "type": "Video Pin",
+    "mode": "live"
   }
 ]
