@@ -957,5 +957,12 @@
     "platform": "Pinterest",
     "type": "Video Pin",
     "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-03T18:47:40.257688+00:00",
+    "slot_id": "youtube_long",
+    "platform": "YouTube",
+    "type": "Long Video",
+    "mode": "live"
   }
 ]
