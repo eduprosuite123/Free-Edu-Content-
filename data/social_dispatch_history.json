@@ -929,5 +929,12 @@
     "platform": "Threads",
     "type": "Night Recap",
     "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-03T14:56:33.067693+00:00",
+    "slot_id": "ig_carousel",
+    "platform": "Instagram",
+    "type": "Carousel",
+    "mode": "live"
   }
 ]
