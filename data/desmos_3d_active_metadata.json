@@ -1,19 +1,20 @@
 {
-  "episode_number": 10,
-  "id": "ep010_roman_surface_steiner",
-  "title": "Steiner's Roman Surface: Projective Plane in 3D Desmos",
-  "short_title": "Roman Surface in Desmos #Shorts",
-  "file": "/home/runner/work/Free-Edu-Content-/Free-Edu-Content-/output/desmos_3d_episode_010_ep010_roman_surface_steiner.mp4",
-  "description": "Steiner's Roman Surface: Projective Plane in 3D Desmos\n\nIn this Desmos 3D Masterclass, we explore 3D Wireframe & Mesh Engines using pure multivariable calculus and linear algebra inside the Desmos Graphing Calculator.\n\n\ud83d\udcd0 Mathematical Architecture:\n- Core Formula: x = r^2 \\sin 2u \\cos^2 v, \\quad y = r^2 \\sin u \\sin 2v, \\quad z = r^2 \\cos u \\sin 2v\n- Concepts: Real Projective Plane RP^2, Self-Intersection Pinch Points, Steiner Cross-Cap\n- Pedagogical Lesson: Steiner's Roman surface is a non-orientable immersion of the real projective plane in 3-space. It features tetrahedral symmetry with six pinch-point singularities.\n\n\ud83d\udc49 Open & Explore Interactive Desmos Tools:\nhttps://eduprosuite.pro/\n\n#Desmos #Desmos3D #Calculus #LinearAlgebra #Mathematics #STEM #ComputerGraphics #MathVisualizer",
+  "episode_number": 11,
+  "id": "ep011_dodecahedron_platonic_solid",
+  "title": "The Golden Ratio Solid: Regular Dodecahedron in Desmos",
+  "short_title": "3D Dodecahedron in Desmos #Shorts",
+  "file": "/home/runner/work/Free-Edu-Content-/Free-Edu-Content-/output/desmos_3d_episode_011_ep011_dodecahedron_platonic_solid.mp4",
+  "description": "The Golden Ratio Solid: Regular Dodecahedron in Desmos\n\nIn this Desmos 3D Masterclass, we explore 3D Wireframe & Mesh Engines using pure multivariable calculus and linear algebra inside the Desmos Graphing Calculator.\n\n\ud83d\udcd0 Mathematical Architecture:\n- Core Formula: (\\pm 1, \\pm 1, \\pm 1), \\quad (0, \\pm \\phi, \\pm 1/\\phi), \\quad (\\pm 1/\\phi, 0, \\pm \\phi), \\quad (\\pm \\phi, \\pm 1/\\phi, 0)\n- Concepts: Platonic Solids, Golden Ratio Coordinates, Icosahedral Symmetry\n- Pedagogical Lesson: The regular dodecahedron has 20 vertices and 12 regular pentagonal faces. Its coordinates are beautifully tied to the golden ratio phi = (1 + sqrt(5))/2.\n\n\ud83d\udc49 Open & Explore Interactive Desmos Tools:\nhttps://eduprosuite.pro/\n\n#Desmos #Desmos3D #Calculus #LinearAlgebra #Mathematics #STEM #ComputerGraphics #MathVisualizer",
   "tags": [
+    "golden ratio",
     "desmos math",
-    "calculus visualizer",
+    "dodecahedron",
     "desmos 3d",
     "stem education",
-    "higher dimensions",
-    "topology",
-    "projective plane",
-    "roman surface"
+    "calculus visualizer",
+    "geometry desmos",
+    "polyhedra",
+    "platonic solids"
   ],
   "duration": 35.0
 }

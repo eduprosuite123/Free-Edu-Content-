@@ -1,8 +1,8 @@
 {
-  "last_completed_episode": 10,
-  "last_id": "ep010_roman_surface_steiner",
-  "last_title": "Steiner's Roman Surface: Projective Plane in 3D Desmos",
-  "next_episode_number": 11,
-  "next_episode_index": 10,
-  "next_episode_title": "The Golden Ratio Solid: Regular Dodecahedron in Desmos"
+  "last_completed_episode": 11,
+  "last_id": "ep011_dodecahedron_platonic_solid",
+  "last_title": "The Golden Ratio Solid: Regular Dodecahedron in Desmos",
+  "next_episode_number": 12,
+  "next_episode_index": 11,
+  "next_episode_title": "20 Triangular Faces: The Regular Icosahedron in Desmos"
 }
