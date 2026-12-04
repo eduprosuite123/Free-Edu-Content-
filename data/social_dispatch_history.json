@@ -1111,5 +1111,12 @@
     "platform": "Facebook",
     "type": "Reel",
     "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-04T23:24:36.951561+00:00",
+    "slot_id": "youtube_shorts",
+    "platform": "YouTube",
+    "type": "Shorts",
+    "mode": "live"
   }
 ]

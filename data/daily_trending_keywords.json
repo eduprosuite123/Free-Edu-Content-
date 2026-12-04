@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-04T22:48:23.423677+00:00",
+  "last_updated_utc": "2026-12-04T23:24:09.388079+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -27,11 +27,10 @@
         "box fill calculations mike holt",
         "conduit bending formulas",
         "conduit bending calculations",
-        "electrician apprenticeship test study guide",
-        "electrician apprenticeship aptitude test",
-        "electrical apprenticeship assessment test",
         "electrician apprenticeship aptitude test study guide",
-        "electrician apprenticeship test prep"
+        "electrician apprentice test",
+        "electrical apprentice test",
+        "electrician apprenticeship practical exam"
       ],
       "top_hook": "Master Electrician Exam Prep 2026"
     },
@@ -55,11 +54,7 @@
         "journeyman plumber practice exam",
         "plumbing journeyman test prep",
         "journeyman plumbing test questions",
-        "plumbing 45 degree offset",
-        "upc code problem",
-        "upc number check digit",
-        "upc code without sms",
-        "upc code"
+        "plumbing 45 degree offset"
       ],
       "top_hook": "Master Plumber Exam Study Guide"
     },
@@ -76,11 +71,13 @@
         "hvac vacuum microns"
       ],
       "youtube_queries": [
+        "epa 608 universal practice test",
+        "epa certification test answers",
+        "epa 608 type 2 practice test",
         "hvac vacuum micron gauge",
         "hvac vacuum pump maintenance",
         "hvac vacuum pump oil",
         "epa 608 core test answers",
-        "epa certification test answers",
         "epa core test answers",
         "epa 608 exam practice questions",
         "epa 608 type 1 test answers"
@@ -108,9 +105,7 @@
       ],
       "youtube_queries": [
         "ap calculus fundamental theorem of calculus",
-        "proof of fundamental theorem of calculus 2",
-        "ap calc bc integrals",
-        "proof for fundamental theorem of calculus"
+        "ap calc ab fundamental theorem of calculus"
       ],
       "top_hook": "Ap Calculus Ab Review Sheet Pdf"
     },
@@ -129,6 +124,7 @@
       ],
       "youtube_queries": [
         "ap stats formula sheet",
+        "stats hypothesis testing (p-value method)",
         "ap stats hypothesis testing review",
         "ap stats hypothesis testing"
       ],
