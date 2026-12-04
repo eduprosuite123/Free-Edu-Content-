@@ -1118,5 +1118,12 @@
     "platform": "YouTube",
     "type": "Shorts",
     "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-04T23:52:24.427672+00:00",
+    "slot_id": "youtube_shorts",
+    "platform": "YouTube",
+    "type": "Shorts",
+    "mode": "live"
   }
 ]
