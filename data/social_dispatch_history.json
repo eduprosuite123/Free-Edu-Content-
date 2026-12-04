@@ -1069,5 +1069,12 @@
     "platform": "Facebook",
     "type": "Link Post",
     "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-04T17:50:42.860249+00:00",
+    "slot_id": "pinterest_video",
+    "platform": "Pinterest",
+    "type": "Video Pin",
+    "mode": "live"
   }
 ]
