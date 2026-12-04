@@ -1097,5 +1097,12 @@
     "platform": "Bluesky",
     "type": "Resource Link",
     "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-04T21:17:43.280422+00:00",
+    "slot_id": "ig_reel",
+    "platform": "Instagram",
+    "type": "Reel",
+    "mode": "live"
   }
 ]
