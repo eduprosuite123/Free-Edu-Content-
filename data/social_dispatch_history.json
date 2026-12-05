@@ -1209,5 +1209,12 @@
     "platform": "Bluesky",
     "type": "Resource Link",
     "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-05T22:39:49.968793+00:00",
+    "slot_id": "pinterest_static_1",
+    "platform": "Pinterest",
+    "type": "Static Pin 2:3",
+    "mode": "live"
   }
 ]
