@@ -1181,5 +1181,12 @@
     "platform": "Pinterest",
     "type": "Video Pin",
     "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-05T18:13:21.506657+00:00",
+    "slot_id": "threads_midday",
+    "platform": "Threads",
+    "type": "Discussion Question",
+    "mode": "live"
   }
 ]
