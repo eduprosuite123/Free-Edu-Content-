@@ -1188,5 +1188,12 @@
     "platform": "Threads",
     "type": "Discussion Question",
     "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-05T19:29:25.521395+00:00",
+    "slot_id": "youtube_long",
+    "platform": "YouTube",
+    "type": "Long Video",
+    "mode": "live"
   }
 ]
