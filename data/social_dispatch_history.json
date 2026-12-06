@@ -1272,5 +1272,12 @@
     "platform": "Bluesky",
     "type": "Discussion Post",
     "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-06T16:19:46.629400+00:00",
+    "slot_id": "fb_link_post",
+    "platform": "Facebook",
+    "type": "Link Post",
+    "mode": "live"
   }
 ]
