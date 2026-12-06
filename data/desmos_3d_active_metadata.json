@@ -1,18 +1,20 @@
 {
-  "episode_number": 12,
-  "id": "ep012_regular_icosahedron_3d",
-  "title": "20 Triangular Faces: The Regular Icosahedron in Desmos",
-  "short_title": "3D Icosahedron in Desmos #Shorts",
-  "file": "/home/runner/work/Free-Edu-Content-/Free-Edu-Content-/output/desmos_3d_episode_012_ep012_regular_icosahedron_3d.mp4",
-  "description": "20 Triangular Faces: The Regular Icosahedron in Desmos\n\nIn this Desmos 3D Masterclass, we explore 3D Wireframe & Mesh Engines using pure multivariable calculus and linear algebra inside the Desmos Graphing Calculator.\n\n\ud83d\udcd0 Mathematical Architecture:\n- Core Formula: (0, \\pm 1, \\pm \\phi), \\quad (\\pm 1, \\pm \\phi, 0), \\quad (\\pm \\phi, 0, \\pm 1)\n- Concepts: Dual Polyhedra, Golden Rectangles, Equilateral Triangles\n- Pedagogical Lesson: The icosahedron has 12 vertices formed by three mutually perpendicular golden rectangles. It is the dual polyhedron to the dodecahedron.\n\n\ud83d\udc49 Open & Explore Interactive Desmos Tools:\nhttps://eduprosuite.pro/\n\n#Desmos #Desmos3D #Calculus #LinearAlgebra #Mathematics #STEM #ComputerGraphics #MathVisualizer",
+  "episode_number": 13,
+  "id": "ep013_catenoid_soap_film",
+  "title": "The Geometry of Soap Bubbles: The Catenoid in Desmos",
+  "short_title": "Catenoid in Desmos #Shorts",
+  "file": "/home/runner/work/Free-Edu-Content-/Free-Edu-Content-/output/desmos_3d_episode_013_ep013_catenoid_soap_film.mp4",
+  "description": "The Geometry of Soap Bubbles: The Catenoid in Desmos\n\nIn this Desmos 3D Masterclass, we explore 3D Wireframe & Mesh Engines using pure multivariable calculus and linear algebra inside the Desmos Graphing Calculator.\n\n\ud83d\udcd0 Mathematical Architecture:\n- Core Formula: x = c \\cosh(u/c)\\cos v, \\quad y = c \\cosh(u/c)\\sin v, \\quad z = u\n- Concepts: Catenary Rotation, Minimal Surface of Revolution, Euler-Lagrange Equation\n- Pedagogical Lesson: The catenoid was proven by Leonhard Euler in 1744 to be the only non-planar minimal surface of revolution. It minimizes surface area between two coaxial circular rings.\n\n\ud83d\udc49 Open & Explore Interactive Desmos Tools:\nhttps://eduprosuite.pro/\n\n#Desmos #Desmos3D #Calculus #LinearAlgebra #Mathematics #STEM #ComputerGraphics #MathVisualizer",
   "tags": [
     "desmos math",
     "calculus visualizer",
     "desmos 3d",
     "stem education",
-    "icosahedron",
-    "golden rectangles",
-    "platonic solids"
+    "minimal surface",
+    "soap film",
+    "catenoid",
+    "euler calculus of variations",
+    "desmos calculus"
   ],
   "duration": 35.0
 }
