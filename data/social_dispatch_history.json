@@ -1300,5 +1300,12 @@
     "platform": "YouTube",
     "type": "Long Video",
     "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-06T19:47:08.213416+00:00",
+    "slot_id": "bluesky_2",
+    "platform": "Bluesky",
+    "type": "Resource Link",
+    "mode": "live"
   }
 ]
