@@ -1,20 +1,19 @@
 {
-  "episode_number": 13,
-  "id": "ep013_catenoid_soap_film",
-  "title": "The Geometry of Soap Bubbles: The Catenoid in Desmos",
-  "short_title": "Catenoid in Desmos #Shorts",
-  "file": "/home/runner/work/Free-Edu-Content-/Free-Edu-Content-/output/desmos_3d_episode_013_ep013_catenoid_soap_film.mp4",
-  "description": "The Geometry of Soap Bubbles: The Catenoid in Desmos\n\nIn this Desmos 3D Masterclass, we explore 3D Wireframe & Mesh Engines using pure multivariable calculus and linear algebra inside the Desmos Graphing Calculator.\n\n\ud83d\udcd0 Mathematical Architecture:\n- Core Formula: x = c \\cosh(u/c)\\cos v, \\quad y = c \\cosh(u/c)\\sin v, \\quad z = u\n- Concepts: Catenary Rotation, Minimal Surface of Revolution, Euler-Lagrange Equation\n- Pedagogical Lesson: The catenoid was proven by Leonhard Euler in 1744 to be the only non-planar minimal surface of revolution. It minimizes surface area between two coaxial circular rings.\n\n\ud83d\udc49 Open & Explore Interactive Desmos Tools:\nhttps://eduprosuite.pro/\n\n#Desmos #Desmos3D #Calculus #LinearAlgebra #Mathematics #STEM #ComputerGraphics #MathVisualizer",
+  "episode_number": 14,
+  "id": "ep014_boys_surface_immersion",
+  "title": "Boy's Surface: The Triple Point Projective Immersion in Desmos",
+  "short_title": "Boy's Surface in Desmos #Shorts",
+  "file": "/home/runner/work/Free-Edu-Content-/Free-Edu-Content-/output/desmos_3d_episode_014_ep014_boys_surface_immersion.mp4",
+  "description": "Boy's Surface: The Triple Point Projective Immersion in Desmos\n\nIn this Desmos 3D Masterclass, we explore 3D Wireframe & Mesh Engines using pure multivariable calculus and linear algebra inside the Desmos Graphing Calculator.\n\n\ud83d\udcd0 Mathematical Architecture:\n- Core Formula: w = u + iv; \\quad g_1 = -\\frac{3}{2}\\text{Im}\\left[\\frac{w(1-w^4)}{w^6 + \\sqrt{5}w^3 - 1}\\right]\n- Concepts: Cross-Cap Singularity-Free, 3-Fold Symmetry, Apery Parametrization\n- Pedagogical Lesson: Boy's surface is an immersion of the real projective plane in 3-space without any pinch points or boundary edges, featuring a central triple point where three sheets cross.\n\n\ud83d\udc49 Open & Explore Interactive Desmos Tools:\nhttps://eduprosuite.pro/\n\n#Desmos #Desmos3D #Calculus #LinearAlgebra #Mathematics #STEM #ComputerGraphics #MathVisualizer",
   "tags": [
     "desmos math",
     "calculus visualizer",
     "desmos 3d",
     "stem education",
-    "minimal surface",
-    "soap film",
-    "catenoid",
-    "euler calculus of variations",
-    "desmos calculus"
+    "higher math",
+    "topology immersion",
+    "boys surface",
+    "projective plane"
   ],
   "duration": 35.0
 }
