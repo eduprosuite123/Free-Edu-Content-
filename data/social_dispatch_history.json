@@ -1,12 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-11-24T13:51:28.844126+00:00",
-    "slot_id": "bluesky_1",
-    "platform": "Bluesky",
-    "type": "Discussion Post",
-    "mode": "live"
-  },
-  {
     "timestamp_utc": "2026-11-24T14:18:26.364486+00:00",
     "slot_id": "bluesky_1",
     "platform": "Bluesky",
@@ -1394,6 +1387,13 @@
   },
   {
     "timestamp_utc": "2026-12-07T20:00:09.532633+00:00",
+    "slot_id": "bluesky_2",
+    "platform": "Bluesky",
+    "type": "Resource Link",
+    "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-07T20:28:52.521986+00:00",
     "slot_id": "bluesky_2",
     "platform": "Bluesky",
     "type": "Resource Link",
