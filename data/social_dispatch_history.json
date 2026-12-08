@@ -1,12 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-11-24T21:23:33.099846+00:00",
-    "slot_id": "ig_reel",
-    "platform": "Instagram",
-    "type": "Reel",
-    "mode": "live"
-  },
-  {
     "timestamp_utc": "2026-11-24T22:49:56.947224+00:00",
     "slot_id": "fb_reel_2",
     "platform": "Facebook",
@@ -1397,6 +1390,13 @@
     "slot_id": "youtube_shorts",
     "platform": "YouTube",
     "type": "Shorts",
+    "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-08T00:18:07.291431+00:00",
+    "slot_id": "pinterest_static_2",
+    "platform": "Pinterest",
+    "type": "Static Pin 2:3",
     "mode": "live"
   }
 ]
