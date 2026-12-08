@@ -2,8 +2,8 @@ name: 20 Daily Desmos 3D Masterclass Engine
 
 on:
   schedule:
-    # Daily automated schedule at 14:00 UTC (10:00 AM EST / 3:00 PM GMT / 7:30 PM IST - Prime Long-Form STEM Window)
-    - cron: '0 14 * * *'
+    # Weekly Sunday special at 14:00 UTC (avoids colliding with daily Slot 3 Viral Packaging Long Video)
+    - cron: '0 14 * * 0'
   workflow_dispatch:
     inputs:
       episode:

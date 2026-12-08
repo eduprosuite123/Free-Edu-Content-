@@ -1,0 +1,97 @@
+name: "22 - Viral Thumbnail-First Math Video Publisher (On-Demand)"
+
+on:
+  workflow_dispatch:
+    inputs:
+      format:
+        description: "Video Format (long = 5-stage visual proof, short = 9:16 vertical puzzle)"
+        required: true
+        default: "long"
+        type: choice
+        options:
+          - "long"
+          - "short"
+      topic_id:
+        description: "Optional Blueprint ID override (leave blank for automatic next unused viral outlier)"
+        required: false
+        default: ""
+      privacy_status:
+        description: "YouTube Privacy Status"
+        required: true
+        default: "public"
+        type: choice
+        options:
+          - "public"
+          - "unlisted"
+          - "private"
+
+concurrency:
+  group: viral-thumbnail-first-publisher
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  scout-render-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+
+    steps:
+      - name: "Checkout Repository"
+        uses: actions/checkout@v4
+
+      - name: "Setup Static FFmpeg"
+        uses: FedericoCarboni/setup-ffmpeg@v3
+        with:
+          ffmpeg-version: 'release'
+
+      - name: "Set up Python 3.11"
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: "Install Dependencies"
+        run: |
+          python -m pip install --upgrade pip
+          pip install pillow matplotlib numpy requests python-dotenv edge-tts gradio_client
+
+      - name: "Step 1: Viral Thumbnail & Title Scout"
+        env:
+          YOUTUBE_CLIENT_SECRETS: ${{ secrets.YOUTUBE_CLIENT_SECRETS }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          if [ -n "${{ github.event.inputs.topic_id }}" ]; then
+            python scripts/viral_thumbnail_packaging_scout.py --format "${{ github.event.inputs.format }}" --topic-id "${{ github.event.inputs.topic_id }}"
+          else
+            python scripts/viral_thumbnail_packaging_scout.py --format "${{ github.event.inputs.format }}"
+          fi
+
+      - name: "Step 2: Render 1280x720 Thumbnail First & Publish Video"
+        env:
+          YOUTUBE_CLIENT_SECRETS: ${{ secrets.YOUTUBE_CLIENT_SECRETS }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          python scripts/render_and_publish_viral_packaged_video.py --publish --privacy "${{ github.event.inputs.privacy_status }}"
+
+      - name: "Upload Thumbnail & Plan Artifact"
+        uses: actions/upload-artifact@v4
+        with:
+          name: Viral_Packaged_Output
+          path: |
+            output/viral_packaged/*.jpg
+            data/active_viral_packaging_plan.json
+            data/viral_thumbnail_scout_report.json
+          retention-days: 14
+
+      - name: "Commit Published History"
+        run: |
+          git config --global user.name 'github-actions[bot]'
+          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          git add data/
+          git diff --staged --quiet || (git commit -m "chore(history): log viral packaged video publish [skip ci]" && git pull --rebase origin main && git push origin main)

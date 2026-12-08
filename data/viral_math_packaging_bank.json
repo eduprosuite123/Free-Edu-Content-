@@ -1,0 +1,753 @@
+[
+  {
+    "id": "viral_geom_01_circle_radius",
+    "category": "Geometry Puzzle",
+    "scout_query": "geometry puzzle what's the radius",
+    "benchmark_outlier_title": "Can YOU Find the Radius of This Circle?",
+    "thumbnail": {
+      "badge_top": "99% FAIL THIS",
+      "focal_label": "R = ?",
+      "sub_tag": "10-SEC TRICK",
+      "theme": "red_gold",
+      "visual_type": "corner_rectangle_circle"
+    },
+    "long_title": "99% Miss This Circle Radius Puzzle (5 Viral Geometry Hacks)",
+    "short_title": "99% Fail This Circle Radius Puzzle! #Shorts",
+    "short_hook": "Can you find the radius R of this circle in 10 seconds?",
+    "desmos_expressions": [
+      "(x - 10)^2 + (y - 10)^2 = 100",
+      "0 <= x <= 4 {0 <= y <= 2}",
+      "(4, 2)"
+    ],
+    "stages": [
+      {
+        "stage_title": "The Viral 2x4 Corner Rectangle Puzzle",
+        "problem": "A 2 by 4 rectangle sits in the corner of a large square. A circle tangent to the bottom and left walls passes through the rectangle's corner (4, 2). What is the radius R?",
+        "trap": "Most students guess R = 6 or try complicated coordinate intersections without drawing the right triangle to the center.",
+        "proof": "Let the center be (R, R). The horizontal leg to (4, 2) is (R - 4) and the vertical leg is (R - 2). By Pythagoras: (R - 4)^2 + (R - 2)^2 = R^2, which simplifies to R^2 - 12R + 20 = 0. Since R > 4, R = 10! Check the 6-8-10 Pythagorean triple: 6^2 + 8^2 = 100.",
+        "visual_mode": "corner_rectangle_circle",
+        "params": {"w": 4, "h": 2, "R": 10}
+      },
+      {
+        "stage_title": "Variation 2: The 1x2 Mini Corner Trap",
+        "problem": "Now shrink the corner rectangle to 1 by 2. What is the new circle radius R?",
+        "trap": "Students assume scaling the rectangle by half always halves R, wait—here it scales linearly! Let us verify algebraically instead of guessing.",
+        "proof": "Using (R - 2)^2 + (R - 1)^2 = R^2 gives R^2 - 6R + 5 = 0. Factoring gives (R - 5)(R - 1) = 0. Because R > 2, R = 5. Notice the 3-4-5 triangle: (5-2)^2 + (5-1)^2 = 3^2 + 4^2 = 5^2.",
+        "visual_mode": "corner_rectangle_circle",
+        "params": {"w": 2, "h": 1, "R": 5}
+      },
+      {
+        "stage_title": "Variation 3: Perpendicular Chords Radius Shortcut",
+        "problem": "Two perpendicular chords intersect inside a circle with segments 4, 9, 6, and 6. Find the circle radius without finding the center!",
+        "trap": "Students try to construct perpendicular bisectors for both chords separately.",
+        "proof": "Use the Archimedes Perpendicular Chords Theorem: 4 * R^2 = a^2 + b^2 + c^2 + d^2. Plugging in 16 + 81 + 36 + 36 = 169. Taking square root: 2R = 13, so R = 6.5!",
+        "visual_mode": "perpendicular_chords",
+        "params": {"a": 4, "b": 9, "c": 6, "d": 6, "R": 6.5}
+      },
+      {
+        "stage_title": "Variation 4: The Inscribed 5-12-13 Right Triangle",
+        "problem": "A right triangle with legs 5 and 12 is inscribed inside a circle. What is the radius?",
+        "trap": "Confusing inscribed radius (inradius = 2) with circumscribed radius (circumradius).",
+        "proof": "By Thales' Theorem, the hypotenuse of any inscribed right triangle is the circle diameter. With legs 5 and 12, the hypotenuse is 13, so R = 13 / 2 = 6.5.",
+        "visual_mode": "thales_triangle",
+        "params": {"a": 5, "b": 12, "c": 13, "R": 6.5}
+      },
+      {
+        "stage_title": "Desmos Instant Verification Trick",
+        "problem": "How can you check any circle radius puzzle on Digital SAT or math exams in 5 seconds using Desmos?",
+        "trap": "Doing two rounds of expanding and completing the square under time pressure.",
+        "proof": "Type (x - R)^2 + (y - R)^2 = R^2 into Desmos, add a slider for R, plot the target point (4, 2), and drag R until the glowing circle snaps directly onto the point at R = 10.",
+        "visual_mode": "desmos_circle_slider",
+        "params": {"w": 4, "h": 2, "R": 10}
+      }
+    ]
+  },
+  {
+    "id": "viral_calc_02_pemdas_war",
+    "category": "Viral Arithmetic Paradox",
+    "scout_query": "8 divided by 2 2+2 viral math problem",
+    "benchmark_outlier_title": "8÷2(2+2) = ? Viral Math Problem Explained",
+    "thumbnail": {
+      "badge_top": "CALCULATOR WAR",
+      "focal_label": "1 vs 16",
+      "sub_tag": "8÷2(2+2)=?",
+      "theme": "split_red_green",
+      "visual_type": "split_calculator_war"
+    },
+    "long_title": "Why 8÷2(2+2) Broke Every Calculator (5 Viral Math Traps)",
+    "short_title": "Why Calculators Disagree on 8÷2(2+2)! #Shorts",
+    "short_hook": "Is 8 divided by 2 times 2 plus 2 equal to 1 or 16?",
+    "desmos_expressions": [
+      "8 / 2 * (2 + 2)",
+      "8 / (2 * (2 + 2))"
+    ],
+    "stages": [
+      {
+        "stage_title": "Trap 1: The Viral 8 ÷ 2(2 + 2) Debate",
+        "problem": "Evaluate 8 ÷ 2(2 + 2). Why does one calculator give 16 while an older calculator gives 1?",
+        "trap": "Thinking 'M' in PEMDAS always comes strictly before 'D', or treating implicit multiplication 2(4) as higher priority than ÷.",
+        "proof": "Modern PEMDAS/BODMAS treats multiplication and division with equal priority, evaluated strictly left to right. Inside parentheses: 2 + 2 = 4. Then 8 ÷ 2 = 4, and 4 × 4 = 16. Older 1990s firmware gave implicit juxtaposition 2(4) higher binding priority, yielding 8 ÷ 8 = 1.",
+        "visual_mode": "split_calculator_war",
+        "params": {"expr": "8 ÷ 2(2 + 2)", "wrong": "1", "right": "16"}
+      },
+      {
+        "stage_title": "Trap 2: The Minus Sign Ambush (2 - 2 × 3 + 3)",
+        "problem": "Solve 2 - 2 × 3 + 3 without a calculator.",
+        "trap": "Computing left-to-right (2 - 2 = 0, then 0 × 3 + 3 = 3) OR adding 6 + 3 = 9 before subtracting (2 - 9 = -7).",
+        "proof": "Multiply first: 2 × 3 = 6, leaving 2 - 6 + 3. Now evaluate addition and subtraction strictly left to right: 2 - 6 = -4, then -4 + 3 = -1.",
+        "visual_mode": "pemdas_tree",
+        "params": {"expr": "2 - 2 × 3 + 3", "wrong": "-7 or 3", "right": "-1"}
+      },
+      {
+        "stage_title": "Trap 3: The Fraction Division Illusion",
+        "problem": "What is 9 - 3 ÷ (1/3) + 1?",
+        "trap": "Replacing 3 ÷ (1/3) with 3 × (1/3) = 1.",
+        "proof": "Dividing by 1/3 means multiplying by 3! So 3 ÷ (1/3) = 9. Then 9 - 9 + 1 = 1.",
+        "visual_mode": "pemdas_tree",
+        "params": {"expr": "9 - 3 ÷ (1/3) + 1", "wrong": "9", "right": "1"}
+      },
+      {
+        "stage_title": "Trap 4: Negative Base vs Negative Exponent (-3^2 vs (-3)^2)",
+        "problem": "Compare -3^2 and (-3)^2 in Desmos and Python.",
+        "trap": "Assuming both equal positive 9.",
+        "proof": "Exponents bind tighter than negation! So -3^2 means -(3^2) = -9, whereas (-3)^2 = (-3)(-3) = +9. Graphing y = -x^2 shows it opens downward everywhere.",
+        "visual_mode": "parabola_comparison",
+        "params": {"expr": "-3^2 vs (-3)^2", "wrong": "Both +9", "right": "-9 vs +9"}
+      },
+      {
+        "stage_title": "How Desmos Eliminates Ambiguity Forever",
+        "problem": "How does Desmos display 8/2(2+2) visually?",
+        "trap": "Typing flat inline slashes without checking the numerator/denominator fraction bar.",
+        "proof": "When you press '/' in Desmos, it forces stacked fraction notation, eliminating 100% of inline obelus (÷) ambiguity.",
+        "visual_mode": "desmos_fraction_clarity",
+        "params": {"expr": "8/2*(2+2)", "right": "16"}
+      }
+    ]
+  },
+  {
+    "id": "viral_geom_04_triangle_trap",
+    "category": "Geometry Paradox",
+    "scout_query": "impossible right triangle altitude hypotenuse area",
+    "benchmark_outlier_title": "A Tough Interview Question: Area of This Triangle?",
+    "thumbnail": {
+      "badge_top": "IMPOSSIBLE?!",
+      "focal_label": "AREA = ?",
+      "sub_tag": "INTERVIEW TRAP",
+      "theme": "cyan_red",
+      "visual_type": "impossible_triangle"
+    },
+    "long_title": "Why This 'Easy' Triangle Area Is IMPOSSIBLE (99% Miss It)",
+    "short_title": "The Impossible Triangle Interview Trap! #Shorts",
+    "short_hook": "Hypotenuse is 10, height is 6. What is the area of this right triangle?",
+    "desmos_expressions": [
+      "x^2 + y^2 = 25 {y >= 0}",
+      "y = 6",
+      "(-5, 0), (5, 0)"
+    ],
+    "stages": [
+      {
+        "stage_title": "The Famous Interview Trap (Hypotenuse = 10, Height = 6)",
+        "problem": "A right triangle has a hypotenuse of 10 and an altitude to the hypotenuse of 6. What is its area?",
+        "trap": "Blindly applying Area = 1/2 × base × height = 1/2 × 10 × 6 = 30!",
+        "proof": "Every right triangle with hypotenuse 10 must have its right-angle vertex on a semicircle of diameter 10 (radius = 5). Therefore, the maximum possible height is 5! A height of 6 is geometrically IMPOSSIBLE—this triangle cannot exist!",
+        "visual_mode": "impossible_triangle",
+        "params": {"hyp": 10, "h": 6, "max_h": 5}
+      },
+      {
+        "stage_title": "Visual Proof on the Thales Semicircle in Desmos",
+        "problem": "Graph x^2 + y^2 = 25 for y >= 0 alongside the line y = 6.",
+        "trap": "Trusting a misleading non-scale hand-drawn diagram.",
+        "proof": "In Desmos, the semicircle peaks at (0, 5), while the horizontal line y = 6 floats completely above the semicircle with zero intersection points.",
+        "visual_mode": "impossible_triangle",
+        "params": {"hyp": 10, "h": 6, "max_h": 5}
+      },
+      {
+        "stage_title": "When Does the Triangle Actually Exist? (h = 4)",
+        "problem": "If we change the altitude to h = 4 with hypotenuse 10, find both the area and the exact leg lengths.",
+        "trap": "Guessing legs without using geometric mean theorem h^2 = p*q.",
+        "proof": "At y = 4, Area = 1/2 × 10 × 4 = 20. Using x^2 + 4^2 = 25, the top vertex is at x = ±3. So the hypotenuse splits into segments 2 and 8, giving legs sqrt(20) and sqrt(80).",
+        "visual_mode": "valid_thales_triangle",
+        "params": {"hyp": 10, "h": 4, "area": 20}
+      },
+      {
+        "stage_title": "Triangle Inequality Trap: Sides 3, 4, 8",
+        "problem": "Find the area of a triangle with sides 3, 4, and 8 using Heron's Formula.",
+        "trap": "Plugging into s = 7.5 without checking side sums.",
+        "proof": "Since 3 + 4 = 7 < 8, the two short sides cannot even touch to close the triangle! Always test a + b > c before computing area.",
+        "visual_mode": "triangle_inequality_fail",
+        "params": {"a": 3, "b": 4, "c": 8}
+      },
+      {
+        "stage_title": "Desmos Checklist for Geometry Diagrams",
+        "problem": "How to spot fake or impossible geometry drawings in 5 seconds.",
+        "trap": "Assuming every problem labeled 'Not drawn to scale' is still mathematically valid.",
+        "proof": "Plot the bounding circle or base constraints in Desmos first. If curves fail to intersect, no real solution exists.",
+        "visual_mode": "impossible_triangle",
+        "params": {"hyp": 10, "h": 6, "max_h": 5}
+      }
+    ]
+  },
+  {
+    "id": "viral_sat_03_regression_hack",
+    "category": "Digital SAT Desmos Hack",
+    "scout_query": "desmos sat regression trick no formulas",
+    "benchmark_outlier_title": "The Desmos Trick That Solves 40% of SAT Math",
+    "thumbnail": {
+      "badge_top": "NO FORMULAS!",
+      "focal_label": "y1 ~ ax1²+b",
+      "sub_tag": "5-SEC SAT HACK",
+      "theme": "emerald_dark",
+      "visual_type": "desmos_regression_curve"
+    },
+    "long_title": "The Secret Desmos '~' Trick That Solves Hard SAT Algebra in 5s",
+    "short_title": "The Desmos '~' Cheat Code for SAT Math! #Shorts",
+    "short_hook": "Stop solving 3 equations by hand! Watch what the tilde (~) does in Desmos.",
+    "desmos_expressions": [
+      "x_1 = [1, 2, 3]",
+      "y_1 = [5, 11, 19]",
+      "y_1 ~ a*x_1^2 + b*x_1 + c"
+    ],
+    "stages": [
+      {
+        "stage_title": "Hack 1: Table-to-Quadratic in 5 Seconds",
+        "problem": "A quadratic passes through (1, 5), (2, 11), and (3, 19). Find a, b, and c in f(x) = ax^2 + bx + c.",
+        "trap": "Solving a 3x3 linear system manually takes 3-4 minutes on test day.",
+        "proof": "Insert a Desmos table (x1, y1) and type y1 ~ ax1^2 + bx1 + c. Desmos instantly outputs a = 1, b = 3, c = 1 with R^2 = 1.",
+        "visual_mode": "desmos_regression_curve",
+        "params": {"pts": [[1,5],[2,11],[3,19]], "a": 1, "b": 3, "c": 1}
+      },
+      {
+        "stage_title": "Hack 2: Linear Slope & Intercept from Any Two Points",
+        "problem": "Find the equation of a line passing through (-2, 7) and (4, -5) and evaluate f(10).",
+        "trap": "Mixing up (y2 - y1)/(x2 - x1) sign errors.",
+        "proof": "Put both points in a table and type y1 ~ mx1 + b. Desmos returns m = -2, b = 3, and f(10) = -17 immediately.",
+        "visual_mode": "desmos_linear_reg",
+        "params": {"m": -2, "b": 3}
+      },
+      {
+        "stage_title": "Hack 3: Exponential Growth Regression",
+        "problem": "Data points (0, 200) and (2, 288) follow y = a*b^x. Find the growth rate b.",
+        "trap": "Forgetting to take the square root over 2 intervals.",
+        "proof": "Type y1 ~ a*b^x1 in Desmos. Instantly outputs a = 200 and b = 1.2 (20% growth per step).",
+        "visual_mode": "desmos_exp_reg",
+        "params": {"a": 200, "b": 1.2}
+      },
+      {
+        "stage_title": "Hack 4: Equivalent Expressions Test",
+        "problem": "Which expression is equivalent to (2x + 3)^2 - (x - 1)^2?",
+        "trap": "Dropping negative signs while distributing -(x^2 - 2x + 1).",
+        "proof": "Graph the original expression as f(x), then graph the candidate choice as g(x). If the curves overlap 100%, they are equivalent.",
+        "visual_mode": "desmos_overlap_check",
+        "params": {"a": 3, "b": 14, "c": 8}
+      },
+      {
+        "stage_title": "Hack 5: Single-Variable Equations via Regression",
+        "problem": "Solve 3(2x - 5) + 4 = 5x + 7 instantly without isolating x.",
+        "trap": "Sign mistakes when moving terms across '='.",
+        "proof": "Type 3(2x_1 - 5) + 4 ~ 5x_1 + 7 in Desmos! Desmos outputs x_1 = 18 immediately.",
+        "visual_mode": "desmos_linear_reg",
+        "params": {"sol": 18}
+      }
+    ]
+  },
+  {
+    "id": "viral_geom_06_square_semicircle",
+    "category": "Geometry Puzzle",
+    "scout_query": "square inscribed in semicircle area puzzle",
+    "benchmark_outlier_title": "Can You Find the Area of the Square Inside the Semicircle?",
+    "thumbnail": {
+      "badge_top": "GENIUS LEVEL",
+      "focal_label": "AREA = ?",
+      "sub_tag": "R = 5",
+      "theme": "gold_navy",
+      "visual_type": "square_in_semicircle"
+    },
+    "long_title": "Find the Area of the Square Inside This Semicircle (5 Visual Proofs)",
+    "short_title": "Square Inside Semicircle: Find Area in 10s! #Shorts",
+    "short_hook": "A square sits inside a semicircle of radius 5. What is its exact area?",
+    "desmos_expressions": [
+      "x^2 + y^2 = 25 {y >= 0}",
+      "-sqrt(5) <= x <= sqrt(5) {0 <= y <= 2*sqrt(5)}"
+    ],
+    "stages": [
+      {
+        "stage_title": "The Classic Semicircle Square (R = 5)",
+        "problem": "A square has two corners on the base of a semicircle of radius 5 and two corners on the arc. Find the area of the square.",
+        "trap": "Trying to approximate side s = 4 or 4.5 visually without drawing the radius to a top corner.",
+        "proof": "Draw the radius R = 5 from the center (0,0) to the top-right corner of the square (s/2, s). By Pythagoras: (s/2)^2 + s^2 = 5^2, which means (5/4)*s^2 = 25. Solving directly for s^2 gives Area = s^2 = 20!",
+        "visual_mode": "square_in_semicircle",
+        "params": {"R": 5, "area": 20}
+      },
+      {
+        "stage_title": "Why You Should Never Solve for Side 's' First",
+        "problem": "Notice that s = sqrt(20) = 2*sqrt(5) is irrational, yet the area is an integer!",
+        "trap": "Computing decimal side lengths and losing precision before squaring back.",
+        "proof": "Since Area = s^2, solve directly for s^2 = (4/5) * R^2. Any semicircle of radius R has an inscribed square of Area = 0.8 * R^2!",
+        "visual_mode": "square_in_semicircle",
+        "params": {"R": 5, "area": 20}
+      },
+      {
+        "stage_title": "Variation 2: Two Equal Squares Inside a Semicircle",
+        "problem": "Two identical squares sit side-by-side along the diameter of a semicircle of radius R = 5. Find their combined area.",
+        "trap": "Assuming the two squares simply share half the single-square area.",
+        "proof": "The outer top corner is at (s, s), so s^2 + s^2 = R^2 => 2s^2 = 25 => s^2 = 12.5 per square! Combined area = 2s^2 = 25.",
+        "visual_mode": "two_squares_semicircle",
+        "params": {"R": 5, "combined_area": 25}
+      },
+      {
+        "stage_title": "Variation 3: Square Inscribed in a Full Circle (R = 5)",
+        "problem": "Compare the area when the square sits inside a full circle of radius 5.",
+        "trap": "Confusing 0.8*R^2 with full circle inscription.",
+        "proof": "In a full circle, the diagonal of the square equals the diameter 2R = 10. So Area = d^2 / 2 = 100 / 2 = 50.",
+        "visual_mode": "square_in_circle",
+        "params": {"R": 5, "area": 50}
+      },
+      {
+        "stage_title": "Verify All Inscribed Shapes in Desmos",
+        "problem": "Plot y = sqrt(25 - x^2) and test the exact corner intersection (sqrt(5), 2*sqrt(5)).",
+        "trap": "Guessing ratios instead of testing coordinate bounds.",
+        "proof": "Plotting -sqrt(5) <= x <= sqrt(5) with 0 <= y <= 2*sqrt(5) locks the square corners cleanly onto the semicircle.",
+        "visual_mode": "square_in_semicircle",
+        "params": {"R": 5, "area": 20}
+      }
+    ]
+  },
+  {
+    "id": "viral_oly_10_exponent_tower",
+    "category": "Olympiad Math Shortcut",
+    "scout_query": "2^x + 4^x = 8^x olympiad math problem",
+    "benchmark_outlier_title": "A Nice Olympiad Exponential Equation: 2^x + 4^x = 8^x",
+    "thumbnail": {
+      "badge_top": "OLYMPIAD MATH",
+      "focal_label": "2ˣ+4ˣ=8ˣ",
+      "sub_tag": "FIND X",
+      "theme": "purple_cyan",
+      "visual_type": "exponential_olympiad"
+    },
+    "long_title": "Can You Solve 2^x + 4^x = 8^x? (Golden Ratio Olympiad Secret)",
+    "short_title": "Solve 2^x + 4^x = 8^x in 15 Seconds! #Shorts",
+    "short_hook": "This Olympiad problem looks impossible until you divide by 2^x!",
+    "desmos_expressions": [
+      "y = 2^x + 4^x",
+      "y = 8^x",
+      "x = log(2, (1 + sqrt(5))/2)"
+    ],
+    "stages": [
+      {
+        "stage_title": "Step 1: Divide Every Term by 2^x",
+        "problem": "Solve 2^x + 4^x = 8^x for real x.",
+        "trap": "Taking logarithms of a sum (log(2^x + 4^x) does NOT equal log(2^x) + log(4^x)!).",
+        "proof": "Since 2^x > 0 for all real x, divide both sides by 2^x: 1 + 2^x = 4^x. Now substitute u = 2^x, turning the equation into u^2 - u - 1 = 0!",
+        "visual_mode": "exponential_olympiad",
+        "params": {"x_sol": 0.6942}
+      },
+      {
+        "stage_title": "Step 2: The Golden Ratio Appears!",
+        "problem": "Solve u^2 - u - 1 = 0 and reject the negative root.",
+        "trap": "Keeping both quadratic roots without checking u = 2^x > 0.",
+        "proof": "The quadratic formula yields u = (1 ± sqrt(5))/2. Since 2^x must be positive, we take phi = (1 + sqrt(5))/2 ≈ 1.618. Thus x = log_2(phi) ≈ 0.6942.",
+        "visual_mode": "exponential_olympiad",
+        "params": {"x_sol": 0.6942}
+      },
+      {
+        "stage_title": "Visual Proof via Desmos Intersection",
+        "problem": "Graph y = 2^x + 4^x and y = 8^x together.",
+        "trap": "Missing why there is only one real intersection.",
+        "proof": "8^x grows strictly faster than 2^x + 4^x for x > 0, crossing at exactly one point (0.6942, 4.236).",
+        "visual_mode": "exponential_olympiad",
+        "params": {"x_sol": 0.6942}
+      },
+      {
+        "stage_title": "Bonus Challenge: Solve 3^x + 9^x = 27^x",
+        "problem": "Apply the exact same trick to 3^x + 9^x = 27^x.",
+        "trap": "Thinking the base changes the quadratic structure.",
+        "proof": "Dividing by 3^x gives 1 + 3^x = 9^x, so 3^x = phi again! Therefore x = log_3(phi) ≈ 0.438.",
+        "visual_mode": "exponential_olympiad",
+        "params": {"x_sol": 0.438}
+      },
+      {
+        "stage_title": "Universal Base-Tower Pattern",
+        "problem": "For any a > 1, what solves a^x + (a^2)^x = (a^3)^x?",
+        "trap": "Re-deriving from scratch each contest.",
+        "proof": "Always x = log_a((1 + sqrt(5))/2). Memorize the substitution u = a^x and you crack any geometric exponential equation in seconds.",
+        "visual_mode": "exponential_olympiad",
+        "params": {"x_sol": 0.6942}
+      }
+    ]
+  },
+  {
+    "id": "viral_calc_05_gabriels_horn",
+    "category": "Calculus Paradox",
+    "scout_query": "gabriel's horn paradox infinite surface finite volume",
+    "benchmark_outlier_title": "Gabriel's Horn: Finite Volume, Infinite Surface Area",
+    "thumbnail": {
+      "badge_top": "MATH PARADOX",
+      "focal_label": "V=π | A=∞",
+      "sub_tag": "HOW IS THIS REAL?",
+      "theme": "cyan_red",
+      "visual_type": "gabriels_horn"
+    },
+    "long_title": "You Can Fill This Shape With Paint, But Never Paint It (Gabriel's Horn)",
+    "short_title": "Finite Volume, Infinite Surface Area?! #Shorts",
+    "short_hook": "One bucket of paint fills this shape, yet all the paint in the universe can't coat it!",
+    "desmos_expressions": [
+      "y = 1/x {x >= 1}",
+      "y = -1/x {x >= 1}"
+    ],
+    "stages": [
+      {
+        "stage_title": "The Painter's Paradox Explained Visually",
+        "problem": "Revolve y = 1/x for x >= 1 around the x-axis. Why is volume finite while area is infinite?",
+        "trap": "Assuming infinite length automatically forces infinite volume.",
+        "proof": "Volume integrates (1/x)^2 = 1/x^2, which shrinks fast enough that pi * integral(1 to inf) 1/x^2 dx = pi! Surface area integrates 1/x, and the harmonic integral diverges to infinity!",
+        "visual_mode": "gabriels_horn",
+        "params": {"vol": 3.14159}
+      },
+      {
+        "stage_title": "Comparing 1/x vs 1/x^2 in Desmos",
+        "problem": "Compare the area under y = 1/x and y = 1/x^2 starting at x = 1.",
+        "trap": "Thinking both tails look identical so both must converge.",
+        "proof": "At x = 100, 1/x = 0.01 while 1/x^2 = 0.0001. That quadratic decay makes all the difference between finite pi and infinite divergence.",
+        "visual_mode": "harmonic_vs_p2",
+        "params": {}
+      },
+      {
+        "stage_title": "Zeno's Infinite Sum: 1/2 + 1/4 + 1/8 + ... = 1",
+        "problem": "How can infinitely many positive pieces add up to exactly 1?",
+        "trap": "Confusing infinite number of terms with infinite total sum.",
+        "proof": "Split a 1x1 square in half repeatedly. Every remaining gap shrinks by 50%, converging smoothly to 1.",
+        "visual_mode": "zeno_square",
+        "params": {}
+      },
+      {
+        "stage_title": "Why Real Paint Resolves the Paradox",
+        "problem": "Wait—if you fill Gabriel's Horn with pi units of paint, doesn't the paint touch the inside wall?",
+        "trap": "Forgetting that real paint molecules have non-zero thickness!",
+        "proof": "Once the horn narrows thinner than a single atom of paint, paint can no longer coat or fill the tip—only an ideal mathematical fluid of zero thickness fills it.",
+        "visual_mode": "gabriels_horn",
+        "params": {"vol": 3.14159}
+      },
+      {
+        "stage_title": "The P-Series Convergence Golden Rule",
+        "problem": "For integral of 1/x^p from 1 to infinity, when does it converge?",
+        "trap": "Testing endpoints incorrectly on AP Calculus BC exams.",
+        "proof": "Strictly p > 1 converges to 1/(p-1); p <= 1 diverges to infinity. One rule unlocks every improper integral on calculus exams.",
+        "visual_mode": "harmonic_vs_p2",
+        "params": {}
+      }
+    ]
+  },
+  {
+    "id": "viral_alg_08_percent_paradox",
+    "category": "Viral Logic Paradox",
+    "scout_query": "potato paradox math 99 percent water",
+    "benchmark_outlier_title": "The Potato Paradox: Why 100kg Becomes 50kg",
+    "thumbnail": {
+      "badge_top": "BRAIN MELT",
+      "focal_label": "100→50kg",
+      "sub_tag": "99% TO 98%",
+      "theme": "red_gold",
+      "visual_type": "potato_paradox"
+    },
+    "long_title": "The 99% to 98% Potato Paradox (Why Intuition Fails Every Time)",
+    "short_title": "99% Water Drops to 98%: Why 100kg Becomes 50kg! #Shorts",
+    "short_hook": "100 kg of potatoes are 99% water. They dry to 98% water. How much do they weigh now?",
+    "desmos_expressions": [
+      "y = 1 / (1 - x) {0 <= x < 1}",
+      "(0.98, 50)",
+      "(0.99, 100)"
+    ],
+    "stages": [
+      {
+        "stage_title": "The Famous 99% -> 98% Weight Illusion",
+        "problem": "You have 100 kg of potatoes that are 99% water. After drying, they are 98% water. What is the new total weight?",
+        "trap": "Almost everyone guesses 98 kg or 99 kg because 99% dropped by only 1%!",
+        "proof": "Track the SOLID matter, not the water! At 99% water, 1% is solid = 1 kg. After drying, the 1 kg solid NEVER evaporates—it now represents 2% of the new total weight. If 2% = 1 kg, then 100% = 50 kg!",
+        "visual_mode": "potato_paradox",
+        "params": {"solid": 1, "new_total": 50}
+      },
+      {
+        "stage_title": "Graphing the Hyperbola W = 1 / (1 - p) in Desmos",
+        "problem": "Plot Total Weight W = 1 / (1 - p) as water fraction p approaches 1.",
+        "trap": "Assuming linear percentage changes give linear weight changes.",
+        "proof": "Because (1 - p) sits in the denominator, moving from p = 0.99 to p = 0.98 doubles the solid percentage from 1% to 2%, slashing total weight strictly in half!",
+        "visual_mode": "potato_paradox",
+        "params": {"solid": 1, "new_total": 50}
+      },
+      {
+        "stage_title": "Paradox 2: Up 20%, Down 20% Is NOT Zero!",
+        "problem": "A stock rises 20% on Monday and drops 20% on Tuesday. Are you back even?",
+        "trap": "Adding +20% - 20% = 0%.",
+        "proof": "$100 * 1.20 = $120. Dropping 20% of $120 loses $24, leaving $96 — a permanent 4% loss!",
+        "visual_mode": "percent_asymmetry",
+        "params": {}
+      },
+      {
+        "stage_title": "Paradox 3: The 100% Markup vs 50% Discount",
+        "problem": "If a store marks up a $50 item by 100%, what discount brings it back to $50?",
+        "trap": "Thinking 100% up requires 100% down.",
+        "proof": "$50 -> $100 requires only a 50% discount! Percentages always depend on the current base.",
+        "visual_mode": "percent_asymmetry",
+        "params": {}
+      },
+      {
+        "stage_title": "The Invariant Quantity Rule",
+        "problem": "How to solve every mixture/evaporation SAT word problem in 10 seconds.",
+        "trap": "Setting up equations around the quantity that changes.",
+        "proof": "Always write your equation around the INVARIANT component (solid weight, pure acid, etc.) that stays constant before and after.",
+        "visual_mode": "potato_paradox",
+        "params": {"solid": 1, "new_total": 50}
+      }
+    ]
+  },
+  {
+    "id": "viral_geom_11_lunes_hippocrates",
+    "category": "Geometry Visual Proof",
+    "scout_query": "shaded crescent area right triangle semicircle puzzle",
+    "benchmark_outlier_title": "Find the Shaded Area WITHOUT Pi (Lunes of Hippocrates)",
+    "thumbnail": {
+      "badge_top": "NO PI NEEDED!",
+      "focal_label": "SHADED = ?",
+      "sub_tag": "3-4-5 SECRET",
+      "theme": "emerald_dark",
+      "visual_type": "lunes_hippocrates"
+    },
+    "long_title": "Find This Curved Area Without Using Pi! (2,400-Year-Old Geometry Trick)",
+    "short_title": "Curved Area WITHOUT Pi?! Ancient Math Trick! #Shorts",
+    "short_hook": "How can two curved moon shapes equal the exact area of a straight triangle?",
+    "desmos_expressions": [
+      "(x - 1.5)^2 + y^2 = 2.25",
+      "x^2 + (y - 2)^2 = 4",
+      "(x - 1.5)^2 + (y - 2)^2 = 6.25"
+    ],
+    "stages": [
+      {
+        "stage_title": "The Curved Crescent Trap (3-4-5 Right Triangle)",
+        "problem": "Semicircles are drawn outward on legs 3 and 4, and inward on hypotenuse 5. Find the total area of the two shaded crescents.",
+        "trap": "Computing 3 separate semicircle areas with pi and getting lost in decimals.",
+        "proof": "By Pythagoras, Semicircle(a) + Semicircle(b) = Semicircle(c)! Adding the triangle area and subtracting Semicircle(c) cancels ALL pi terms completely. Total Crescent Area = Triangle Area = (1/2) * 3 * 4 = 6!",
+        "visual_mode": "lunes_hippocrates",
+        "params": {"a": 3, "b": 4, "c": 5, "area": 6}
+      },
+      {
+        "stage_title": "Why Pi Cancels Out Every Single Time",
+        "problem": "Check the algebraic cancellation for any right triangle with legs a, b and hypotenuse c.",
+        "trap": "Forgetting that semicircle area scales with r^2 = (side/2)^2.",
+        "proof": "Shaded = (pi/8)(a^2 + b^2 - c^2) + (1/2)ab. Since a^2 + b^2 = c^2, the pi bracket is identically ZERO!",
+        "visual_mode": "lunes_hippocrates",
+        "params": {"a": 3, "b": 4, "c": 5, "area": 6}
+      },
+      {
+        "stage_title": "Variation 2: 5-12-13 Triangle Crescents",
+        "problem": "Scale the right triangle to legs 5 and 12. What is the new shaded crescent area?",
+        "trap": "Re-calculating circular segments from scratch.",
+        "proof": "Immediately equals (1/2) * 5 * 12 = 30 square units—zero pi required.",
+        "visual_mode": "lunes_hippocrates",
+        "params": {"a": 5, "b": 12, "c": 13, "area": 30}
+      },
+      {
+        "stage_title": "Plot the Exact Circles in Desmos",
+        "problem": "Graph all three semicircles on a 3-4-5 triangle on the coordinate plane.",
+        "trap": "Misplacing the hypotenuse circle center.",
+        "proof": "Center of hypotenuse circle is the midpoint (1.5, 2) with radius 2.5, passing directly through (0,0), (3,0), and (0,4).",
+        "visual_mode": "lunes_hippocrates",
+        "params": {"a": 3, "b": 4, "c": 5, "area": 6}
+      },
+      {
+        "stage_title": "Exam Takeaway: Area Conservation by Subtraction",
+        "problem": "Whenever an exam asks for shaded curved regions minus a polygon...",
+        "trap": "Jumping straight into integration or arc trigonometry.",
+        "proof": "Write Total = Parts Sum - Overlap. Watch for Pythagorean cancellation before touching pi.",
+        "visual_mode": "lunes_hippocrates",
+        "params": {"a": 3, "b": 4, "c": 5, "area": 6}
+      }
+    ]
+  },
+  {
+    "id": "viral_alg_07_quadratic_hack",
+    "category": "Algebra & Desmos Hack",
+    "scout_query": "solve quadratic without formula trick",
+    "benchmark_outlier_title": "The Simple Trick That Replaces the Quadratic Formula",
+    "thumbnail": {
+      "badge_top": "STOP USING THIS",
+      "focal_label": "x²-10x+21",
+      "sub_tag": "5-SEC SYMMETRY",
+      "theme": "gold_navy",
+      "visual_type": "parabola_symmetry"
+    },
+    "long_title": "Why You Never Need the Quadratic Formula Again (Symmetry + Desmos)",
+    "short_title": "The 5-Second Symmetry Trick for Quadratics! #Shorts",
+    "short_hook": "Forget memorizing -b ± sqrt(b^2 - 4ac)! Use parabola symmetry instead.",
+    "desmos_expressions": [
+      "y = x^2 - 10x + 21",
+      "x = 5",
+      "(3, 0), (7, 0)"
+    ],
+    "stages": [
+      {
+        "stage_title": "Symmetry Method: Solve x^2 - 10x + 21 = 0",
+        "problem": "Find the roots of x^2 - 10x + 21 = 0 using only vertex symmetry.",
+        "trap": "Plugging into the full quadratic formula and computing discriminant steps.",
+        "proof": "The roots always average to -b/2 = 5! So the roots are (5 - u) and (5 + u). Their product must equal c = 21: (5 - u)(5 + u) = 25 - u^2 = 21 => u^2 = 4 => u = 2. Roots: 5 - 2 = 3 and 5 + 2 = 7!",
+        "visual_mode": "parabola_symmetry",
+        "params": {"mid": 5, "u": 2, "c": 21}
+      },
+      {
+        "stage_title": "Even When Roots Are Irrational: x^2 - 6x + 4 = 0",
+        "problem": "Solve x^2 - 6x + 4 = 0 with the exact same 2-line symmetry trick.",
+        "trap": "Getting messy fractions under the radical.",
+        "proof": "Midpoint is 3. (3 - u)(3 + u) = 4 => 9 - u^2 = 4 => u = sqrt(5). Roots: 3 ± sqrt(5) in 5 seconds!",
+        "visual_mode": "parabola_symmetry",
+        "params": {"mid": 3, "u": 2.236, "c": 4}
+      },
+      {
+        "stage_title": "Visualizing (m - u)(m + u) = c on Desmos",
+        "problem": "See why moving the vertex downward splits the x-intercepts symmetrically.",
+        "trap": "Treating roots and vertex as unrelated formulas.",
+        "proof": "The axis of symmetry x = m cuts the parabola down the middle, so both roots sit equidistant ±u from m.",
+        "visual_mode": "parabola_symmetry",
+        "params": {"mid": 5, "u": 2, "c": 21}
+      },
+      {
+        "stage_title": "When Leading Coefficient a ≠ 1: 2x^2 - 12x + 10 = 0",
+        "problem": "Divide by 2 first, or slide across the vertex in Desmos.",
+        "trap": "Forgetting to divide c by a before taking product.",
+        "proof": "Dividing by 2 gives x^2 - 6x + 5 = 0. Midpoint 3: 9 - u^2 = 5 => u = 2 => roots 1 and 5.",
+        "visual_mode": "parabola_symmetry",
+        "params": {"mid": 3, "u": 2, "c": 5}
+      },
+      {
+        "stage_title": "Desmos Instant Root & Discriminant Check",
+        "problem": "How to tell if a quadratic has 0, 1, or 2 real roots instantly.",
+        "trap": "Sign errors inside b^2 - 4ac.",
+        "proof": "Graph y = ax^2 + bx + c in Desmos: 2 x-intercepts = 2 real roots; tangent vertex = 1 root; floating parabola = 0 real roots.",
+        "visual_mode": "parabola_symmetry",
+        "params": {"mid": 5, "u": 2, "c": 21}
+      }
+    ]
+  },
+  {
+    "id": "viral_phys_09_fastest_slide",
+    "category": "Calculus & Physics Visual",
+    "scout_query": "brachistochrone curve fastest descent visual",
+    "benchmark_outlier_title": "The Brachistochrone: Why Curved Beats Straight",
+    "thumbnail": {
+      "badge_top": "FASTEST PATH?",
+      "focal_label": "CURVE WINS!",
+      "sub_tag": "GRAVITY PARADOX",
+      "theme": "purple_cyan",
+      "visual_type": "brachistochrone_race"
+    },
+    "long_title": "Why a Curved Slide Beats a Straight Line Under Gravity (Brachistochrone)",
+    "short_title": "Shortest Path Is NOT the Fastest?! #Shorts",
+    "short_hook": "Two balls roll from A to B under gravity. Why does the longer curved track win?",
+    "desmos_expressions": [
+      "y = -x",
+      "(t - sin(t), -(1 - cos(t)))"
+    ],
+    "stages": [
+      {
+        "stage_title": "The Straight Line vs Cycloid Race",
+        "problem": "Between point A (0, 2) and point B (pi, 0), which slide gets a marble there fastest?",
+        "trap": "Assuming the shortest distance (straight line) must take the shortest time.",
+        "proof": "Time = Distance / Speed! By dropping steeply at the very beginning, the cycloid gains huge early kinetic velocity, outrunning the straight-line marble effortlessly.",
+        "visual_mode": "brachistochrone_race",
+        "params": {}
+      },
+      {
+        "stage_title": "Why a Vertical Drop + Flat Track Still Loses",
+        "problem": "If early speed is good, why not drop straight down first and then go horizontal?",
+        "trap": "Optimizing initial speed while ignoring the huge extra path length.",
+        "proof": "A sharp 90-degree drop creates too much total distance. The optimal trade-off found by Bernoulli via Calculus of Variations is the Cycloid.",
+        "visual_mode": "brachistochrone_race",
+        "params": {}
+      },
+      {
+        "stage_title": "Graphing the Cycloid Parametrically in Desmos",
+        "problem": "Plot x(t) = R(t - sin t), y(t) = -R(1 - cos t) from t = 0 to pi.",
+        "trap": "Trying to write y explicitly as a function of x.",
+        "proof": "Desmos plots parametric tuples (t - sin(t), -(1 - cos(t))) natively—the exact path traced by a point on a rolling wheel.",
+        "visual_mode": "brachistochrone_race",
+        "params": {}
+      },
+      {
+        "stage_title": "The Tautochrone Secret: Equal Time from Anywhere",
+        "problem": "Drop two marbles at different heights on the same cycloid ramp.",
+        "trap": "Expecting the higher marble to arrive later.",
+        "proof": "Astonishingly, both marbles reach the bottom at the EXACT same instant—making the cycloid both the fastest curve and an equal-time pendulum!",
+        "visual_mode": "brachistochrone_race",
+        "params": {}
+      },
+      {
+        "stage_title": "Real-World Engineering Applications",
+        "problem": "Where does this 1696 math duel appear today?",
+        "trap": "Thinking it is only a textbook curiosity.",
+        "proof": "Used in skatepark half-pipes, rollercoaster launch drops, and optical light refraction (Snell's Law).",
+        "visual_mode": "brachistochrone_race",
+        "params": {}
+      }
+    ]
+  },
+  {
+    "id": "viral_stat_12_simpsons_paradox",
+    "category": "Statistics & Data Paradox",
+    "scout_query": "simpsons paradox visual explanation data",
+    "benchmark_outlier_title": "Simpson's Paradox: How Data Lies Completely",
+    "thumbnail": {
+      "badge_top": "DATA ILLUSION",
+      "focal_label": "TREND FLIPS!",
+      "sub_tag": "SIMPSON'S PARADOX",
+      "theme": "split_red_green",
+      "visual_type": "simpsons_paradox"
+    },
+    "long_title": "How Combining Two Falling Trends Makes Them Rise (Simpson's Paradox)",
+    "short_title": "How Statistics Completely Flip Upside Down! #Shorts",
+    "short_hook": "Player A beats Player B in both seasons—yet Player B has the higher total average!",
+    "desmos_expressions": [
+      "y_1 ~ m_1 x_1 + b_1",
+      "y_2 ~ m_2 x_2 + b_2"
+    ],
+    "stages": [
+      {
+        "stage_title": "The Batting Average Paradox",
+        "problem": "Player A has a higher batting average than Player B in Year 1 AND in Year 2. Can Player B still win overall?",
+        "trap": "Assuming weighted averages preserve the order of both individual seasons.",
+        "proof": "YES! Suppose in Year 1, Player A hits 20/100 (20%) while Player B hits 1/10 (10%)—A wins Year 1! In Year 2, Player A hits 9/10 (90%) while Player B hits 80/100 (80%)—A wins Year 2 too! Yet across both seasons combined, A has 29/110 (26.4%) while B has 81/110 (73.6%)!",
+        "visual_mode": "simpsons_paradox",
+        "params": {}
+      },
+      {
+        "stage_title": "Exact Verified Numbers: Test Pass Rate Example",
+        "problem": "Group A scores 9/10 (90%) Easy, 20/100 (20%) Hard = 29/110 (26.4%). Group B scores 80/100 (80%) Easy, 1/10 (10%) Hard = 81/110 (73.6%).",
+        "trap": "Comparing raw aggregate totals without checking the confounding variable (difficulty mix).",
+        "proof": "Group A beats Group B in BOTH Easy (90% > 80%) and Hard (20% > 10%), yet Group B wins overall (73.6% vs 26.4%) because Group B took mostly Easy tests!",
+        "visual_mode": "simpsons_paradox",
+        "params": {}
+      },
+      {
+        "stage_title": "Desmos Regression Reversal Visual",
+        "problem": "Plot two negatively sloped clusters in Desmos and run one combined linear regression.",
+        "trap": "Running one global regression line across hidden subgroups.",
+        "proof": "Each subgroup slopes downward individually, while the combined regression line tilts sharply upward across the gap.",
+        "visual_mode": "simpsons_paradox",
+        "params": {}
+      },
+      {
+        "stage_title": "AP Statistics Exam Warning: Lurking Variables",
+        "problem": "How does College Board test Simpson's Paradox on AP Stats FRQs?",
+        "trap": "Reporting correlation without checking two-way table disaggregation.",
+        "proof": "Always segment two-way tables by confounding variables before drawing conclusions.",
+        "visual_mode": "simpsons_paradox",
+        "params": {}
+      },
+      {
+        "stage_title": "3-Step Defense Against Misleading Charts",
+        "problem": "How to spot Simpson's Paradox in real news & business dashboards.",
+        "trap": "Trusting aggregated KPIs blindly.",
+        "proof": "Check subgroup sizes, look for lurking variables, and never average percentages directly without weights.",
+        "visual_mode": "simpsons_paradox",
+        "params": {}
+      }
+    ]
+  }
+]

@@ -1,9 +1,8 @@
 name: 16 Acoustic Math 1080p Video Masterclass Engine
 
 on:
-  schedule:
-    # Daily automated schedule at 14:00 UTC (10:00 AM EST / 3:00 PM GMT / 7:30 PM IST - Peak Long-Form Publishing Window)
-    - cron: '0 14 * * *'
+  # Daily schedule disabled to prevent re-uploading the same video every day.
+  # Trigger manually via workflow_dispatch when needed.
   workflow_dispatch:
     inputs:
       render_mode:

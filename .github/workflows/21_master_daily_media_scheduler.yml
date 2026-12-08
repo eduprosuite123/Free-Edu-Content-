@@ -1,20 +1,20 @@
-name: "21 - Master Daily 4-Slot Media Scheduler (3 Reels + 1 Long)"
+name: "21 - Master Daily 4-Slot Packaging-First Scheduler (3 Shorts/Reels + 1 Long)"
 
 on:
   schedule:
-    # Slot 1: 03:47 UTC = 09:17 AM IST / 11:17 PM EST (Morning Reel #1)
+    # Slot 1: 03:47 UTC = 09:17 AM IST (Morning Viral Math Short/Reel #1)
     - cron: '47 3 * * *'
-    # Slot 2: 09:13 UTC = 02:43 PM IST / 04:43 AM EST (Afternoon Reel #2)
+    # Slot 2: 09:13 UTC = 02:43 PM IST (Afternoon Viral Math Short/Reel #2)
     - cron: '13 9 * * *'
-    # Slot 3: 13:03 UTC = 06:33 PM IST / 08:33 AM EST (Peak Evening 1 Long-Form Masterclass)
+    # Slot 3: 13:03 UTC = 06:33 PM IST (Peak Evening 1 Long-Form Thumbnail-First Video)
     - cron: '3 13 * * *'
-    # Slot 4: 16:07 UTC = 09:37 PM IST / 11:07 AM EST (Night Reel #3)
+    # Slot 4: 16:07 UTC = 09:37 PM IST (Night Viral Math Short/Reel #3)
     - cron: '7 16 * * *'
 
   workflow_dispatch:
     inputs:
       target_slot:
-        description: "Target slot to execute (or auto based on UTC hour)"
+        description: "Target slot to execute (or auto)"
         required: true
         default: "auto"
         type: choice
@@ -43,9 +43,9 @@ permissions:
 
 jobs:
   execute-daily-slot:
-    name: "Execute Daily Scheduled Media Slot"
+    name: "Scout Thumbnail -> Plan Title -> Render & Publish"
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 45
 
     steps:
       - name: "Checkout Repository"
@@ -65,9 +65,9 @@ jobs:
       - name: "Install Dependencies"
         run: |
           python -m pip install --upgrade pip
-          pip install moviepy pillow matplotlib numpy requests gTTS python-dotenv pydantic
+          pip install moviepy pillow matplotlib numpy requests gTTS python-dotenv pydantic edge-tts gradio_client
 
-      - name: "Determine and Execute Slot"
+      - name: "Execute Thumbnail-First Scout, Render & Publish"
         env:
           YOUTUBE_CLIENT_SECRETS: ${{ secrets.YOUTUBE_CLIENT_SECRETS }}
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
@@ -83,11 +83,23 @@ jobs:
           python -c "
           import os, sys, datetime, subprocess
 
+          cron_expr = '${{ github.event.schedule }}'
           slot_arg = '${{ github.event.inputs.target_slot }}' or 'auto'
           privacy = '${{ github.event.inputs.privacy_status }}' or 'public'
-          cur_hour = datetime.datetime.now(datetime.timezone.utc).hour
 
-          if slot_arg == 'auto':
+          cron_map = {
+              '47 3 * * *': 'slot1_morning_reel',
+              '13 9 * * *': 'slot2_afternoon_reel',
+              '3 13 * * *': 'slot3_evening_long',
+              '7 16 * * *': 'slot4_night_reel',
+          }
+
+          if slot_arg != 'auto':
+              active_slot = slot_arg
+          elif cron_expr in cron_map:
+              active_slot = cron_map[cron_expr]
+          else:
+              cur_hour = datetime.datetime.now(datetime.timezone.utc).hour
               if 2 <= cur_hour <= 6:
                   active_slot = 'slot1_morning_reel'
               elif 7 <= cur_hour <= 11:
@@ -96,22 +108,26 @@ jobs:
                   active_slot = 'slot3_evening_long'
               else:
                   active_slot = 'slot4_night_reel'
-          else:
-              active_slot = slot_arg
 
-          print(f'=== ACTIVATING SLOT: {active_slot} (UTC Hour: {cur_hour}) ===')
+          print(f'=== ACTIVATING PACKAGING-FIRST SLOT: {active_slot} (cron={cron_expr!r}) ===')
 
-          if active_slot == 'slot3_evening_long':
-              print('Executing Slot 3: Long-Form Video Masterclass...')
-              cmd = [sys.executable, 'scripts/render_sat_desmos_masterclass.py', '--full']
-              subprocess.run(cmd, check=True)
-              pub_cmd = [sys.executable, 'scripts/publish_sat_desmos_masterclass.py', '--privacy-status', privacy]
-              subprocess.run(pub_cmd, check=True)
-          else:
-              print(f'Executing Reel/Short Slot ({active_slot})...')
-              # Run daily social autopost for multi-channel video reel distribution
-              cmd = [sys.executable, 'scripts/daily_social_autopost.py', '--mode', 'live', '--slot', active_slot]
-              # If daily_social_autopost finishes or handles it, proceed
-              res = subprocess.run(cmd)
+          fmt = 'long' if active_slot == 'slot3_evening_long' else 'short'
+
+          # Step 1: Scout Viral Thumbnails & Titles (Deduplicated against channel history)
+          subprocess.run([sys.executable, 'scripts/viral_thumbnail_packaging_scout.py', '--format', fmt], check=True)
+
+          # Step 2: Generate 1280x720 High-CTR Thumbnail + Aligned Video + Upload Both to YouTube
+          subprocess.run([sys.executable, 'scripts/render_and_publish_viral_packaged_video.py', '--publish', '--privacy', privacy], check=True)
+
+          # Step 3: For Reel slots, also trigger multi-channel social distribution
+          if fmt == 'short':
+              res = subprocess.run([sys.executable, 'scripts/daily_social_autopost.py', '--mode', 'live', '--slot', active_slot])
               print('Social autopost exit code:', res.returncode)
           "
+
+      - name: "Persist Published History & Scout Receipts"
+        run: |
+          git config --global user.name 'github-actions[bot]'
+          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          git add data/
+          git diff --staged --quiet || (git commit -m "chore(history): update published_video_history and scout report [skip ci]" && git pull --rebase origin main && git push origin main)

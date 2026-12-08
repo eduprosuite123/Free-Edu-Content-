@@ -142,6 +142,36 @@ def upload_desmos_video(privacy_status: str = "public"):
         res_data = up_resp.json()
         video_id = res_data.get("id")
         watch_url = f"https://youtu.be/{video_id}"
+
+        # Generate and upload high-CTR 1280x720 custom thumbnail for Desmos 3D episode
+        try:
+            from PIL import Image, ImageDraw, ImageFont
+            thumb_path = OUTPUT_DIR / f"thumb_desmos_3d_{video_id}.jpg"
+            img = Image.new("RGB", (1280, 720), (9, 14, 26))
+            draw = ImageDraw.Draw(img)
+            try:
+                f_big = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 72)
+                f_badge = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 40)
+            except Exception:
+                f_big = ImageFont.load_default()
+                f_badge = ImageFont.load_default()
+            draw.rounded_rectangle([(50, 60), (540, 145)], radius=16, fill=(220, 38, 38), outline=(255, 255, 255), width=4)
+            draw.text((295, 102), "DESMOS 3D HACK", font=f_badge, fill=(255, 255, 255), anchor="mm")
+            short_t = title.split(":")[0][:18].upper()
+            draw.text((640, 360), short_t, font=f_big, fill=(250, 204, 21), anchor="mm", stroke_width=6, stroke_fill=(0, 0, 0))
+            draw.rounded_rectangle([(50, 560), (620, 645)], radius=16, fill=(56, 189, 248), outline=(255, 255, 255), width=3)
+            draw.text((335, 602), "PURE MATH VISUALIZED", font=f_badge, fill=(9, 14, 26), anchor="mm")
+            img.save(str(thumb_path), quality=95)
+            with open(thumb_path, "rb") as tf:
+                t_resp = requests.post(
+                    f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={video_id}&uploadType=media",
+                    headers={"Authorization": f"Bearer {access_token}", "Content-Type": "image/jpeg"},
+                    data=tf.read(),
+                    timeout=30
+                )
+            print(f"[+] Custom Desmos 3D Thumbnail upload HTTP {t_resp.status_code}")
+        except Exception as te:
+            print(f"[WARN] Custom Desmos 3D Thumbnail skipped: {te}")
         print(f"\n================================================================================")
         print(f"🎉 [SUCCESS] DESMOS 3D MASTERCLASS IS LIVE ON YOUTUBE!")
         print(f"================================================================================")
