@@ -194,7 +194,7 @@
     "benchmark_outlier_title": "The Desmos Trick That Solves 40% of SAT Math",
     "thumbnail": {
       "badge_top": "NO FORMULAS!",
-      "focal_label": "y1 ~ ax1²+b",
+      "focal_label": "y1~ax1^2+b",
       "sub_tag": "5-SEC SAT HACK",
       "theme": "emerald_dark",
       "visual_type": "desmos_regression_curve"
@@ -319,7 +319,7 @@
     "benchmark_outlier_title": "A Nice Olympiad Exponential Equation: 2^x + 4^x = 8^x",
     "thumbnail": {
       "badge_top": "OLYMPIAD MATH",
-      "focal_label": "2ˣ+4ˣ=8ˣ",
+      "focal_label": "2^x+4^x=8^x",
       "sub_tag": "FIND X",
       "theme": "purple_cyan",
       "visual_type": "exponential_olympiad"

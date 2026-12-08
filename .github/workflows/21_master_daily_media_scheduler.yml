@@ -113,16 +113,11 @@ jobs:
 
           fmt = 'long' if active_slot == 'slot3_evening_long' else 'short'
 
-          # Step 1: Scout Viral Thumbnails & Titles (Deduplicated against channel history)
-          subprocess.run([sys.executable, 'scripts/viral_thumbnail_packaging_scout.py', '--format', fmt], check=True)
+          # Step 1: Scout Viral Thumbnails & Titles (90-Day Non-Repeating Track per Slot)
+          subprocess.run([sys.executable, 'scripts/viral_thumbnail_packaging_scout.py', '--format', fmt, '--slot', active_slot], check=True)
 
           # Step 2: Generate 1280x720 High-CTR Thumbnail + Aligned Video + Upload Both to YouTube
           subprocess.run([sys.executable, 'scripts/render_and_publish_viral_packaged_video.py', '--publish', '--privacy', privacy], check=True)
-
-          # Step 3: For Reel slots, also trigger multi-channel social distribution
-          if fmt == 'short':
-              res = subprocess.run([sys.executable, 'scripts/daily_social_autopost.py', '--mode', 'live', '--slot', active_slot])
-              print('Social autopost exit code:', res.returncode)
           "
 
       - name: "Persist Published History & Scout Receipts"

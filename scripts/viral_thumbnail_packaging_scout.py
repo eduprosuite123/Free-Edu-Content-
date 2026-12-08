@@ -31,9 +31,17 @@ if sys.stdout.encoding and sys.stdout.encoding.lower() != 'utf-8':
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "data"
 BANK_PATH = DATA_DIR / "viral_math_packaging_bank.json"
+QUEUE_90_PATH = DATA_DIR / "desmos_90_day_queue.json"
 HISTORY_PATH = DATA_DIR / "published_video_history.json"
 SCOUT_REPORT_PATH = DATA_DIR / "viral_thumbnail_scout_report.json"
 ACTIVE_PLAN_PATH = DATA_DIR / "active_viral_packaging_plan.json"
+
+SLOT_TO_TRACK = {
+    "slot1_morning_reel": "morning_puzzle",
+    "slot2_afternoon_reel": "afternoon_desmos",
+    "slot3_evening_long": "evening_long",
+    "slot4_night_reel": "night_hack",
+}
 
 
 def get_youtube_access_token():
@@ -201,15 +209,33 @@ def select_next_blueprint(bank: list, history: dict, own_titles: set, fmt: str) 
     return candidates[0]
 
 
+def load_candidate_pool(fmt: str, slot: str = "") -> list:
+    """Load 90-day non-repeating track if available, else flagship bank."""
+    if QUEUE_90_PATH.exists():
+        try:
+            with open(QUEUE_90_PATH, "r", encoding="utf-8") as f:
+                qdata = json.load(f)
+            tracks = qdata.get("tracks", {})
+            if slot in SLOT_TO_TRACK and tracks.get(SLOT_TO_TRACK[slot]):
+                return tracks[SLOT_TO_TRACK[slot]]
+            default_track = "evening_long" if fmt == "long" else "morning_puzzle"
+            if tracks.get(default_track):
+                return tracks[default_track]
+        except Exception as e:
+            print(f"[WARN] Could not load 90-day queue ({e}), falling back to flagship bank.")
+    with open(BANK_PATH, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
 def main():
     parser = argparse.ArgumentParser(description="Viral Thumbnail & Packaging-First Scout")
     parser.add_argument("--format", choices=["long", "short"], default="long", help="Target video format")
+    parser.add_argument("--slot", default="", help="Optional daily slot (slot1_morning_reel .. slot4_night_reel)")
     parser.add_argument("--topic-id", default="", help="Optional explicit blueprint ID override")
     args = parser.parse_args()
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
-    with open(BANK_PATH, "r", encoding="utf-8") as f:
-        bank = json.load(f)
+    bank = load_candidate_pool(args.format, args.slot)
 
     history = load_history()
     access_token = get_youtube_access_token()

@@ -257,6 +257,24 @@ def render_visual_diagram(visual_mode: str, params: dict, out_path: Path, is_thu
         ax.set_xlim(-0.2, 3.4)
         ax.set_ylim(-2.3, 0.3)
 
+    elif visual_mode == "desmos_3d_parametric":
+        # Stylized 3D wireframe projection curve customized by episode seed
+        seed = params.get("seed", 1)
+        u = np.linspace(0, 2 * np.pi, 36)
+        v = np.linspace(0, 2 * np.pi, 36)
+        U, V = np.meshgrid(u, v)
+        R_maj = 2.5 + (seed % 3) * 0.4
+        r_min = 0.9 + (seed % 4) * 0.15
+        k = (seed % 5) + 1
+        X = (R_maj + r_min * np.cos(V)) * np.cos(U + 0.15 * k * np.sin(V))
+        Y = (R_maj + r_min * np.cos(V)) * np.sin(U) * 0.7 + r_min * np.sin(V) * 0.8
+        for i in range(0, 36, 3):
+            ax.plot(X[i, :], Y[i, :], color="#38BDF8", linewidth=1.6, alpha=0.85)
+            ax.plot(X[:, i], Y[:, i], color="#FACC15" if i % 2 == 0 else "#34D399", linewidth=1.4, alpha=0.75)
+        ax.set_aspect("equal")
+        ax.set_xlim(-4.5, 4.5)
+        ax.set_ylim(-4.0, 4.0)
+
     else:
         # Simpson's paradox or generic trend reversal
         ax.plot([1, 3], [8, 6], color="#EF4444", linewidth=4)
@@ -485,12 +503,22 @@ def get_youtube_token():
     return resp.json()["access_token"]
 
 
+def _sanitize_yt_text(text: str) -> str:
+    """YouTube Data API v3 rejects raw '<' and '>' angle brackets with HTTP 400."""
+    return (
+        text.replace("<=", "≤")
+        .replace(">=", "≥")
+        .replace("<", "＜")
+        .replace(">", "＞")
+    )
+
+
 def publish_to_youtube(plan: dict, video_path: Path, thumb_path: Path, privacy: str):
     token = get_youtube_token()
     file_size = video_path.stat().st_size
 
     chapters_text = "\n".join(plan.get("chapters", []))
-    desc = (
+    raw_desc = (
         f"{plan['title']}\n\n"
         f"Visual proof and Desmos verification for {plan['category']}.\n\n"
         + (f"⏱️ CHAPTERS:\n{chapters_text}\n\n" if chapters_text else "")
@@ -499,8 +527,10 @@ def publish_to_youtube(plan: dict, video_path: Path, thumb_path: Path, privacy: 
         + "\n\nFree Study Guides & Exam Simulators: https://eduprosuite.pro\n"
         "#MathPuzzle #Desmos #Geometry #SATMath #VisualMath"
     )
+    desc = _sanitize_yt_text(raw_desc)[:4900]
+    clean_title = _sanitize_yt_text(plan["title"])[:100]
 
-    tags = ["math puzzle", "desmos", "visual math", "geometry trick", plan["category"].lower()]
+    tags = [_sanitize_yt_text(t) for t in ["math puzzle", "desmos", "visual math", "geometry trick", plan["category"].lower()]]
     if plan["format"] == "short":
         tags.append("Shorts")
 
@@ -514,7 +544,7 @@ def publish_to_youtube(plan: dict, video_path: Path, thumb_path: Path, privacy: 
         },
         json={
             "snippet": {
-                "title": plan["title"][:100],
+                "title": clean_title,
                 "description": desc,
                 "tags": tags,
                 "categoryId": "27",
@@ -527,6 +557,8 @@ def publish_to_youtube(plan: dict, video_path: Path, thumb_path: Path, privacy: 
         },
         timeout=30,
     )
+    if init_resp.status_code not in (200, 201):
+        print(f"[ERROR] YouTube init HTTP {init_resp.status_code}: {init_resp.text}")
     init_resp.raise_for_status()
     upload_url = init_resp.headers["Location"]
 
