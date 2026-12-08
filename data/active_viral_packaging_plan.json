@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-08T02:27:58.084999+00:00",
-  "format": "long",
+  "generated_at_utc": "2026-12-08T04:43:17.362139+00:00",
+  "format": "short",
   "blueprint_id": "viral_geom_01_circle_radius",
   "category": "Geometry Puzzle",
   "packaging_order": [
@@ -15,7 +15,7 @@
     "theme": "red_gold",
     "visual_type": "corner_rectangle_circle"
   },
-  "title": "99% Miss This Circle Radius Puzzle (5 Viral Geometry Hacks)",
+  "title": "99% Fail This Circle Radius Puzzle! #Shorts",
   "short_hook": "Can you find the radius R of this circle in 10 seconds?",
   "desmos_expressions": [
     "(x - 10)^2 + (y - 10)^2 = 100",
@@ -89,22 +89,18 @@
   ],
   "competitor_reference": {
     "query": "viral math puzzle geometry",
-    "video_id": "qhdeTZlKUac",
-    "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
-    "channel": "UNIVEA",
-    "views": 9252754,
-    "likes": 122120,
-    "duration": "PT40S",
-    "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
+    "video_id": "ZzrViqtQ3qk",
+    "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
+    "channel": "Jashu Teacher ",
+    "views": 96120824,
+    "likes": 918601,
+    "duration": "PT47S",
+    "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
     "geometry circle and triangle"
   ],
   "chapters": [
-    "00:00 - The Viral 2x4 Corner Rectangle Puzzle",
-    "01:09 - Variation 2: The 1x2 Mini Corner Trap",
-    "02:20 - Variation 3: Perpendicular Chords Radius Shortcut",
-    "03:32 - Variation 4: The Inscribed 5-12-13 Right Triangle",
-    "04:39 - Desmos Instant Verification Trick"
+    "00:00 - The Viral 2x4 Corner Rectangle Puzzle"
   ]
 }

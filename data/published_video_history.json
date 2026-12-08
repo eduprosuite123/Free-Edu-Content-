@@ -2,7 +2,9 @@
   "published_ids_long": [
     "viral_geom_01_circle_radius"
   ],
-  "published_ids_short": [],
+  "published_ids_short": [
+    "viral_geom_01_circle_radius"
+  ],
   "records": [
     {
       "published_at_utc": "2026-12-08T02:30:39.659654+00:00",
@@ -10,6 +12,13 @@
       "blueprint_id": "viral_geom_01_circle_radius",
       "video_id": "A4qD94WxUGc",
       "title": "99% Miss This Circle Radius Puzzle (5 Viral Geometry Hacks)"
+    },
+    {
+      "published_at_utc": "2026-12-08T04:44:04.743657+00:00",
+      "format": "short",
+      "blueprint_id": "viral_geom_01_circle_radius",
+      "video_id": "N8acg9oFijA",
+      "title": "99% Fail This Circle Radius Puzzle! #Shorts"
     }
   ]
 }
