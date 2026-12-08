@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-08T18:15:35.684376+00:00",
+  "last_updated_utc": "2026-12-08T19:35:22.308286+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -29,8 +29,8 @@
         "conduit bending calculations",
         "electrician apprenticeship test study guide",
         "electrician apprenticeship aptitude test",
-        "electrical apprenticeship assessment test",
         "electrician apprenticeship aptitude test study guide",
+        "electrical apprenticeship assessment test",
         "electrician apprenticeship test prep"
       ],
       "top_hook": "Master Electrician Exam Prep 2026"
@@ -79,6 +79,7 @@
         "epa 608 universal practice test",
         "epa certification test answers",
         "epa 608 type 2 practice test",
+        "epa 608 exam practice questions 1-100",
         "hvac vacuum micron gauge",
         "hvac vacuum pump maintenance",
         "hvac vacuum pump oil",
@@ -97,6 +98,11 @@
         "ap calculus ab cheat sheet reddit",
         "ap calculus cheat sheet filetype pdf",
         "ap calculus ab cheat sheets",
+        "ti 84 shortcuts",
+        "ti 84 ap calculus programs",
+        "ti 84 ap calculus",
+        "ti 84 fnint syntax",
+        "ti 84 for ap stats",
         "ap calculus fundamental theorem of calculus",
         "ap calculus fundamental theorem",
         "ap calculus fundamental theorem of calculus frq",
@@ -112,6 +118,10 @@
     "ap_statistics": {
       "badge": "AP STATISTICS SCORE 5",
       "google_queries": [
+        "ap stats normalcdf",
+        "ap stats invnorm",
+        "ap statistics normal cdf calculator",
+        "how to use normalcdf on ti 84 ap stats video",
         "ap stats formula sheet explained",
         "ap stats formula sheet guide",
         "ap stats formula sheet review",
@@ -124,7 +134,7 @@
         "ap stats hypothesis testing review",
         "ap stats hypothesis testing"
       ],
-      "top_hook": "Ap Stats Formula Sheet Explained"
+      "top_hook": "Ap Stats Normalcdf"
     },
     "gitseo": {
       "badge": "GITSEO PROGRAMMATIC ENGINE",
@@ -135,14 +145,14 @@
         "self hosted segment"
       ],
       "youtube_queries": [
-        "programmatic seo webflow",
         "programmatic seo tutorial",
+        "programmatic seo webflow",
         "programmatic seo wordpress",
         "programmatic seo with ai",
         "programmatic seo case study",
         "sitemap google search console",
         "sitemap url google search console",
-        "submitting sitemap to google search console"
+        "submit a sitemap to google search console"
       ],
       "top_hook": "Self Service Programmatic"
     }
