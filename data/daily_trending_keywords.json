@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-08T02:23:28.051142+00:00",
+  "last_updated_utc": "2026-12-08T13:50:58.951369+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -29,8 +29,8 @@
         "conduit bending calculations",
         "electrician apprenticeship test study guide",
         "electrician apprenticeship aptitude test",
-        "electrical apprenticeship assessment test",
         "electrician apprenticeship aptitude test study guide",
+        "electrical apprenticeship assessment test",
         "electrician apprenticeship test prep"
       ],
       "top_hook": "Master Electrician Exam Prep 2026"
@@ -56,8 +56,8 @@
         "plumbing journeyman test prep",
         "journeyman plumbing test questions",
         "plumbing 45 degree offset",
-        "upc code problem",
         "upc number check digit",
+        "upc code problem",
         "upc code without sms",
         "upc code"
       ],
@@ -79,6 +79,7 @@
         "epa 608 universal practice test",
         "epa certification test answers",
         "epa 608 type 2 practice test",
+        "epa 608 exam practice questions 1-100",
         "hvac vacuum micron gauge",
         "hvac vacuum pump maintenance",
         "hvac vacuum pump oil",
@@ -137,12 +138,7 @@
     },
     "gitseo": {
       "badge": "GITSEO PROGRAMMATIC ENGINE",
-      "google_queries": [
-        "self service programmatic",
-        "self serve programmatic",
-        "self hosted productivity",
-        "self hosted segment"
-      ],
+      "google_queries": [],
       "youtube_queries": [
         "programmatic seo tutorial",
         "programmatic seo webflow",
@@ -153,7 +149,7 @@
         "sitemap url google search console",
         "submit a sitemap to google search console"
       ],
-      "top_hook": "Self Service Programmatic"
+      "top_hook": "Programmatic Seo Github Pages"
     }
   }
 }
