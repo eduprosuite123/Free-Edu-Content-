@@ -3,7 +3,8 @@
     "viral_geom_01_circle_radius"
   ],
   "published_ids_short": [
-    "viral_geom_01_circle_radius"
+    "viral_geom_01_circle_radius",
+    "short_aft_desmos3d_ep001"
   ],
   "records": [
     {
@@ -19,6 +20,13 @@
       "blueprint_id": "viral_geom_01_circle_radius",
       "video_id": "N8acg9oFijA",
       "title": "99% Fail This Circle Radius Puzzle! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-08T10:23:50.256485+00:00",
+      "format": "short",
+      "blueprint_id": "short_aft_desmos3d_ep001",
+      "video_id": "4LjHTsA4SuM",
+      "title": "Spinning 3D Donut in Desmos #Shorts"
     }
   ]
 }
