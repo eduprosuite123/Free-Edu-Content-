@@ -1,0 +1,110 @@
+{
+  "generated_at_utc": "2026-12-08T02:27:58.084999+00:00",
+  "format": "long",
+  "blueprint_id": "viral_geom_01_circle_radius",
+  "category": "Geometry Puzzle",
+  "packaging_order": [
+    "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
+    "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
+    "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
+  ],
+  "thumbnail": {
+    "badge_top": "99% FAIL THIS",
+    "focal_label": "R = ?",
+    "sub_tag": "10-SEC TRICK",
+    "theme": "red_gold",
+    "visual_type": "corner_rectangle_circle"
+  },
+  "title": "99% Miss This Circle Radius Puzzle (5 Viral Geometry Hacks)",
+  "short_hook": "Can you find the radius R of this circle in 10 seconds?",
+  "desmos_expressions": [
+    "(x - 10)^2 + (y - 10)^2 = 100",
+    "0 <= x <= 4 {0 <= y <= 2}",
+    "(4, 2)"
+  ],
+  "stages": [
+    {
+      "stage_title": "The Viral 2x4 Corner Rectangle Puzzle",
+      "problem": "A 2 by 4 rectangle sits in the corner of a large square. A circle tangent to the bottom and left walls passes through the rectangle's corner (4, 2). What is the radius R?",
+      "trap": "Most students guess R = 6 or try complicated coordinate intersections without drawing the right triangle to the center.",
+      "proof": "Let the center be (R, R). The horizontal leg to (4, 2) is (R - 4) and the vertical leg is (R - 2). By Pythagoras: (R - 4)^2 + (R - 2)^2 = R^2, which simplifies to R^2 - 12R + 20 = 0. Since R > 4, R = 10! Check the 6-8-10 Pythagorean triple: 6^2 + 8^2 = 100.",
+      "visual_mode": "corner_rectangle_circle",
+      "params": {
+        "w": 4,
+        "h": 2,
+        "R": 10
+      }
+    },
+    {
+      "stage_title": "Variation 2: The 1x2 Mini Corner Trap",
+      "problem": "Now shrink the corner rectangle to 1 by 2. What is the new circle radius R?",
+      "trap": "Students assume scaling the rectangle by half always halves R, wait\u2014here it scales linearly! Let us verify algebraically instead of guessing.",
+      "proof": "Using (R - 2)^2 + (R - 1)^2 = R^2 gives R^2 - 6R + 5 = 0. Factoring gives (R - 5)(R - 1) = 0. Because R > 2, R = 5. Notice the 3-4-5 triangle: (5-2)^2 + (5-1)^2 = 3^2 + 4^2 = 5^2.",
+      "visual_mode": "corner_rectangle_circle",
+      "params": {
+        "w": 2,
+        "h": 1,
+        "R": 5
+      }
+    },
+    {
+      "stage_title": "Variation 3: Perpendicular Chords Radius Shortcut",
+      "problem": "Two perpendicular chords intersect inside a circle with segments 4, 9, 6, and 6. Find the circle radius without finding the center!",
+      "trap": "Students try to construct perpendicular bisectors for both chords separately.",
+      "proof": "Use the Archimedes Perpendicular Chords Theorem: 4 * R^2 = a^2 + b^2 + c^2 + d^2. Plugging in 16 + 81 + 36 + 36 = 169. Taking square root: 2R = 13, so R = 6.5!",
+      "visual_mode": "perpendicular_chords",
+      "params": {
+        "a": 4,
+        "b": 9,
+        "c": 6,
+        "d": 6,
+        "R": 6.5
+      }
+    },
+    {
+      "stage_title": "Variation 4: The Inscribed 5-12-13 Right Triangle",
+      "problem": "A right triangle with legs 5 and 12 is inscribed inside a circle. What is the radius?",
+      "trap": "Confusing inscribed radius (inradius = 2) with circumscribed radius (circumradius).",
+      "proof": "By Thales' Theorem, the hypotenuse of any inscribed right triangle is the circle diameter. With legs 5 and 12, the hypotenuse is 13, so R = 13 / 2 = 6.5.",
+      "visual_mode": "thales_triangle",
+      "params": {
+        "a": 5,
+        "b": 12,
+        "c": 13,
+        "R": 6.5
+      }
+    },
+    {
+      "stage_title": "Desmos Instant Verification Trick",
+      "problem": "How can you check any circle radius puzzle on Digital SAT or math exams in 5 seconds using Desmos?",
+      "trap": "Doing two rounds of expanding and completing the square under time pressure.",
+      "proof": "Type (x - R)^2 + (y - R)^2 = R^2 into Desmos, add a slider for R, plot the target point (4, 2), and drag R until the glowing circle snaps directly onto the point at R = 10.",
+      "visual_mode": "desmos_circle_slider",
+      "params": {
+        "w": 4,
+        "h": 2,
+        "R": 10
+      }
+    }
+  ],
+  "competitor_reference": {
+    "query": "viral math puzzle geometry",
+    "video_id": "qhdeTZlKUac",
+    "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
+    "channel": "UNIVEA",
+    "views": 9252754,
+    "likes": 122120,
+    "duration": "PT40S",
+    "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
+  },
+  "autocomplete_keywords": [
+    "geometry circle and triangle"
+  ],
+  "chapters": [
+    "00:00 - The Viral 2x4 Corner Rectangle Puzzle",
+    "01:09 - Variation 2: The 1x2 Mini Corner Trap",
+    "02:20 - Variation 3: Perpendicular Chords Radius Shortcut",
+    "03:32 - Variation 4: The Inscribed 5-12-13 Right Triangle",
+    "04:39 - Desmos Instant Verification Trick"
+  ]
+}
