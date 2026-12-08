@@ -4,7 +4,8 @@
   ],
   "published_ids_short": [
     "viral_geom_01_circle_radius",
-    "short_aft_desmos3d_ep001"
+    "short_aft_desmos3d_ep001",
+    "short_night_quad_001"
   ],
   "records": [
     {
@@ -27,6 +28,13 @@
       "blueprint_id": "short_aft_desmos3d_ep001",
       "video_id": "4LjHTsA4SuM",
       "title": "Spinning 3D Donut in Desmos #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-08T17:16:14.076143+00:00",
+      "format": "short",
+      "blueprint_id": "short_night_quad_001",
+      "video_id": "MOGn3EdzV9k",
+      "title": "Solve x^2-10x+21=0 in 5 Seconds! #Shorts"
     }
   ]
 }

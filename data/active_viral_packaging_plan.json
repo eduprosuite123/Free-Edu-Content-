@@ -1,55 +1,51 @@
 {
-  "generated_at_utc": "2026-12-08T10:23:05.509665+00:00",
+  "generated_at_utc": "2026-12-08T17:15:43.598747+00:00",
   "format": "short",
-  "blueprint_id": "short_aft_desmos3d_ep001",
-  "category": "Desmos 3D Art",
+  "blueprint_id": "short_night_quad_001",
+  "category": "SAT Algebra Hack",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DESMOS 3D",
-    "focal_label": "WATCH THIS!",
-    "sub_tag": "PARAMETRIC TORU",
-    "theme": "purple_cyan",
-    "visual_type": "desmos_3d_parametric"
+    "badge_top": "5-SEC SAT HACK",
+    "focal_label": "x^2-10x+21",
+    "sub_tag": "NO FORMULA!",
+    "theme": "emerald_dark",
+    "visual_type": "parabola_symmetry"
   },
-  "title": "Spinning 3D Donut in Desmos #Shorts",
-  "short_hook": "Watch how pure calculus builds Spinning 3D Donut in Desmos!",
+  "title": "Solve x^2-10x+21=0 in 5 Seconds! #Shorts",
+  "short_hook": "Solve x squared minus 10 x plus 21 equals 0 without the quadratic formula!",
   "desmos_expressions": [
-    "R = 2.5",
-    "r = 1.0",
-    "K_2 = 5.0",
-    "K_1 = 4.0"
+    "y = x^2 - 10x + 21"
   ],
   "stages": [
     {
-      "stage_title": "Spinning 3D Donut",
-      "problem": "How does Desmos plot Spinning 3D Donut using parametric equations?",
-      "trap": "Assuming graphing calculators only draw flat 2D functions.",
-      "proof": "A 3D torus is formed by revolving a circle of radius r around an axis at distance R. Rotating this mesh requires multiplying coordinates by 3D rotation matrices around the X and Z axes, followed by a rational perspective division to project 3D depth onto a 2D screen.",
-      "visual_mode": "desmos_3d_parametric",
+      "stage_title": "Symmetry Quadratic Trick",
+      "problem": "Solve x^2 - 10x + 21 = 0 in 5 seconds.",
+      "trap": "Plugging huge numbers into b^2 - 4ac.",
+      "proof": "Midpoint is 5. Solve (5-u)(5+u) = 21, so 25 - u^2 = 21, giving u = 2. Roots are 3 and 7!",
+      "visual_mode": "parabola_symmetry",
       "params": {
-        "seed": 1
+        "mid": 5,
+        "u": 2,
+        "c": 21
       }
     }
   ],
   "competitor_reference": {
-    "query": "viral math puzzle geometry",
-    "video_id": "qhdeTZlKUac",
-    "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
-    "channel": "UNIVEA",
-    "views": 9252762,
-    "likes": 122124,
-    "duration": "PT40S",
-    "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
+    "query": "solve quadratic without formula trick",
+    "video_id": "MqvIqR45_wg",
+    "title": "How to do math like this kid",
+    "channel": "Your Math Bestie",
+    "views": 24834105,
+    "likes": 949163,
+    "duration": "PT57S",
+    "thumbnail_url": "https://i.ytimg.com/vi/MqvIqR45_wg/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [
-    "desmos 3d graph",
-    "desmos 3d"
-  ],
+  "autocomplete_keywords": [],
   "chapters": [
-    "00:00 - Spinning 3D Donut"
+    "00:00 - Symmetry Quadratic Trick"
   ]
 }
