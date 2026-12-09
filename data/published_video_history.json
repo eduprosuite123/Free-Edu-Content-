@@ -5,7 +5,8 @@
   "published_ids_short": [
     "viral_geom_01_circle_radius",
     "short_aft_desmos3d_ep001",
-    "short_night_quad_001"
+    "short_night_quad_001",
+    "viral_calc_02_pemdas_war"
   ],
   "records": [
     {
@@ -35,6 +36,13 @@
       "blueprint_id": "short_night_quad_001",
       "video_id": "MOGn3EdzV9k",
       "title": "Solve x^2-10x+21=0 in 5 Seconds! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-09T05:08:07.837531+00:00",
+      "format": "short",
+      "blueprint_id": "viral_calc_02_pemdas_war",
+      "video_id": "-uZJcYaVkxE",
+      "title": "Why Calculators Disagree on 8\u00f72(2+2)! #Shorts"
     }
   ]
 }
