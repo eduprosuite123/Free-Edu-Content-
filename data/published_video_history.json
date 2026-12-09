@@ -8,7 +8,8 @@
     "short_aft_desmos3d_ep001",
     "short_night_quad_001",
     "viral_calc_02_pemdas_war",
-    "short_aft_desmos3d_ep002"
+    "short_aft_desmos3d_ep002",
+    "short_night_oly_002_base4"
   ],
   "records": [
     {
@@ -59,6 +60,13 @@
       "blueprint_id": "viral_calc_02_pemdas_war",
       "video_id": "boukUZ0MFp4",
       "title": "Why 8\u00f72(2+2) Broke Every Calculator (5 Viral Math Traps)"
+    },
+    {
+      "published_at_utc": "2026-12-09T17:34:23.229314+00:00",
+      "format": "short",
+      "blueprint_id": "short_night_oly_002_base4",
+      "video_id": "MWcNuFHKX2I",
+      "title": "Olympiad Hack: 4^x + 16^x = 64^x! #Shorts"
     }
   ]
 }
