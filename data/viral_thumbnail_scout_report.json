@@ -1,24 +1,14 @@
 {
-  "generated_at_utc": "2026-12-09T05:07:24.889305+00:00",
+  "generated_at_utc": "2026-12-09T10:58:57.879531+00:00",
   "format": "short",
-  "selected_blueprint_id": "viral_calc_02_pemdas_war",
+  "selected_blueprint_id": "short_aft_desmos3d_ep002",
   "top_competitor_outliers": [
-    {
-      "query": "8 divided by 2 2+2 viral math problem",
-      "video_id": "HdU_rf7eMTI",
-      "title": "Math Antics - Long Division with 2-Digit Divisors",
-      "channel": "mathantics",
-      "views": 28204740,
-      "likes": 355471,
-      "duration": "PT13M5S",
-      "thumbnail_url": "https://i.ytimg.com/vi/HdU_rf7eMTI/maxresdefault.jpg"
-    },
     {
       "query": "viral math puzzle geometry",
       "video_id": "qhdeTZlKUac",
       "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
       "channel": "UNIVEA",
-      "views": 9252837,
+      "views": 9252849,
       "likes": 122124,
       "duration": "PT40S",
       "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
@@ -28,7 +18,7 @@
       "video_id": "GubTciHY_K4",
       "title": "Worlds Hardest Geometry Dash Math Equation! \ud83d\ude31\ud83e\udd14",
       "channel": "ItzBran",
-      "views": 9214049,
+      "views": 9214064,
       "likes": 133132,
       "duration": "PT19S",
       "thumbnail_url": "https://i.ytimg.com/vi/GubTciHY_K4/maxresdefault.jpg"
@@ -38,58 +28,38 @@
       "video_id": "wB82m3Gpga0",
       "title": "Scholar pro geometry box #stationarycollection #trending #short #geometrybox #subscribe #viral #like",
       "channel": "mini book now ",
-      "views": 5648430,
-      "likes": 92013,
+      "views": 5648992,
+      "likes": 92018,
       "duration": "PT56S",
       "thumbnail_url": "https://i.ytimg.com/vi/wB82m3Gpga0/maxresdefault.jpg"
     },
     {
-      "query": "8 divided by 2 2+2 viral math problem",
-      "video_id": "3MtnjmCjG8g",
-      "title": "Can You Solve This 8 \u00f7 2(2+2) Math Problem? #mathpuzzle #interview",
-      "channel": "MBAyogaGuru",
-      "views": 4262569,
-      "likes": 67215,
-      "duration": "PT2M24S",
-      "thumbnail_url": "https://i.ytimg.com/vi/3MtnjmCjG8g/maxresdefault.jpg"
-    },
-    {
-      "query": "8 divided by 2 2+2 viral math problem",
-      "video_id": "rs_ZjpCOHBg",
-      "title": "2(1 + 1 \u00f7 2) = ? Many Don\u2019t Understand This BASIC Math Concept! (Order of Operations)",
-      "channel": "TabletClass Math",
-      "views": 4197450,
-      "likes": 28482,
-      "duration": "PT11M53S",
-      "thumbnail_url": "https://i.ytimg.com/vi/rs_ZjpCOHBg/maxresdefault.jpg"
+      "query": "desmos 3d math visualization",
+      "video_id": "rpxC-g247fU",
+      "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
+      "channel": "Yoru ",
+      "views": 3509576,
+      "likes": 224280,
+      "duration": "PT14S",
+      "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
     {
       "query": "desmos math trick",
       "video_id": "rpxC-g247fU",
       "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
       "channel": "Yoru ",
-      "views": 3509427,
-      "likes": 224279,
+      "views": 3509576,
+      "likes": 224280,
       "duration": "PT14S",
       "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
-    },
-    {
-      "query": "8 divided by 2 2+2 viral math problem",
-      "video_id": "--CjlmDfVcQ",
-      "title": "A different way to divide By Mr bean | Math tricks #shorts #viral #math #mrbean #tranding #pw",
-      "channel": "AB dekhega india2.0",
-      "views": 2953549,
-      "likes": 0,
-      "duration": "PT18S",
-      "thumbnail_url": "https://i.ytimg.com/vi/--CjlmDfVcQ/maxresdefault.jpg"
     },
     {
       "query": "viral math puzzle geometry",
       "video_id": "Rb5oK6xea0U",
       "title": "A Triangle With Four Sides?",
       "channel": "Lingualin",
-      "views": 2781898,
-      "likes": 52345,
+      "views": 2782205,
+      "likes": 52351,
       "duration": "PT37S",
       "thumbnail_url": "https://i.ytimg.com/vi/Rb5oK6xea0U/maxresdefault.jpg"
     },
@@ -98,14 +68,47 @@
       "video_id": "-pGNBb8M3LQ",
       "title": "A Beginner's Guide to Desmos on the SAT Math",
       "channel": "LearnSATMath",
-      "views": 2711485,
-      "likes": 122806,
+      "views": 2711558,
+      "likes": 122807,
       "duration": "PT17M4S",
       "thumbnail_url": "https://i.ytimg.com/vi/-pGNBb8M3LQ/maxresdefault.jpg"
+    },
+    {
+      "query": "viral math puzzle geometry",
+      "video_id": "HQc-54hQ8kw",
+      "title": "How To Solve The Hardest Easy Geometry Problem",
+      "channel": "MindYourDecisions",
+      "views": 2355631,
+      "likes": 32188,
+      "duration": "PT8M5S",
+      "thumbnail_url": "https://i.ytimg.com/vi/HQc-54hQ8kw/maxresdefault.jpg"
+    },
+    {
+      "query": "desmos math trick",
+      "video_id": "1bTkbmHx944",
+      "title": "All of SAT Math Explained in 26 Minutes",
+      "channel": "LearnSATMath",
+      "views": 2328697,
+      "likes": 83256,
+      "duration": "PT26M50S",
+      "thumbnail_url": "https://i.ytimg.com/vi/1bTkbmHx944/maxresdefault.jpg"
+    },
+    {
+      "query": "desmos 3d math visualization",
+      "video_id": "emBwZmXgA6Q",
+      "title": "Desmos Music",
+      "channel": "Andy Math",
+      "views": 2229635,
+      "likes": 107329,
+      "duration": "PT58S",
+      "thumbnail_url": "https://i.ytimg.com/vi/emBwZmXgA6Q/maxresdefault.jpg"
     }
   ],
   "youtube_autocomplete_suggestions": {
-    "8 divided by 2 2+2 viral math problem": [],
+    "desmos 3d math visualization": [
+      "desmos 3d graph",
+      "desmos 3d"
+    ],
     "desmos math trick": [
       "desmos math tricks",
       "desmos math tricks sat",

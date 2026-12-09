@@ -6,7 +6,8 @@
     "viral_geom_01_circle_radius",
     "short_aft_desmos3d_ep001",
     "short_night_quad_001",
-    "viral_calc_02_pemdas_war"
+    "viral_calc_02_pemdas_war",
+    "short_aft_desmos3d_ep002"
   ],
   "records": [
     {
@@ -43,6 +44,13 @@
       "blueprint_id": "viral_calc_02_pemdas_war",
       "video_id": "-uZJcYaVkxE",
       "title": "Why Calculators Disagree on 8\u00f72(2+2)! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-09T10:59:33.771151+00:00",
+      "format": "short",
+      "blueprint_id": "short_aft_desmos3d_ep002",
+      "video_id": "m_KCMm50Vuk",
+      "title": "3D Sphere in Desmos #Shorts"
     }
   ]
 }
