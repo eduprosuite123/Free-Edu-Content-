@@ -1,6 +1,7 @@
 {
   "published_ids_long": [
-    "viral_geom_01_circle_radius"
+    "viral_geom_01_circle_radius",
+    "viral_calc_02_pemdas_war"
   ],
   "published_ids_short": [
     "viral_geom_01_circle_radius",
@@ -51,6 +52,13 @@
       "blueprint_id": "short_aft_desmos3d_ep002",
       "video_id": "m_KCMm50Vuk",
       "title": "3D Sphere in Desmos #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-09T14:57:31.579341+00:00",
+      "format": "long",
+      "blueprint_id": "viral_calc_02_pemdas_war",
+      "video_id": "boukUZ0MFp4",
+      "title": "Why 8\u00f72(2+2) Broke Every Calculator (5 Viral Math Traps)"
     }
   ]
 }
