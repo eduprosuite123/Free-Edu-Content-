@@ -12,7 +12,8 @@
     "short_aft_desmos3d_ep002",
     "short_night_oly_002_base4",
     "viral_geom_04_triangle_trap",
-    "short_aft_desmos3d_ep003"
+    "short_aft_desmos3d_ep003",
+    "short_night_trap_003_h14"
   ],
   "records": [
     {
@@ -91,6 +92,13 @@
       "blueprint_id": "viral_geom_04_triangle_trap",
       "video_id": "_awpKSj6gN0",
       "title": "Why This 'Easy' Triangle Area Is IMPOSSIBLE (99% Miss It)"
+    },
+    {
+      "published_at_utc": "2026-12-10T17:39:31.250646+00:00",
+      "format": "short",
+      "blueprint_id": "short_night_trap_003_h14",
+      "video_id": "kq-gcIR6ULQ",
+      "title": "99% Miss This Triangle Trap (Hyp=14, H=8) #Shorts"
     }
   ]
 }
