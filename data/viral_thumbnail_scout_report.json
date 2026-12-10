@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-09T17:33:53.091266+00:00",
+  "generated_at_utc": "2026-12-10T05:25:25.795176+00:00",
   "format": "short",
-  "selected_blueprint_id": "short_night_oly_002_base4",
+  "selected_blueprint_id": "viral_geom_04_triangle_trap",
   "top_competitor_outliers": [
     {
       "query": "viral math puzzle geometry",
       "video_id": "qhdeTZlKUac",
       "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
       "channel": "UNIVEA",
-      "views": 9252877,
-      "likes": 122125,
+      "views": 9252944,
+      "likes": 122126,
       "duration": "PT40S",
       "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
     },
@@ -18,68 +18,18 @@
       "video_id": "GubTciHY_K4",
       "title": "Worlds Hardest Geometry Dash Math Equation! \ud83d\ude31\ud83e\udd14",
       "channel": "ItzBran",
-      "views": 9214075,
-      "likes": 133133,
+      "views": 9214093,
+      "likes": 133132,
       "duration": "PT19S",
       "thumbnail_url": "https://i.ytimg.com/vi/GubTciHY_K4/maxresdefault.jpg"
-    },
-    {
-      "query": "olympiad exponential equation trick",
-      "video_id": "MKLsNjex_ic",
-      "title": "A Nice Olympiad Exponential Multiplication Problem #short #olympiad #mathematics #maths #exponents",
-      "channel": "Numbers & Numbers",
-      "views": 6993324,
-      "likes": 0,
-      "duration": "PT52S",
-      "thumbnail_url": "https://i.ytimg.com/vi/MKLsNjex_ic/maxresdefault.jpg"
-    },
-    {
-      "query": "olympiad exponential equation trick",
-      "video_id": "xxGtQlSJb-8",
-      "title": "Only 10% Students Solve this exponential math olympiad question | 2^t =t^32 |",
-      "channel": "Rashel's Classroom",
-      "views": 6271017,
-      "likes": 55982,
-      "duration": "PT6M26S",
-      "thumbnail_url": "https://i.ytimg.com/vi/xxGtQlSJb-8/maxresdefault.jpg"
-    },
-    {
-      "query": "olympiad exponential equation trick",
-      "video_id": "P-UeboCa7Ns",
-      "title": "Trick to Find Square Root of Percentage \u270c\ufe0f\ud83d\udccd#mathstricks #squareroot #mathsbook #mathsbyrajasir",
-      "channel": "NEON CLASSES",
-      "views": 5212286,
-      "likes": 143904,
-      "duration": "PT39S",
-      "thumbnail_url": "https://i.ytimg.com/vi/P-UeboCa7Ns/maxresdefault.jpg"
-    },
-    {
-      "query": "olympiad exponential equation trick",
-      "video_id": "b8SDfsimvWY",
-      "title": "Math Olympiad Question | Nice Algebra Equation | You should know this trick!!",
-      "channel": "LKLogic",
-      "views": 4208072,
-      "likes": 26677,
-      "duration": "PT7M26S",
-      "thumbnail_url": "https://i.ytimg.com/vi/b8SDfsimvWY/hqdefault.jpg"
-    },
-    {
-      "query": "olympiad exponential equation trick",
-      "video_id": "7FdYu2ioIGY",
-      "title": "A Nice Math Olympiad Exponential Equation 3^x = X^9",
-      "channel": "MrMath",
-      "views": 3586554,
-      "likes": 26002,
-      "duration": "PT2M34S",
-      "thumbnail_url": "https://i.ytimg.com/vi/7FdYu2ioIGY/maxresdefault.jpg"
     },
     {
       "query": "desmos math trick",
       "video_id": "rpxC-g247fU",
       "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
       "channel": "Yoru ",
-      "views": 3509722,
-      "likes": 224282,
+      "views": 3510125,
+      "likes": 224287,
       "duration": "PT14S",
       "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
@@ -88,8 +38,8 @@
       "video_id": "Rb5oK6xea0U",
       "title": "A Triangle With Four Sides?",
       "channel": "Lingualin",
-      "views": 2782866,
-      "likes": 52363,
+      "views": 2783623,
+      "likes": 52369,
       "duration": "PT37S",
       "thumbnail_url": "https://i.ytimg.com/vi/Rb5oK6xea0U/maxresdefault.jpg"
     },
@@ -98,15 +48,67 @@
       "video_id": "-pGNBb8M3LQ",
       "title": "A Beginner's Guide to Desmos on the SAT Math",
       "channel": "LearnSATMath",
-      "views": 2711669,
-      "likes": 122809,
+      "views": 2711870,
+      "likes": 122810,
       "duration": "PT17M4S",
       "thumbnail_url": "https://i.ytimg.com/vi/-pGNBb8M3LQ/maxresdefault.jpg"
+    },
+    {
+      "query": "viral math puzzle geometry",
+      "video_id": "HQc-54hQ8kw",
+      "title": "How To Solve The Hardest Easy Geometry Problem",
+      "channel": "MindYourDecisions",
+      "views": 2355666,
+      "likes": 32188,
+      "duration": "PT8M5S",
+      "thumbnail_url": "https://i.ytimg.com/vi/HQc-54hQ8kw/maxresdefault.jpg"
+    },
+    {
+      "query": "desmos math trick",
+      "video_id": "1bTkbmHx944",
+      "title": "All of SAT Math Explained in 26 Minutes",
+      "channel": "LearnSATMath",
+      "views": 2329367,
+      "likes": 83264,
+      "duration": "PT26M50S",
+      "thumbnail_url": "https://i.ytimg.com/vi/1bTkbmHx944/maxresdefault.jpg"
+    },
+    {
+      "query": "desmos math trick",
+      "video_id": "jCT0jTVzKy0",
+      "title": "The only SAT Math Desmos Guide you'll ever need",
+      "channel": "LearnSATMath",
+      "views": 1264412,
+      "likes": 32661,
+      "duration": "PT33M38S",
+      "thumbnail_url": "https://i.ytimg.com/vi/jCT0jTVzKy0/maxresdefault.jpg"
+    },
+    {
+      "query": "desmos math trick",
+      "video_id": "e-O4nwVHQ-Y",
+      "title": "The Last SAT Desmos Guide You'll Need",
+      "channel": "James Lu SAT",
+      "views": 1223709,
+      "likes": 28371,
+      "duration": "PT1H52M5S",
+      "thumbnail_url": "https://i.ytimg.com/vi/e-O4nwVHQ-Y/maxresdefault.jpg"
+    },
+    {
+      "query": "viral math puzzle geometry",
+      "video_id": "m5evLoL0xwg",
+      "title": "The Three Square Geometry Problem - Numberphile",
+      "channel": "Numberphile",
+      "views": 1078973,
+      "likes": 19656,
+      "duration": "PT12M21S",
+      "thumbnail_url": "https://i.ytimg.com/vi/m5evLoL0xwg/maxresdefault.jpg"
     }
   ],
   "youtube_autocomplete_suggestions": {
-    "olympiad exponential equation trick": [
-      "olympiad exponential problem"
+    "impossible right triangle altitude hypotenuse area": [
+      "altitude to the hypotenuse of a right triangle",
+      "right triangle altitude theorem",
+      "how to prove a triangle is a right triangle"
     ],
     "desmos math trick": [
       "desmos math tricks",
@@ -118,7 +120,8 @@
     "viral math puzzle geometry": [
       "viral math puzzle",
       "puzzles and brain teasers",
-      "puzzles or riddles"
+      "puzzles or riddles",
+      "math puzzles and riddles"
     ]
   },
   "already_published_channel_titles_checked": 23

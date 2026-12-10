@@ -1,35 +1,86 @@
 {
-  "generated_at_utc": "2026-12-09T17:33:53.091266+00:00",
+  "generated_at_utc": "2026-12-10T05:25:25.795176+00:00",
   "format": "short",
-  "blueprint_id": "short_night_oly_002_base4",
-  "category": "Olympiad Math",
+  "blueprint_id": "viral_geom_04_triangle_trap",
+  "category": "Geometry Paradox",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "OLYMPIAD HACK",
-    "focal_label": "4^x+16^x",
-    "sub_tag": "GOLDEN RATIO",
-    "theme": "purple_cyan",
-    "visual_type": "exponential_olympiad"
+    "badge_top": "IMPOSSIBLE?!",
+    "focal_label": "AREA = ?",
+    "sub_tag": "INTERVIEW TRAP",
+    "theme": "cyan_red",
+    "visual_type": "impossible_triangle"
   },
-  "title": "Olympiad Hack: 4^x + 16^x = 64^x! #Shorts",
-  "short_hook": "Can you solve 4 to the x plus 16 to the x equals 64 to the x?",
+  "title": "The Impossible Triangle Interview Trap! #Shorts",
+  "short_hook": "Hypotenuse is 10, height is 6. What is the area of this right triangle?",
   "desmos_expressions": [
-    "y = 4^x + 16^x",
-    "y = 64^x"
+    "x^2 + y^2 = 25 {y >= 0}",
+    "y = 6",
+    "(-5, 0), (5, 0)"
   ],
   "stages": [
     {
-      "stage_title": "Base-4 Golden Ratio Trick",
-      "problem": "Solve 4^x + 16^x = 64^x for real x.",
-      "trap": "Taking logs across a sum instead of dividing by the smallest exponential term.",
-      "proof": "Divide by 4^x to get 1 + 4^x = (4^x)^2. So 4^x = phi (Golden Ratio), giving x = log base 4 of phi \u2248 0.3471!",
-      "visual_mode": "exponential_olympiad",
+      "stage_title": "The Famous Interview Trap (Hypotenuse = 10, Height = 6)",
+      "problem": "A right triangle has a hypotenuse of 10 and an altitude to the hypotenuse of 6. What is its area?",
+      "trap": "Blindly applying Area = 1/2 \u00d7 base \u00d7 height = 1/2 \u00d7 10 \u00d7 6 = 30!",
+      "proof": "Every right triangle with hypotenuse 10 must have its right-angle vertex on a semicircle of diameter 10 (radius = 5). Therefore, the maximum possible height is 5! A height of 6 is geometrically IMPOSSIBLE\u2014this triangle cannot exist!",
+      "visual_mode": "impossible_triangle",
       "params": {
-        "x_sol": 0.3471
+        "hyp": 10,
+        "h": 6,
+        "max_h": 5
+      }
+    },
+    {
+      "stage_title": "Visual Proof on the Thales Semicircle in Desmos",
+      "problem": "Graph x^2 + y^2 = 25 for y >= 0 alongside the line y = 6.",
+      "trap": "Trusting a misleading non-scale hand-drawn diagram.",
+      "proof": "In Desmos, the semicircle peaks at (0, 5), while the horizontal line y = 6 floats completely above the semicircle with zero intersection points.",
+      "visual_mode": "impossible_triangle",
+      "params": {
+        "hyp": 10,
+        "h": 6,
+        "max_h": 5
+      }
+    },
+    {
+      "stage_title": "When Does the Triangle Actually Exist? (h = 4)",
+      "problem": "If we change the altitude to h = 4 with hypotenuse 10, find both the area and the exact leg lengths.",
+      "trap": "Guessing legs without using geometric mean theorem h^2 = p*q.",
+      "proof": "At y = 4, Area = 1/2 \u00d7 10 \u00d7 4 = 20. Using x^2 + 4^2 = 25, the top vertex is at x = \u00b13. So the hypotenuse splits into segments 2 and 8, giving legs sqrt(20) and sqrt(80).",
+      "visual_mode": "valid_thales_triangle",
+      "params": {
+        "hyp": 10,
+        "h": 4,
+        "area": 20
+      }
+    },
+    {
+      "stage_title": "Triangle Inequality Trap: Sides 3, 4, 8",
+      "problem": "Find the area of a triangle with sides 3, 4, and 8 using Heron's Formula.",
+      "trap": "Plugging into s = 7.5 without checking side sums.",
+      "proof": "Since 3 + 4 = 7 < 8, the two short sides cannot even touch to close the triangle! Always test a + b > c before computing area.",
+      "visual_mode": "triangle_inequality_fail",
+      "params": {
+        "a": 3,
+        "b": 4,
+        "c": 8
+      }
+    },
+    {
+      "stage_title": "Desmos Checklist for Geometry Diagrams",
+      "problem": "How to spot fake or impossible geometry drawings in 5 seconds.",
+      "trap": "Assuming every problem labeled 'Not drawn to scale' is still mathematically valid.",
+      "proof": "Plot the bounding circle or base constraints in Desmos first. If curves fail to intersect, no real solution exists.",
+      "visual_mode": "impossible_triangle",
+      "params": {
+        "hyp": 10,
+        "h": 6,
+        "max_h": 5
       }
     }
   ],
@@ -38,15 +89,17 @@
     "video_id": "qhdeTZlKUac",
     "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
     "channel": "UNIVEA",
-    "views": 9252877,
-    "likes": 122125,
+    "views": 9252944,
+    "likes": 122126,
     "duration": "PT40S",
     "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "olympiad exponential problem"
+    "altitude to the hypotenuse of a right triangle",
+    "right triangle altitude theorem",
+    "how to prove a triangle is a right triangle"
   ],
   "chapters": [
-    "00:00 - Base-4 Golden Ratio Trick"
+    "00:00 - The Famous Interview Trap (Hypotenuse = 10, Height = 6)"
   ]
 }

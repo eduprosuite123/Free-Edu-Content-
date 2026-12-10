@@ -9,7 +9,8 @@
     "short_night_quad_001",
     "viral_calc_02_pemdas_war",
     "short_aft_desmos3d_ep002",
-    "short_night_oly_002_base4"
+    "short_night_oly_002_base4",
+    "viral_geom_04_triangle_trap"
   ],
   "records": [
     {
@@ -67,6 +68,13 @@
       "blueprint_id": "short_night_oly_002_base4",
       "video_id": "MWcNuFHKX2I",
       "title": "Olympiad Hack: 4^x + 16^x = 64^x! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-10T05:26:03.480368+00:00",
+      "format": "short",
+      "blueprint_id": "viral_geom_04_triangle_trap",
+      "video_id": "Nn6iUbHo_ok",
+      "title": "The Impossible Triangle Interview Trap! #Shorts"
     }
   ]
 }
