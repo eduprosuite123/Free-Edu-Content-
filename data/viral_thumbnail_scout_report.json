@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-10T10:55:44.589267+00:00",
-  "format": "short",
-  "selected_blueprint_id": "short_aft_desmos3d_ep003",
+  "generated_at_utc": "2026-12-10T14:54:44.119457+00:00",
+  "format": "long",
+  "selected_blueprint_id": "viral_geom_04_triangle_trap",
   "top_competitor_outliers": [
     {
       "query": "viral math puzzle geometry",
       "video_id": "qhdeTZlKUac",
       "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
       "channel": "UNIVEA",
-      "views": 9252976,
-      "likes": 122116,
+      "views": 9253000,
+      "likes": 122112,
       "duration": "PT40S",
       "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
     },
@@ -18,8 +18,8 @@
       "video_id": "GubTciHY_K4",
       "title": "Worlds Hardest Geometry Dash Math Equation! \ud83d\ude31\ud83e\udd14",
       "channel": "ItzBran",
-      "views": 9214109,
-      "likes": 133122,
+      "views": 9214110,
+      "likes": 133106,
       "duration": "PT19S",
       "thumbnail_url": "https://i.ytimg.com/vi/GubTciHY_K4/maxresdefault.jpg"
     },
@@ -28,18 +28,8 @@
       "video_id": "rpxC-g247fU",
       "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
       "channel": "Yoru ",
-      "views": 3510293,
-      "likes": 224285,
-      "duration": "PT14S",
-      "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
-    },
-    {
-      "query": "desmos 3d math visualization",
-      "video_id": "rpxC-g247fU",
-      "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
-      "channel": "Yoru ",
-      "views": 3510277,
-      "likes": 224285,
+      "views": 3510429,
+      "likes": 224283,
       "duration": "PT14S",
       "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
@@ -48,8 +38,8 @@
       "video_id": "Rb5oK6xea0U",
       "title": "A Triangle With Four Sides?",
       "channel": "Lingualin",
-      "views": 2783874,
-      "likes": 52373,
+      "views": 2784177,
+      "likes": 52380,
       "duration": "PT37S",
       "thumbnail_url": "https://i.ytimg.com/vi/Rb5oK6xea0U/maxresdefault.jpg"
     },
@@ -58,8 +48,8 @@
       "video_id": "-pGNBb8M3LQ",
       "title": "A Beginner's Guide to Desmos on the SAT Math",
       "channel": "LearnSATMath",
-      "views": 2711933,
-      "likes": 122807,
+      "views": 2711961,
+      "likes": 122806,
       "duration": "PT17M4S",
       "thumbnail_url": "https://i.ytimg.com/vi/-pGNBb8M3LQ/maxresdefault.jpg"
     },
@@ -68,7 +58,7 @@
       "video_id": "HQc-54hQ8kw",
       "title": "How To Solve The Hardest Easy Geometry Problem",
       "channel": "MindYourDecisions",
-      "views": 2355669,
+      "views": 2355670,
       "likes": 32188,
       "duration": "PT8M5S",
       "thumbnail_url": "https://i.ytimg.com/vi/HQc-54hQ8kw/maxresdefault.jpg"
@@ -78,36 +68,47 @@
       "video_id": "1bTkbmHx944",
       "title": "All of SAT Math Explained in 26 Minutes",
       "channel": "LearnSATMath",
-      "views": 2329506,
-      "likes": 83263,
+      "views": 2329640,
+      "likes": 83269,
       "duration": "PT26M50S",
       "thumbnail_url": "https://i.ytimg.com/vi/1bTkbmHx944/maxresdefault.jpg"
-    },
-    {
-      "query": "desmos 3d math visualization",
-      "video_id": "emBwZmXgA6Q",
-      "title": "Desmos Music",
-      "channel": "Andy Math",
-      "views": 2230648,
-      "likes": 107361,
-      "duration": "PT58S",
-      "thumbnail_url": "https://i.ytimg.com/vi/emBwZmXgA6Q/maxresdefault.jpg"
     },
     {
       "query": "desmos math trick",
       "video_id": "jCT0jTVzKy0",
       "title": "The only SAT Math Desmos Guide you'll ever need",
       "channel": "LearnSATMath",
-      "views": 1264711,
-      "likes": 32667,
+      "views": 1264901,
+      "likes": 32671,
       "duration": "PT33M38S",
       "thumbnail_url": "https://i.ytimg.com/vi/jCT0jTVzKy0/maxresdefault.jpg"
+    },
+    {
+      "query": "desmos math trick",
+      "video_id": "e-O4nwVHQ-Y",
+      "title": "The Last SAT Desmos Guide You'll Need",
+      "channel": "James Lu SAT",
+      "views": 1223957,
+      "likes": 28376,
+      "duration": "PT1H52M5S",
+      "thumbnail_url": "https://i.ytimg.com/vi/e-O4nwVHQ-Y/maxresdefault.jpg"
+    },
+    {
+      "query": "viral math puzzle geometry",
+      "video_id": "m5evLoL0xwg",
+      "title": "The Three Square Geometry Problem - Numberphile",
+      "channel": "Numberphile",
+      "views": 1078986,
+      "likes": 19656,
+      "duration": "PT12M21S",
+      "thumbnail_url": "https://i.ytimg.com/vi/m5evLoL0xwg/maxresdefault.jpg"
     }
   ],
   "youtube_autocomplete_suggestions": {
-    "desmos 3d math visualization": [
-      "desmos 3d graph",
-      "desmos 3d"
+    "impossible right triangle altitude hypotenuse area": [
+      "altitude to the hypotenuse of a right triangle",
+      "right triangle altitude theorem",
+      "how to prove a triangle is a right triangle"
     ],
     "desmos math trick": [
       "desmos math tricks",

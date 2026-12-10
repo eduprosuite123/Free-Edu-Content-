@@ -1,7 +1,8 @@
 {
   "published_ids_long": [
     "viral_geom_01_circle_radius",
-    "viral_calc_02_pemdas_war"
+    "viral_calc_02_pemdas_war",
+    "viral_geom_04_triangle_trap"
   ],
   "published_ids_short": [
     "viral_geom_01_circle_radius",
@@ -83,6 +84,13 @@
       "blueprint_id": "short_aft_desmos3d_ep003",
       "video_id": "APWS9bxSG60",
       "title": "3D M\u00f6bius Strip in Desmos #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-10T14:58:59.085064+00:00",
+      "format": "long",
+      "blueprint_id": "viral_geom_04_triangle_trap",
+      "video_id": "_awpKSj6gN0",
+      "title": "Why This 'Easy' Triangle Area Is IMPOSSIBLE (99% Miss It)"
     }
   ]
 }

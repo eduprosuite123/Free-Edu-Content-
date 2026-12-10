@@ -1,37 +1,86 @@
 {
-  "generated_at_utc": "2026-12-10T10:55:44.589267+00:00",
-  "format": "short",
-  "blueprint_id": "short_aft_desmos3d_ep003",
-  "category": "Desmos 3D Art",
+  "generated_at_utc": "2026-12-10T14:54:44.119457+00:00",
+  "format": "long",
+  "blueprint_id": "viral_geom_04_triangle_trap",
+  "category": "Geometry Paradox",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DESMOS 3D",
-    "focal_label": "WATCH THIS!",
-    "sub_tag": "NON-ORIENTABLE ",
-    "theme": "purple_cyan",
-    "visual_type": "desmos_3d_parametric"
+    "badge_top": "IMPOSSIBLE?!",
+    "focal_label": "AREA = ?",
+    "sub_tag": "INTERVIEW TRAP",
+    "theme": "cyan_red",
+    "visual_type": "impossible_triangle"
   },
-  "title": "3D M\u00f6bius Strip in Desmos #Shorts",
-  "short_hook": "Watch how pure calculus builds 3D M\u00f6bius Strip in Desmos!",
+  "title": "Why This 'Easy' Triangle Area Is IMPOSSIBLE (99% Miss It)",
+  "short_hook": "Hypotenuse is 10, height is 6. What is the area of this right triangle?",
   "desmos_expressions": [
-    "u = [0, 0.1 ... 2\\pi]",
-    "v = [-1, -0.6 ... 1]",
-    "X(u, v) = (1 + 0.5 v \\cos(0.5 u)) \\cos(u)",
-    "Y(u, v) = (1 + 0.5 v \\cos(0.5 u)) \\sin(u)"
+    "x^2 + y^2 = 25 {y >= 0}",
+    "y = 6",
+    "(-5, 0), (5, 0)"
   ],
   "stages": [
     {
-      "stage_title": "3D M\u00f6bius Strip",
-      "problem": "How does Desmos plot 3D M\u00f6bius Strip using parametric equations?",
-      "trap": "Assuming graphing calculators only draw flat 2D functions.",
-      "proof": "The M\u00f6bius strip is a non-orientable surface with only one boundary and one continuous side. The factor of u/2 in the coordinate equations creates the characteristic half-twist over a complete 2pi revolution.",
-      "visual_mode": "desmos_3d_parametric",
+      "stage_title": "The Famous Interview Trap (Hypotenuse = 10, Height = 6)",
+      "problem": "A right triangle has a hypotenuse of 10 and an altitude to the hypotenuse of 6. What is its area?",
+      "trap": "Blindly applying Area = 1/2 \u00d7 base \u00d7 height = 1/2 \u00d7 10 \u00d7 6 = 30!",
+      "proof": "Every right triangle with hypotenuse 10 must have its right-angle vertex on a semicircle of diameter 10 (radius = 5). Therefore, the maximum possible height is 5! A height of 6 is geometrically IMPOSSIBLE\u2014this triangle cannot exist!",
+      "visual_mode": "impossible_triangle",
       "params": {
-        "seed": 3
+        "hyp": 10,
+        "h": 6,
+        "max_h": 5
+      }
+    },
+    {
+      "stage_title": "Visual Proof on the Thales Semicircle in Desmos",
+      "problem": "Graph x^2 + y^2 = 25 for y >= 0 alongside the line y = 6.",
+      "trap": "Trusting a misleading non-scale hand-drawn diagram.",
+      "proof": "In Desmos, the semicircle peaks at (0, 5), while the horizontal line y = 6 floats completely above the semicircle with zero intersection points.",
+      "visual_mode": "impossible_triangle",
+      "params": {
+        "hyp": 10,
+        "h": 6,
+        "max_h": 5
+      }
+    },
+    {
+      "stage_title": "When Does the Triangle Actually Exist? (h = 4)",
+      "problem": "If we change the altitude to h = 4 with hypotenuse 10, find both the area and the exact leg lengths.",
+      "trap": "Guessing legs without using geometric mean theorem h^2 = p*q.",
+      "proof": "At y = 4, Area = 1/2 \u00d7 10 \u00d7 4 = 20. Using x^2 + 4^2 = 25, the top vertex is at x = \u00b13. So the hypotenuse splits into segments 2 and 8, giving legs sqrt(20) and sqrt(80).",
+      "visual_mode": "valid_thales_triangle",
+      "params": {
+        "hyp": 10,
+        "h": 4,
+        "area": 20
+      }
+    },
+    {
+      "stage_title": "Triangle Inequality Trap: Sides 3, 4, 8",
+      "problem": "Find the area of a triangle with sides 3, 4, and 8 using Heron's Formula.",
+      "trap": "Plugging into s = 7.5 without checking side sums.",
+      "proof": "Since 3 + 4 = 7 < 8, the two short sides cannot even touch to close the triangle! Always test a + b > c before computing area.",
+      "visual_mode": "triangle_inequality_fail",
+      "params": {
+        "a": 3,
+        "b": 4,
+        "c": 8
+      }
+    },
+    {
+      "stage_title": "Desmos Checklist for Geometry Diagrams",
+      "problem": "How to spot fake or impossible geometry drawings in 5 seconds.",
+      "trap": "Assuming every problem labeled 'Not drawn to scale' is still mathematically valid.",
+      "proof": "Plot the bounding circle or base constraints in Desmos first. If curves fail to intersect, no real solution exists.",
+      "visual_mode": "impossible_triangle",
+      "params": {
+        "hyp": 10,
+        "h": 6,
+        "max_h": 5
       }
     }
   ],
@@ -40,16 +89,21 @@
     "video_id": "qhdeTZlKUac",
     "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
     "channel": "UNIVEA",
-    "views": 9252976,
-    "likes": 122116,
+    "views": 9253000,
+    "likes": 122112,
     "duration": "PT40S",
     "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "desmos 3d graph",
-    "desmos 3d"
+    "altitude to the hypotenuse of a right triangle",
+    "right triangle altitude theorem",
+    "how to prove a triangle is a right triangle"
   ],
   "chapters": [
-    "00:00 - 3D M\u00f6bius Strip"
+    "00:00 - The Famous Interview Trap (Hypotenuse = 10, Height = 6)",
+    "01:00 - Visual Proof on the Thales Semicircle in Desmos",
+    "01:49 - When Does the Triangle Actually Exist? (h = 4)",
+    "02:59 - Triangle Inequality Trap: Sides 3, 4, 8",
+    "03:52 - Desmos Checklist for Geometry Diagrams"
   ]
 }
