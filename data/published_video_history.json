@@ -10,7 +10,8 @@
     "viral_calc_02_pemdas_war",
     "short_aft_desmos3d_ep002",
     "short_night_oly_002_base4",
-    "viral_geom_04_triangle_trap"
+    "viral_geom_04_triangle_trap",
+    "short_aft_desmos3d_ep003"
   ],
   "records": [
     {
@@ -75,6 +76,13 @@
       "blueprint_id": "viral_geom_04_triangle_trap",
       "video_id": "Nn6iUbHo_ok",
       "title": "The Impossible Triangle Interview Trap! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-10T10:56:22.796273+00:00",
+      "format": "short",
+      "blueprint_id": "short_aft_desmos3d_ep003",
+      "video_id": "APWS9bxSG60",
+      "title": "3D M\u00f6bius Strip in Desmos #Shorts"
     }
   ]
 }
