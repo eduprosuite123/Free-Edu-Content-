@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-11T19:57:59.664175+00:00",
+  "last_updated_utc": "2026-12-11T20:19:17.891756+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -93,11 +93,6 @@
     "ap_calculus": {
       "badge": "AP CALCULUS AB/BC SCORE 5",
       "google_queries": [
-        "ap calculus ab review sheet pdf",
-        "ap calc ab reference sheet pdf",
-        "ap calculus ab cheat sheet reddit",
-        "ap calculus cheat sheet filetype pdf",
-        "ap calculus ab cheat sheets",
         "ti 84 shortcuts",
         "ti 84 ap calculus programs",
         "ti 84 ap calculus",
@@ -113,7 +108,7 @@
         "ap calculus fundamental theorem of calculus",
         "ap calc ab fundamental theorem of calculus"
       ],
-      "top_hook": "Ap Calculus Ab Review Sheet Pdf"
+      "top_hook": "Ti 84 Shortcuts"
     },
     "ap_statistics": {
       "badge": "AP STATISTICS SCORE 5",
