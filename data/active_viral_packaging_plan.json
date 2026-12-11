@@ -1,37 +1,96 @@
 {
-  "generated_at_utc": "2026-12-10T17:38:59.189873+00:00",
+  "generated_at_utc": "2026-12-11T05:18:06.187271+00:00",
   "format": "short",
-  "blueprint_id": "short_night_trap_003_h14",
-  "category": "Interview Trap",
+  "blueprint_id": "viral_sat_03_regression_hack",
+  "category": "Digital SAT Desmos Hack",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "INTERVIEW TRAP",
-    "focal_label": "AREA = ?",
-    "sub_tag": "HYP=14, H=8",
-    "theme": "cyan_red",
-    "visual_type": "impossible_triangle"
+    "badge_top": "NO FORMULAS!",
+    "focal_label": "y1~ax1^2+b",
+    "sub_tag": "5-SEC SAT HACK",
+    "theme": "emerald_dark",
+    "visual_type": "desmos_regression_curve"
   },
-  "title": "99% Miss This Triangle Trap (Hyp=14, H=8) #Shorts",
-  "short_hook": "A right triangle has hypotenuse 14 and height 8. What is its area?",
+  "title": "The Desmos '~' Cheat Code for SAT Math! #Shorts",
+  "short_hook": "Stop solving 3 equations by hand! Watch what the tilde (~) does in Desmos.",
   "desmos_expressions": [
-    "x^2 + y^2 = 49 {y >= 0}",
-    "y = 8"
+    "x_1 = [1, 2, 3]",
+    "y_1 = [5, 11, 19]",
+    "y_1 ~ a*x_1^2 + b*x_1 + c"
   ],
   "stages": [
     {
-      "stage_title": "Thales Semicircle Trap",
-      "problem": "A right triangle has hypotenuse 14 and altitude 8. Find its area.",
-      "trap": "Multiplying 0.5 * 14 * 8 = 56 blindly!",
-      "proof": "Max height on a semicircle of diameter 14 is radius 7! Since 8 > 7, this triangle is geometrically IMPOSSIBLE!",
-      "visual_mode": "impossible_triangle",
+      "stage_title": "Hack 1: Table-to-Quadratic in 5 Seconds",
+      "problem": "A quadratic passes through (1, 5), (2, 11), and (3, 19). Find a, b, and c in f(x) = ax^2 + bx + c.",
+      "trap": "Solving a 3x3 linear system manually takes 3-4 minutes on test day.",
+      "proof": "Insert a Desmos table (x1, y1) and type y1 ~ ax1^2 + bx1 + c. Desmos instantly outputs a = 1, b = 3, c = 1 with R^2 = 1.",
+      "visual_mode": "desmos_regression_curve",
       "params": {
-        "hyp": 14,
-        "h": 8,
-        "max_h": 7
+        "pts": [
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            19
+          ]
+        ],
+        "a": 1,
+        "b": 3,
+        "c": 1
+      }
+    },
+    {
+      "stage_title": "Hack 2: Linear Slope & Intercept from Any Two Points",
+      "problem": "Find the equation of a line passing through (-2, 7) and (4, -5) and evaluate f(10).",
+      "trap": "Mixing up (y2 - y1)/(x2 - x1) sign errors.",
+      "proof": "Put both points in a table and type y1 ~ mx1 + b. Desmos returns m = -2, b = 3, and f(10) = -17 immediately.",
+      "visual_mode": "desmos_linear_reg",
+      "params": {
+        "m": -2,
+        "b": 3
+      }
+    },
+    {
+      "stage_title": "Hack 3: Exponential Growth Regression",
+      "problem": "Data points (0, 200) and (2, 288) follow y = a*b^x. Find the growth rate b.",
+      "trap": "Forgetting to take the square root over 2 intervals.",
+      "proof": "Type y1 ~ a*b^x1 in Desmos. Instantly outputs a = 200 and b = 1.2 (20% growth per step).",
+      "visual_mode": "desmos_exp_reg",
+      "params": {
+        "a": 200,
+        "b": 1.2
+      }
+    },
+    {
+      "stage_title": "Hack 4: Equivalent Expressions Test",
+      "problem": "Which expression is equivalent to (2x + 3)^2 - (x - 1)^2?",
+      "trap": "Dropping negative signs while distributing -(x^2 - 2x + 1).",
+      "proof": "Graph the original expression as f(x), then graph the candidate choice as g(x). If the curves overlap 100%, they are equivalent.",
+      "visual_mode": "desmos_overlap_check",
+      "params": {
+        "a": 3,
+        "b": 14,
+        "c": 8
+      }
+    },
+    {
+      "stage_title": "Hack 5: Single-Variable Equations via Regression",
+      "problem": "Solve 3(2x - 5) + 4 = 5x + 7 instantly without isolating x.",
+      "trap": "Sign mistakes when moving terms across '='.",
+      "proof": "Type 3(2x_1 - 5) + 4 ~ 5x_1 + 7 in Desmos! Desmos outputs x_1 = 18 immediately.",
+      "visual_mode": "desmos_linear_reg",
+      "params": {
+        "sol": 18
       }
     }
   ],
@@ -40,17 +99,16 @@
     "video_id": "qhdeTZlKUac",
     "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
     "channel": "UNIVEA",
-    "views": 9253025,
-    "likes": 122108,
+    "views": 9253051,
+    "likes": 122091,
     "duration": "PT40S",
     "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "altitude to the hypotenuse of a right triangle",
-    "right triangle altitude theorem",
-    "how to prove a triangle is a right triangle"
+    "how to do quadratic regression on desmos",
+    "how to do regression in desmos"
   ],
   "chapters": [
-    "00:00 - Thales Semicircle Trap"
+    "00:00 - Hack 1: Table-to-Quadratic in 5 Seconds"
   ]
 }

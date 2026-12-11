@@ -13,7 +13,8 @@
     "short_night_oly_002_base4",
     "viral_geom_04_triangle_trap",
     "short_aft_desmos3d_ep003",
-    "short_night_trap_003_h14"
+    "short_night_trap_003_h14",
+    "viral_sat_03_regression_hack"
   ],
   "records": [
     {
@@ -99,6 +100,13 @@
       "blueprint_id": "short_night_trap_003_h14",
       "video_id": "kq-gcIR6ULQ",
       "title": "99% Miss This Triangle Trap (Hyp=14, H=8) #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-11T05:18:41.179561+00:00",
+      "format": "short",
+      "blueprint_id": "viral_sat_03_regression_hack",
+      "video_id": "BngqaCWtd6s",
+      "title": "The Desmos '~' Cheat Code for SAT Math! #Shorts"
     }
   ]
 }
