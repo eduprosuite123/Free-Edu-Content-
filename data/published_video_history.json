@@ -16,7 +16,8 @@
     "short_aft_desmos3d_ep003",
     "short_night_trap_003_h14",
     "viral_sat_03_regression_hack",
-    "short_aft_desmos3d_ep004"
+    "short_aft_desmos3d_ep004",
+    "short_night_quad_004"
   ],
   "records": [
     {
@@ -123,6 +124,13 @@
       "blueprint_id": "viral_sat_03_regression_hack",
       "video_id": "m4TcfdfU2rY",
       "title": "The Secret Desmos '~' Trick That Solves Hard SAT Algebra in 5s"
+    },
+    {
+      "published_at_utc": "2026-12-11T17:34:30.666059+00:00",
+      "format": "short",
+      "blueprint_id": "short_night_quad_004",
+      "video_id": "vThf2-JlufQ",
+      "title": "Solve x^2-16x+60=0 in 5 Seconds! #Shorts"
     }
   ]
 }

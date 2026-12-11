@@ -1,14 +1,34 @@
 {
-  "generated_at_utc": "2026-12-11T14:47:17.873399+00:00",
-  "format": "long",
-  "selected_blueprint_id": "viral_sat_03_regression_hack",
+  "generated_at_utc": "2026-12-11T17:34:00.951547+00:00",
+  "format": "short",
+  "selected_blueprint_id": "short_night_quad_004",
   "top_competitor_outliers": [
+    {
+      "query": "solve quadratic without formula trick",
+      "video_id": "MqvIqR45_wg",
+      "title": "How to do math like this kid",
+      "channel": "Your Math Bestie",
+      "views": 24854941,
+      "likes": 949569,
+      "duration": "PT57S",
+      "thumbnail_url": "https://i.ytimg.com/vi/MqvIqR45_wg/maxresdefault.jpg"
+    },
+    {
+      "query": "solve quadratic without formula trick",
+      "video_id": "xjVsB6PI8wI",
+      "title": "Short Tricks on Square Root in 5 Seconds #shorttricks #shorttricksmaths #shorts",
+      "channel": "Ashish4students",
+      "views": 10882370,
+      "likes": 521476,
+      "duration": "PT45S",
+      "thumbnail_url": "https://i.ytimg.com/vi/xjVsB6PI8wI/maxresdefault.jpg"
+    },
     {
       "query": "viral math puzzle geometry",
       "video_id": "qhdeTZlKUac",
       "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
       "channel": "UNIVEA",
-      "views": 9253081,
+      "views": 9253096,
       "likes": 122093,
       "duration": "PT40S",
       "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
@@ -18,17 +38,47 @@
       "video_id": "GubTciHY_K4",
       "title": "Worlds Hardest Geometry Dash Math Equation! \ud83d\ude31\ud83e\udd14",
       "channel": "ItzBran",
-      "views": 9214142,
+      "views": 9214149,
       "likes": 133093,
       "duration": "PT19S",
       "thumbnail_url": "https://i.ytimg.com/vi/GubTciHY_K4/maxresdefault.jpg"
+    },
+    {
+      "query": "solve quadratic without formula trick",
+      "video_id": "qeByhTF8WEw",
+      "title": "How To Solve Quadratic Equations By Factoring - Quick & Simple! | Algebra Online Course",
+      "channel": "The Organic Chemistry Tutor",
+      "views": 8283186,
+      "likes": 113343,
+      "duration": "PT12M29S",
+      "thumbnail_url": "https://i.ytimg.com/vi/qeByhTF8WEw/maxresdefault.jpg"
+    },
+    {
+      "query": "solve quadratic without formula trick",
+      "video_id": "_mAi1HQwRmg",
+      "title": "Algebra Tricks \u0926\u0947\u0916 \u0932\u094b \u092d\u093e\u0908 | Aditya Ranjan Sir Maths | Rankers Gurukul SSC CGL CHSL MATHS #maths #ssc",
+      "channel": "Maths WIZARD Aditya Ranjan",
+      "views": 6250293,
+      "likes": 405349,
+      "duration": "PT50S",
+      "thumbnail_url": "https://i.ytimg.com/vi/_mAi1HQwRmg/maxresdefault.jpg"
+    },
+    {
+      "query": "solve quadratic without formula trick",
+      "video_id": "IlNAJl36-10",
+      "title": "How To Solve Quadratic Equations Using The Quadratic Formula",
+      "channel": "The Organic Chemistry Tutor",
+      "views": 4933114,
+      "likes": 70620,
+      "duration": "PT5M56S",
+      "thumbnail_url": "https://i.ytimg.com/vi/IlNAJl36-10/maxresdefault.jpg"
     },
     {
       "query": "desmos math trick",
       "video_id": "rpxC-g247fU",
       "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
       "channel": "Yoru ",
-      "views": 3511198,
+      "views": 3511348,
       "likes": 224289,
       "duration": "PT14S",
       "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
@@ -38,76 +88,24 @@
       "video_id": "Rb5oK6xea0U",
       "title": "A Triangle With Four Sides?",
       "channel": "Lingualin",
-      "views": 2785823,
-      "likes": 52404,
+      "views": 2786163,
+      "likes": 52408,
       "duration": "PT37S",
       "thumbnail_url": "https://i.ytimg.com/vi/Rb5oK6xea0U/maxresdefault.jpg"
     },
     {
-      "query": "desmos sat regression trick no formulas",
-      "video_id": "-pGNBb8M3LQ",
-      "title": "A Beginner's Guide to Desmos on the SAT Math",
-      "channel": "LearnSATMath",
-      "views": 2712347,
-      "likes": 122803,
-      "duration": "PT17M4S",
-      "thumbnail_url": "https://i.ytimg.com/vi/-pGNBb8M3LQ/maxresdefault.jpg"
-    },
-    {
       "query": "desmos math trick",
       "video_id": "-pGNBb8M3LQ",
       "title": "A Beginner's Guide to Desmos on the SAT Math",
       "channel": "LearnSATMath",
-      "views": 2712347,
-      "likes": 122803,
+      "views": 2712422,
+      "likes": 122805,
       "duration": "PT17M4S",
       "thumbnail_url": "https://i.ytimg.com/vi/-pGNBb8M3LQ/maxresdefault.jpg"
-    },
-    {
-      "query": "viral math puzzle geometry",
-      "video_id": "HQc-54hQ8kw",
-      "title": "How To Solve The Hardest Easy Geometry Problem",
-      "channel": "MindYourDecisions",
-      "views": 2355696,
-      "likes": 32187,
-      "duration": "PT8M5S",
-      "thumbnail_url": "https://i.ytimg.com/vi/HQc-54hQ8kw/maxresdefault.jpg"
-    },
-    {
-      "query": "desmos sat regression trick no formulas",
-      "video_id": "1bTkbmHx944",
-      "title": "All of SAT Math Explained in 26 Minutes",
-      "channel": "LearnSATMath",
-      "views": 2330322,
-      "likes": 83274,
-      "duration": "PT26M50S",
-      "thumbnail_url": "https://i.ytimg.com/vi/1bTkbmHx944/maxresdefault.jpg"
-    },
-    {
-      "query": "desmos math trick",
-      "video_id": "1bTkbmHx944",
-      "title": "All of SAT Math Explained in 26 Minutes",
-      "channel": "LearnSATMath",
-      "views": 2330322,
-      "likes": 83274,
-      "duration": "PT26M50S",
-      "thumbnail_url": "https://i.ytimg.com/vi/1bTkbmHx944/maxresdefault.jpg"
-    },
-    {
-      "query": "desmos sat regression trick no formulas",
-      "video_id": "jCT0jTVzKy0",
-      "title": "The only SAT Math Desmos Guide you'll ever need",
-      "channel": "LearnSATMath",
-      "views": 1266331,
-      "likes": 32689,
-      "duration": "PT33M38S",
-      "thumbnail_url": "https://i.ytimg.com/vi/jCT0jTVzKy0/maxresdefault.jpg"
     }
   ],
   "youtube_autocomplete_suggestions": {
-    "desmos sat regression trick no formulas": [
-      "how to do quadratic regression on desmos"
-    ],
+    "solve quadratic without formula trick": [],
     "desmos math trick": [
       "desmos math tricks",
       "desmos math tricks sat",
@@ -118,8 +116,8 @@
     "viral math puzzle geometry": [
       "viral math puzzle",
       "puzzles and brain teasers",
-      "puzzles and riddles in maths",
-      "puzzles or riddles"
+      "puzzles or riddles",
+      "math puzzles and riddles"
     ]
   },
   "already_published_channel_titles_checked": 25
