@@ -2,7 +2,8 @@
   "published_ids_long": [
     "viral_geom_01_circle_radius",
     "viral_calc_02_pemdas_war",
-    "viral_geom_04_triangle_trap"
+    "viral_geom_04_triangle_trap",
+    "viral_sat_03_regression_hack"
   ],
   "published_ids_short": [
     "viral_geom_01_circle_radius",
@@ -115,6 +116,13 @@
       "blueprint_id": "short_aft_desmos3d_ep004",
       "video_id": "2DxNDH7Y8r4",
       "title": "Trefoil Knot in Desmos #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-11T14:50:54.314135+00:00",
+      "format": "long",
+      "blueprint_id": "viral_sat_03_regression_hack",
+      "video_id": "m4TcfdfU2rY",
+      "title": "The Secret Desmos '~' Trick That Solves Hard SAT Algebra in 5s"
     }
   ]
 }

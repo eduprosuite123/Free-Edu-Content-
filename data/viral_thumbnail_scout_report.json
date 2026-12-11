@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-11T10:53:21.182825+00:00",
-  "format": "short",
-  "selected_blueprint_id": "short_aft_desmos3d_ep004",
+  "generated_at_utc": "2026-12-11T14:47:17.873399+00:00",
+  "format": "long",
+  "selected_blueprint_id": "viral_sat_03_regression_hack",
   "top_competitor_outliers": [
     {
       "query": "viral math puzzle geometry",
       "video_id": "qhdeTZlKUac",
       "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
       "channel": "UNIVEA",
-      "views": 9253064,
+      "views": 9253081,
       "likes": 122093,
       "duration": "PT40S",
       "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
@@ -18,28 +18,18 @@
       "video_id": "GubTciHY_K4",
       "title": "Worlds Hardest Geometry Dash Math Equation! \ud83d\ude31\ud83e\udd14",
       "channel": "ItzBran",
-      "views": 9214140,
+      "views": 9214142,
       "likes": 133093,
       "duration": "PT19S",
       "thumbnail_url": "https://i.ytimg.com/vi/GubTciHY_K4/maxresdefault.jpg"
-    },
-    {
-      "query": "desmos 3d math visualization",
-      "video_id": "rpxC-g247fU",
-      "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
-      "channel": "Yoru ",
-      "views": 3511112,
-      "likes": 224285,
-      "duration": "PT14S",
-      "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
     {
       "query": "desmos math trick",
       "video_id": "rpxC-g247fU",
       "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
       "channel": "Yoru ",
-      "views": 3511112,
-      "likes": 224285,
+      "views": 3511198,
+      "likes": 224289,
       "duration": "PT14S",
       "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
@@ -48,18 +38,28 @@
       "video_id": "Rb5oK6xea0U",
       "title": "A Triangle With Four Sides?",
       "channel": "Lingualin",
-      "views": 2785534,
-      "likes": 52393,
+      "views": 2785823,
+      "likes": 52404,
       "duration": "PT37S",
       "thumbnail_url": "https://i.ytimg.com/vi/Rb5oK6xea0U/maxresdefault.jpg"
+    },
+    {
+      "query": "desmos sat regression trick no formulas",
+      "video_id": "-pGNBb8M3LQ",
+      "title": "A Beginner's Guide to Desmos on the SAT Math",
+      "channel": "LearnSATMath",
+      "views": 2712347,
+      "likes": 122803,
+      "duration": "PT17M4S",
+      "thumbnail_url": "https://i.ytimg.com/vi/-pGNBb8M3LQ/maxresdefault.jpg"
     },
     {
       "query": "desmos math trick",
       "video_id": "-pGNBb8M3LQ",
       "title": "A Beginner's Guide to Desmos on the SAT Math",
       "channel": "LearnSATMath",
-      "views": 2712287,
-      "likes": 122801,
+      "views": 2712347,
+      "likes": 122803,
       "duration": "PT17M4S",
       "thumbnail_url": "https://i.ytimg.com/vi/-pGNBb8M3LQ/maxresdefault.jpg"
     },
@@ -68,47 +68,45 @@
       "video_id": "HQc-54hQ8kw",
       "title": "How To Solve The Hardest Easy Geometry Problem",
       "channel": "MindYourDecisions",
-      "views": 2355694,
+      "views": 2355696,
       "likes": 32187,
       "duration": "PT8M5S",
       "thumbnail_url": "https://i.ytimg.com/vi/HQc-54hQ8kw/maxresdefault.jpg"
+    },
+    {
+      "query": "desmos sat regression trick no formulas",
+      "video_id": "1bTkbmHx944",
+      "title": "All of SAT Math Explained in 26 Minutes",
+      "channel": "LearnSATMath",
+      "views": 2330322,
+      "likes": 83274,
+      "duration": "PT26M50S",
+      "thumbnail_url": "https://i.ytimg.com/vi/1bTkbmHx944/maxresdefault.jpg"
     },
     {
       "query": "desmos math trick",
       "video_id": "1bTkbmHx944",
       "title": "All of SAT Math Explained in 26 Minutes",
       "channel": "LearnSATMath",
-      "views": 2330183,
-      "likes": 83272,
+      "views": 2330322,
+      "likes": 83274,
       "duration": "PT26M50S",
       "thumbnail_url": "https://i.ytimg.com/vi/1bTkbmHx944/maxresdefault.jpg"
     },
     {
-      "query": "desmos 3d math visualization",
-      "video_id": "emBwZmXgA6Q",
-      "title": "Desmos Music",
-      "channel": "Andy Math",
-      "views": 2231629,
-      "likes": 107382,
-      "duration": "PT58S",
-      "thumbnail_url": "https://i.ytimg.com/vi/emBwZmXgA6Q/maxresdefault.jpg"
-    },
-    {
-      "query": "desmos math trick",
+      "query": "desmos sat regression trick no formulas",
       "video_id": "jCT0jTVzKy0",
       "title": "The only SAT Math Desmos Guide you'll ever need",
       "channel": "LearnSATMath",
-      "views": 1266144,
-      "likes": 32683,
+      "views": 1266331,
+      "likes": 32689,
       "duration": "PT33M38S",
       "thumbnail_url": "https://i.ytimg.com/vi/jCT0jTVzKy0/maxresdefault.jpg"
     }
   ],
   "youtube_autocomplete_suggestions": {
-    "desmos 3d math visualization": [
-      "desmos 3d graph",
-      "desmos 3d",
-      "desmos 3d tutorial"
+    "desmos sat regression trick no formulas": [
+      "how to do quadratic regression on desmos"
     ],
     "desmos math trick": [
       "desmos math tricks",
@@ -120,9 +118,9 @@
     "viral math puzzle geometry": [
       "viral math puzzle",
       "puzzles and brain teasers",
-      "math puzzles and riddles",
+      "puzzles and riddles in maths",
       "puzzles or riddles"
     ]
   },
-  "already_published_channel_titles_checked": 24
+  "already_published_channel_titles_checked": 25
 }

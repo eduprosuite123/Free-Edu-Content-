@@ -1,37 +1,96 @@
 {
-  "generated_at_utc": "2026-12-11T10:53:21.182825+00:00",
-  "format": "short",
-  "blueprint_id": "short_aft_desmos3d_ep004",
-  "category": "Desmos 3D Art",
+  "generated_at_utc": "2026-12-11T14:47:17.873399+00:00",
+  "format": "long",
+  "blueprint_id": "viral_sat_03_regression_hack",
+  "category": "Digital SAT Desmos Hack",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DESMOS 3D",
-    "focal_label": "WATCH THIS!",
-    "sub_tag": "KNOT THEORY",
-    "theme": "purple_cyan",
-    "visual_type": "desmos_3d_parametric"
+    "badge_top": "NO FORMULAS!",
+    "focal_label": "y1~ax1^2+b",
+    "sub_tag": "5-SEC SAT HACK",
+    "theme": "emerald_dark",
+    "visual_type": "desmos_regression_curve"
   },
-  "title": "Trefoil Knot in Desmos #Shorts",
-  "short_hook": "Watch how pure calculus builds Trefoil Knot in Desmos!",
+  "title": "The Secret Desmos '~' Trick That Solves Hard SAT Algebra in 5s",
+  "short_hook": "Stop solving 3 equations by hand! Watch what the tilde (~) does in Desmos.",
   "desmos_expressions": [
-    "t = [0, 0.05 ... 2\\pi]",
-    "x(t) = \\sin(t) + 2\\sin(2t)",
-    "y(t) = \\cos(t) - 2\\cos(2t)",
-    "z(t) = -\\sin(3t)"
+    "x_1 = [1, 2, 3]",
+    "y_1 = [5, 11, 19]",
+    "y_1 ~ a*x_1^2 + b*x_1 + c"
   ],
   "stages": [
     {
-      "stage_title": "Trefoil Knot",
-      "problem": "How does Desmos plot Trefoil Knot using parametric equations?",
-      "trap": "Assuming graphing calculators only draw flat 2D functions.",
-      "proof": "The trefoil knot is the simplest non-trivial knot, classified as a (2,3)-torus knot. It wraps around a torus twice in one direction and three times in the other without intersecting itself.",
-      "visual_mode": "desmos_3d_parametric",
+      "stage_title": "Hack 1: Table-to-Quadratic in 5 Seconds",
+      "problem": "A quadratic passes through (1, 5), (2, 11), and (3, 19). Find a, b, and c in f(x) = ax^2 + bx + c.",
+      "trap": "Solving a 3x3 linear system manually takes 3-4 minutes on test day.",
+      "proof": "Insert a Desmos table (x1, y1) and type y1 ~ ax1^2 + bx1 + c. Desmos instantly outputs a = 1, b = 3, c = 1 with R^2 = 1.",
+      "visual_mode": "desmos_regression_curve",
       "params": {
-        "seed": 4
+        "pts": [
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            19
+          ]
+        ],
+        "a": 1,
+        "b": 3,
+        "c": 1
+      }
+    },
+    {
+      "stage_title": "Hack 2: Linear Slope & Intercept from Any Two Points",
+      "problem": "Find the equation of a line passing through (-2, 7) and (4, -5) and evaluate f(10).",
+      "trap": "Mixing up (y2 - y1)/(x2 - x1) sign errors.",
+      "proof": "Put both points in a table and type y1 ~ mx1 + b. Desmos returns m = -2, b = 3, and f(10) = -17 immediately.",
+      "visual_mode": "desmos_linear_reg",
+      "params": {
+        "m": -2,
+        "b": 3
+      }
+    },
+    {
+      "stage_title": "Hack 3: Exponential Growth Regression",
+      "problem": "Data points (0, 200) and (2, 288) follow y = a*b^x. Find the growth rate b.",
+      "trap": "Forgetting to take the square root over 2 intervals.",
+      "proof": "Type y1 ~ a*b^x1 in Desmos. Instantly outputs a = 200 and b = 1.2 (20% growth per step).",
+      "visual_mode": "desmos_exp_reg",
+      "params": {
+        "a": 200,
+        "b": 1.2
+      }
+    },
+    {
+      "stage_title": "Hack 4: Equivalent Expressions Test",
+      "problem": "Which expression is equivalent to (2x + 3)^2 - (x - 1)^2?",
+      "trap": "Dropping negative signs while distributing -(x^2 - 2x + 1).",
+      "proof": "Graph the original expression as f(x), then graph the candidate choice as g(x). If the curves overlap 100%, they are equivalent.",
+      "visual_mode": "desmos_overlap_check",
+      "params": {
+        "a": 3,
+        "b": 14,
+        "c": 8
+      }
+    },
+    {
+      "stage_title": "Hack 5: Single-Variable Equations via Regression",
+      "problem": "Solve 3(2x - 5) + 4 = 5x + 7 instantly without isolating x.",
+      "trap": "Sign mistakes when moving terms across '='.",
+      "proof": "Type 3(2x_1 - 5) + 4 ~ 5x_1 + 7 in Desmos! Desmos outputs x_1 = 18 immediately.",
+      "visual_mode": "desmos_linear_reg",
+      "params": {
+        "sol": 18
       }
     }
   ],
@@ -40,17 +99,19 @@
     "video_id": "qhdeTZlKUac",
     "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
     "channel": "UNIVEA",
-    "views": 9253064,
+    "views": 9253081,
     "likes": 122093,
     "duration": "PT40S",
     "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "desmos 3d graph",
-    "desmos 3d",
-    "desmos 3d tutorial"
+    "how to do quadratic regression on desmos"
   ],
   "chapters": [
-    "00:00 - Trefoil Knot"
+    "00:00 - Hack 1: Table-to-Quadratic in 5 Seconds",
+    "00:50 - Hack 2: Linear Slope & Intercept from Any Two Points",
+    "01:44 - Hack 3: Exponential Growth Regression",
+    "02:39 - Hack 4: Equivalent Expressions Test",
+    "03:31 - Hack 5: Single-Variable Equations via Regression"
   ]
 }
