@@ -1,12 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-11-28T01:46:48.309497+00:00",
-    "slot_id": "threads_night",
-    "platform": "Threads",
-    "type": "Night Recap",
-    "mode": "live"
-  },
-  {
     "timestamp_utc": "2026-11-28T02:17:37.480023+00:00",
     "slot_id": "threads_night",
     "platform": "Threads",
@@ -1394,6 +1387,13 @@
   },
   {
     "timestamp_utc": "2026-12-11T14:45:26.623162+00:00",
+    "slot_id": "ig_carousel",
+    "platform": "Instagram",
+    "type": "Carousel",
+    "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-11T15:11:31.567808+00:00",
     "slot_id": "ig_carousel",
     "platform": "Instagram",
     "type": "Carousel",
