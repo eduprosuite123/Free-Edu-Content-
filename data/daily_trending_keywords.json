@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-12T18:21:18.438473+00:00",
+  "last_updated_utc": "2026-12-12T19:48:44.025173+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -24,12 +24,13 @@
         "journeyman electrician exam prep",
         "nec box fill calculations",
         "nec conduit fill calculations",
+        "box fill calculations mike holt",
         "conduit bending formulas",
         "conduit bending calculations",
         "electrician apprenticeship test study guide",
         "electrician apprenticeship aptitude test",
-        "electrical apprenticeship assessment test",
         "electrician apprenticeship aptitude test study guide",
+        "electrical apprenticeship assessment test",
         "electrician apprenticeship test prep"
       ],
       "top_hook": "Master Electrician Exam Prep 2026"
@@ -78,6 +79,7 @@
         "epa 608 universal practice test",
         "epa certification test answers",
         "epa 608 type 2 practice test",
+        "epa 608 exam practice questions 1-100",
         "hvac vacuum micron gauge",
         "hvac vacuum pump maintenance",
         "hvac vacuum pump oil",
@@ -116,10 +118,6 @@
     "ap_statistics": {
       "badge": "AP STATISTICS SCORE 5",
       "google_queries": [
-        "ap stats normalcdf",
-        "ap stats invnorm",
-        "ap statistics normal cdf calculator",
-        "how to use normalcdf on ti 84 ap stats video",
         "ap stats formula sheet explained",
         "ap stats formula sheet guide",
         "ap stats formula sheet review",
@@ -131,7 +129,7 @@
         "ap stats hypothesis testing review",
         "ap stats hypothesis testing"
       ],
-      "top_hook": "Ap Stats Normalcdf"
+      "top_hook": "Ap Stats Formula Sheet Explained"
     },
     "gitseo": {
       "badge": "GITSEO PROGRAMMATIC ENGINE",
@@ -142,14 +140,13 @@
         "self hosted segment"
       ],
       "youtube_queries": [
-        "programmatic seo webflow",
         "programmatic seo tutorial",
+        "programmatic seo webflow",
         "programmatic seo wordpress",
         "programmatic seo with ai",
         "programmatic seo case study",
         "sitemap google search console",
-        "sitemap url google search console",
-        "submitting sitemap to google search console"
+        "sitemap url google search console"
       ],
       "top_hook": "Self Service Programmatic"
     }
