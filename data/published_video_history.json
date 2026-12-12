@@ -3,7 +3,8 @@
     "viral_geom_01_circle_radius",
     "viral_calc_02_pemdas_war",
     "viral_geom_04_triangle_trap",
-    "viral_sat_03_regression_hack"
+    "viral_sat_03_regression_hack",
+    "viral_geom_06_square_semicircle"
   ],
   "published_ids_short": [
     "viral_geom_01_circle_radius",
@@ -147,6 +148,13 @@
       "blueprint_id": "short_aft_desmos3d_ep005",
       "video_id": "960CXvJOerg",
       "title": "3D Cube in Desmos #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-12T14:28:58.756821+00:00",
+      "format": "long",
+      "blueprint_id": "viral_geom_06_square_semicircle",
+      "video_id": "-SQk-nIiAPA",
+      "title": "Find the Area of the Square Inside This Semicircle (5 Visual Proofs)"
     }
   ]
 }
