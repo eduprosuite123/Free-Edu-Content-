@@ -20,7 +20,8 @@
     "short_aft_desmos3d_ep004",
     "short_night_quad_004",
     "viral_geom_06_square_semicircle",
-    "short_aft_desmos3d_ep005"
+    "short_aft_desmos3d_ep005",
+    "short_night_oly_005_base7"
   ],
   "records": [
     {
@@ -155,6 +156,13 @@
       "blueprint_id": "viral_geom_06_square_semicircle",
       "video_id": "-SQk-nIiAPA",
       "title": "Find the Area of the Square Inside This Semicircle (5 Visual Proofs)"
+    },
+    {
+      "published_at_utc": "2026-12-12T17:12:58.748394+00:00",
+      "format": "short",
+      "blueprint_id": "short_night_oly_005_base7",
+      "video_id": "01cxWj4nLxc",
+      "title": "Olympiad Hack: 7^x + 49^x = 343^x! #Shorts"
     }
   ]
 }
