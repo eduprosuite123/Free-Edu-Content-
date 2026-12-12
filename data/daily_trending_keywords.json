@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-12T00:24:43.533076+00:00",
+  "last_updated_utc": "2026-12-12T02:08:45.414662+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -21,11 +21,10 @@
         "master electrician exam prep 2026",
         "journeyman electrician exam prep 2023",
         "journeyman electrician exam 2023",
-        "journeyman electrician practice test",
+        "journeyman electrician exam prep",
         "nec box fill calculations",
         "nec conduit fill calculations",
         "box fill calculations mike holt",
-        "nec 2020 box fill",
         "conduit bending formulas",
         "conduit bending calculations",
         "electrician apprenticeship test study guide",
@@ -53,14 +52,14 @@
       "youtube_queries": [
         "master plumber exam study guide philippines",
         "journeyman plumber test prep",
+        "journeyman plumber practice exam",
         "plumbing journeyman test prep",
         "journeyman plumbing test questions",
         "plumbing 45 degree offset",
-        "plumbing offset formula",
         "upc code problem",
+        "upc number check digit",
         "upc code without sms",
-        "upc code",
-        "what is upc code for sim"
+        "upc code"
       ],
       "top_hook": "Master Plumber Exam Study Guide"
     },
@@ -79,12 +78,13 @@
       "youtube_queries": [
         "epa 608 universal practice test",
         "epa certification test answers",
-        "epa 608 exam practice questions",
-        "epa 608 exam practice questions 1-100",
+        "epa 608 type 2 practice test",
         "hvac vacuum micron gauge",
         "hvac vacuum pump maintenance",
         "hvac vacuum pump oil",
+        "epa 608 core test answers",
         "epa core test answers",
+        "epa 608 exam practice questions",
         "epa 608 type 1 test answers"
       ],
       "top_hook": "Epa 608 Universal Practice Test Pdf"
@@ -128,7 +128,6 @@
         "ap stats formula sheet given"
       ],
       "youtube_queries": [
-        "ap stats formula sheet",
         "stats hypothesis testing (p-value method)",
         "ap stats hypothesis testing review",
         "ap stats hypothesis testing"
@@ -150,8 +149,7 @@
         "programmatic seo with ai",
         "programmatic seo case study",
         "sitemap google search console",
-        "sitemap url google search console",
-        "submit a sitemap to google search console"
+        "sitemap url google search console"
       ],
       "top_hook": "Self Service Programmatic"
     }
