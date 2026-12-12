@@ -17,7 +17,8 @@
     "short_night_trap_003_h14",
     "viral_sat_03_regression_hack",
     "short_aft_desmos3d_ep004",
-    "short_night_quad_004"
+    "short_night_quad_004",
+    "viral_geom_06_square_semicircle"
   ],
   "records": [
     {
@@ -131,6 +132,13 @@
       "blueprint_id": "short_night_quad_004",
       "video_id": "vThf2-JlufQ",
       "title": "Solve x^2-16x+60=0 in 5 Seconds! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-12T05:03:20.179925+00:00",
+      "format": "short",
+      "blueprint_id": "viral_geom_06_square_semicircle",
+      "video_id": "ALruIUzwbJs",
+      "title": "Square Inside Semicircle: Find Area in 10s! #Shorts"
     }
   ]
 }
