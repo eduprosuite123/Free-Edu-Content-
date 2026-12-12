@@ -18,7 +18,8 @@
     "viral_sat_03_regression_hack",
     "short_aft_desmos3d_ep004",
     "short_night_quad_004",
-    "viral_geom_06_square_semicircle"
+    "viral_geom_06_square_semicircle",
+    "short_aft_desmos3d_ep005"
   ],
   "records": [
     {
@@ -139,6 +140,13 @@
       "blueprint_id": "viral_geom_06_square_semicircle",
       "video_id": "ALruIUzwbJs",
       "title": "Square Inside Semicircle: Find Area in 10s! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-12T10:33:38.069825+00:00",
+      "format": "short",
+      "blueprint_id": "short_aft_desmos3d_ep005",
+      "video_id": "960CXvJOerg",
+      "title": "3D Cube in Desmos #Shorts"
     }
   ]
 }

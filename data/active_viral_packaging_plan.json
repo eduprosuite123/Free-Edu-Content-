@@ -1,80 +1,34 @@
 {
-  "generated_at_utc": "2026-12-12T05:02:42.171137+00:00",
+  "generated_at_utc": "2026-12-12T10:33:03.492362+00:00",
   "format": "short",
-  "blueprint_id": "viral_geom_06_square_semicircle",
-  "category": "Geometry Puzzle",
+  "blueprint_id": "short_aft_desmos3d_ep005",
+  "category": "Desmos 3D Art",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "GENIUS LEVEL",
-    "focal_label": "AREA = ?",
-    "sub_tag": "R = 5",
-    "theme": "gold_navy",
-    "visual_type": "square_in_semicircle"
+    "badge_top": "DESMOS 3D",
+    "focal_label": "WATCH THIS!",
+    "sub_tag": "POLYHEDRAL VERT",
+    "theme": "purple_cyan",
+    "visual_type": "desmos_3d_parametric"
   },
-  "title": "Square Inside Semicircle: Find Area in 10s! #Shorts",
-  "short_hook": "A square sits inside a semicircle of radius 5. What is its exact area?",
+  "title": "3D Cube in Desmos #Shorts",
+  "short_hook": "Watch how pure calculus builds 3D Cube in Desmos!",
   "desmos_expressions": [
-    "x^2 + y^2 = 25 {y >= 0}",
-    "-sqrt(5) <= x <= sqrt(5) {0 <= y <= 2*sqrt(5)}"
+    "V = [(-1,-1,-1), (1,-1,-1), (1,1,-1), (-1,1,-1), (-1,-1,1), (1,-1,1), (1,1,1), (-1,1,1)]"
   ],
   "stages": [
     {
-      "stage_title": "The Classic Semicircle Square (R = 5)",
-      "problem": "A square has two corners on the base of a semicircle of radius 5 and two corners on the arc. Find the area of the square.",
-      "trap": "Trying to approximate side s = 4 or 4.5 visually without drawing the radius to a top corner.",
-      "proof": "Draw the radius R = 5 from the center (0,0) to the top-right corner of the square (s/2, s). By Pythagoras: (s/2)^2 + s^2 = 5^2, which means (5/4)*s^2 = 25. Solving directly for s^2 gives Area = s^2 = 20!",
-      "visual_mode": "square_in_semicircle",
+      "stage_title": "3D Cube",
+      "problem": "How does Desmos plot 3D Cube using parametric equations?",
+      "trap": "Assuming graphing calculators only draw flat 2D functions.",
+      "proof": "A cube consists of 8 vertices and 12 connecting edges. Graphing it in Desmos requires parametric line interpolation between adjacent vertices followed by 3D rotation matrix multiplication.",
+      "visual_mode": "desmos_3d_parametric",
       "params": {
-        "R": 5,
-        "area": 20
-      }
-    },
-    {
-      "stage_title": "Why You Should Never Solve for Side 's' First",
-      "problem": "Notice that s = sqrt(20) = 2*sqrt(5) is irrational, yet the area is an integer!",
-      "trap": "Computing decimal side lengths and losing precision before squaring back.",
-      "proof": "Since Area = s^2, solve directly for s^2 = (4/5) * R^2. Any semicircle of radius R has an inscribed square of Area = 0.8 * R^2!",
-      "visual_mode": "square_in_semicircle",
-      "params": {
-        "R": 5,
-        "area": 20
-      }
-    },
-    {
-      "stage_title": "Variation 2: Two Equal Squares Inside a Semicircle",
-      "problem": "Two identical squares sit side-by-side along the diameter of a semicircle of radius R = 5. Find their combined area.",
-      "trap": "Assuming the two squares simply share half the single-square area.",
-      "proof": "The outer top corner is at (s, s), so s^2 + s^2 = R^2 => 2s^2 = 25 => s^2 = 12.5 per square! Combined area = 2s^2 = 25.",
-      "visual_mode": "two_squares_semicircle",
-      "params": {
-        "R": 5,
-        "combined_area": 25
-      }
-    },
-    {
-      "stage_title": "Variation 3: Square Inscribed in a Full Circle (R = 5)",
-      "problem": "Compare the area when the square sits inside a full circle of radius 5.",
-      "trap": "Confusing 0.8*R^2 with full circle inscription.",
-      "proof": "In a full circle, the diagonal of the square equals the diameter 2R = 10. So Area = d^2 / 2 = 100 / 2 = 50.",
-      "visual_mode": "square_in_circle",
-      "params": {
-        "R": 5,
-        "area": 50
-      }
-    },
-    {
-      "stage_title": "Verify All Inscribed Shapes in Desmos",
-      "problem": "Plot y = sqrt(25 - x^2) and test the exact corner intersection (sqrt(5), 2*sqrt(5)).",
-      "trap": "Guessing ratios instead of testing coordinate bounds.",
-      "proof": "Plotting -sqrt(5) <= x <= sqrt(5) with 0 <= y <= 2*sqrt(5) locks the square corners cleanly onto the semicircle.",
-      "visual_mode": "square_in_semicircle",
-      "params": {
-        "R": 5,
-        "area": 20
+        "seed": 5
       }
     }
   ],
@@ -83,17 +37,16 @@
     "video_id": "qhdeTZlKUac",
     "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
     "channel": "UNIVEA",
-    "views": 9253106,
+    "views": 9253138,
     "likes": 122093,
     "duration": "PT40S",
     "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "square inscribed in a triangle",
-    "construct square inscribed in a circle",
-    "square inscribed in a circle"
+    "desmos 3d graph",
+    "desmos 3d"
   ],
   "chapters": [
-    "00:00 - The Classic Semicircle Square (R = 5)"
+    "00:00 - 3D Cube"
   ]
 }
