@@ -24,7 +24,8 @@
     "short_aft_desmos3d_ep005",
     "short_night_oly_005_base7",
     "viral_oly_10_exponent_tower",
-    "short_aft_desmos3d_ep006"
+    "short_aft_desmos3d_ep006",
+    "short_night_trap_006_h20"
   ],
   "records": [
     {
@@ -187,6 +188,13 @@
       "blueprint_id": "viral_oly_10_exponent_tower",
       "video_id": "OEHul97OKxU",
       "title": "Can You Solve 2^x + 4^x = 8^x? (Golden Ratio Olympiad Secret)"
+    },
+    {
+      "published_at_utc": "2026-12-13T17:13:43.966795+00:00",
+      "format": "short",
+      "blueprint_id": "short_night_trap_006_h20",
+      "video_id": "LCchEdKSziY",
+      "title": "99% Miss This Triangle Trap (Hyp=20, H=11) #Shorts"
     }
   ]
 }

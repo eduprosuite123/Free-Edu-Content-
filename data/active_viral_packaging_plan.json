@@ -1,76 +1,37 @@
 {
-  "generated_at_utc": "2026-12-13T14:26:32.378819+00:00",
-  "format": "long",
-  "blueprint_id": "viral_oly_10_exponent_tower",
-  "category": "Olympiad Math Shortcut",
+  "generated_at_utc": "2026-12-13T17:12:58.352740+00:00",
+  "format": "short",
+  "blueprint_id": "short_night_trap_006_h20",
+  "category": "Interview Trap",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "OLYMPIAD MATH",
-    "focal_label": "2^x+4^x=8^x",
-    "sub_tag": "FIND X",
-    "theme": "purple_cyan",
-    "visual_type": "exponential_olympiad"
+    "badge_top": "INTERVIEW TRAP",
+    "focal_label": "AREA = ?",
+    "sub_tag": "HYP=20, H=11",
+    "theme": "cyan_red",
+    "visual_type": "impossible_triangle"
   },
-  "title": "Can You Solve 2^x + 4^x = 8^x? (Golden Ratio Olympiad Secret)",
-  "short_hook": "This Olympiad problem looks impossible until you divide by 2^x!",
+  "title": "99% Miss This Triangle Trap (Hyp=20, H=11) #Shorts",
+  "short_hook": "A right triangle has hypotenuse 20 and height 11. What is its area?",
   "desmos_expressions": [
-    "y = 2^x + 4^x",
-    "y = 8^x",
-    "x = log(2, (1 + sqrt(5))/2)"
+    "x^2 + y^2 = 100 {y >= 0}",
+    "y = 11"
   ],
   "stages": [
     {
-      "stage_title": "Step 1: Divide Every Term by 2^x",
-      "problem": "Solve 2^x + 4^x = 8^x for real x.",
-      "trap": "Taking logarithms of a sum (log(2^x + 4^x) does NOT equal log(2^x) + log(4^x)!).",
-      "proof": "Since 2^x > 0 for all real x, divide both sides by 2^x: 1 + 2^x = 4^x. Now substitute u = 2^x, turning the equation into u^2 - u - 1 = 0!",
-      "visual_mode": "exponential_olympiad",
+      "stage_title": "Thales Semicircle Trap",
+      "problem": "A right triangle has hypotenuse 20 and altitude 11. Find its area.",
+      "trap": "Multiplying 0.5 * 20 * 11 = 110 blindly!",
+      "proof": "Max height on a semicircle of diameter 20 is radius 10! Since 11 > 10, this triangle is geometrically IMPOSSIBLE!",
+      "visual_mode": "impossible_triangle",
       "params": {
-        "x_sol": 0.6942
-      }
-    },
-    {
-      "stage_title": "Step 2: The Golden Ratio Appears!",
-      "problem": "Solve u^2 - u - 1 = 0 and reject the negative root.",
-      "trap": "Keeping both quadratic roots without checking u = 2^x > 0.",
-      "proof": "The quadratic formula yields u = (1 \u00b1 sqrt(5))/2. Since 2^x must be positive, we take phi = (1 + sqrt(5))/2 \u2248 1.618. Thus x = log_2(phi) \u2248 0.6942.",
-      "visual_mode": "exponential_olympiad",
-      "params": {
-        "x_sol": 0.6942
-      }
-    },
-    {
-      "stage_title": "Visual Proof via Desmos Intersection",
-      "problem": "Graph y = 2^x + 4^x and y = 8^x together.",
-      "trap": "Missing why there is only one real intersection.",
-      "proof": "8^x grows strictly faster than 2^x + 4^x for x > 0, crossing at exactly one point (0.6942, 4.236).",
-      "visual_mode": "exponential_olympiad",
-      "params": {
-        "x_sol": 0.6942
-      }
-    },
-    {
-      "stage_title": "Bonus Challenge: Solve 3^x + 9^x = 27^x",
-      "problem": "Apply the exact same trick to 3^x + 9^x = 27^x.",
-      "trap": "Thinking the base changes the quadratic structure.",
-      "proof": "Dividing by 3^x gives 1 + 3^x = 9^x, so 3^x = phi again! Therefore x = log_3(phi) \u2248 0.438.",
-      "visual_mode": "exponential_olympiad",
-      "params": {
-        "x_sol": 0.438
-      }
-    },
-    {
-      "stage_title": "Universal Base-Tower Pattern",
-      "problem": "For any a > 1, what solves a^x + (a^2)^x = (a^3)^x?",
-      "trap": "Re-deriving from scratch each contest.",
-      "proof": "Always x = log_a((1 + sqrt(5))/2). Memorize the substitution u = a^x and you crack any geometric exponential equation in seconds.",
-      "visual_mode": "exponential_olympiad",
-      "params": {
-        "x_sol": 0.6942
+        "hyp": 20,
+        "h": 11,
+        "max_h": 10
       }
     }
   ],
@@ -79,17 +40,17 @@
     "video_id": "e68-XmjEGvk",
     "title": "Human Calculator Solves World\u2019s Longest Math Problem #shorts",
     "channel": "zhc",
-    "views": 85203657,
-    "likes": 3166081,
+    "views": 85204073,
+    "likes": 3166080,
     "duration": "PT34S",
     "thumbnail_url": "https://i.ytimg.com/vi/e68-XmjEGvk/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [],
+  "autocomplete_keywords": [
+    "how to prove a triangle is a right triangle",
+    "altitude to the hypotenuse of a right triangle",
+    "right triangle altitude theorem"
+  ],
   "chapters": [
-    "00:00 - Step 1: Divide Every Term by 2^x",
-    "00:57 - Step 2: The Golden Ratio Appears!",
-    "01:58 - Visual Proof via Desmos Intersection",
-    "02:49 - Bonus Challenge: Solve 3^x + 9^x = 27^x",
-    "03:45 - Universal Base-Tower Pattern"
+    "00:00 - Thales Semicircle Trap"
   ]
 }
