@@ -1,35 +1,76 @@
 {
-  "generated_at_utc": "2026-12-12T17:12:23.807017+00:00",
+  "generated_at_utc": "2026-12-13T05:46:11.829432+00:00",
   "format": "short",
-  "blueprint_id": "short_night_oly_005_base7",
-  "category": "Olympiad Math",
+  "blueprint_id": "viral_oly_10_exponent_tower",
+  "category": "Olympiad Math Shortcut",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "OLYMPIAD HACK",
-    "focal_label": "7^x+49^x",
-    "sub_tag": "GOLDEN RATIO",
+    "badge_top": "OLYMPIAD MATH",
+    "focal_label": "2^x+4^x=8^x",
+    "sub_tag": "FIND X",
     "theme": "purple_cyan",
     "visual_type": "exponential_olympiad"
   },
-  "title": "Olympiad Hack: 7^x + 49^x = 343^x! #Shorts",
-  "short_hook": "Can you solve 7 to the x plus 49 to the x equals 343 to the x?",
+  "title": "Solve 2^x + 4^x = 8^x in 15 Seconds! #Shorts",
+  "short_hook": "This Olympiad problem looks impossible until you divide by 2^x!",
   "desmos_expressions": [
-    "y = 7^x + 49^x",
-    "y = 343^x"
+    "y = 2^x + 4^x",
+    "y = 8^x",
+    "x = log(2, (1 + sqrt(5))/2)"
   ],
   "stages": [
     {
-      "stage_title": "Base-7 Golden Ratio Trick",
-      "problem": "Solve 7^x + 49^x = 343^x for real x.",
-      "trap": "Taking logs across a sum instead of dividing by the smallest exponential term.",
-      "proof": "Divide by 7^x to get 1 + 7^x = (7^x)^2. So 7^x = phi (Golden Ratio), giving x = log base 7 of phi \u2248 0.2473!",
+      "stage_title": "Step 1: Divide Every Term by 2^x",
+      "problem": "Solve 2^x + 4^x = 8^x for real x.",
+      "trap": "Taking logarithms of a sum (log(2^x + 4^x) does NOT equal log(2^x) + log(4^x)!).",
+      "proof": "Since 2^x > 0 for all real x, divide both sides by 2^x: 1 + 2^x = 4^x. Now substitute u = 2^x, turning the equation into u^2 - u - 1 = 0!",
       "visual_mode": "exponential_olympiad",
       "params": {
-        "x_sol": 0.2473
+        "x_sol": 0.6942
+      }
+    },
+    {
+      "stage_title": "Step 2: The Golden Ratio Appears!",
+      "problem": "Solve u^2 - u - 1 = 0 and reject the negative root.",
+      "trap": "Keeping both quadratic roots without checking u = 2^x > 0.",
+      "proof": "The quadratic formula yields u = (1 \u00b1 sqrt(5))/2. Since 2^x must be positive, we take phi = (1 + sqrt(5))/2 \u2248 1.618. Thus x = log_2(phi) \u2248 0.6942.",
+      "visual_mode": "exponential_olympiad",
+      "params": {
+        "x_sol": 0.6942
+      }
+    },
+    {
+      "stage_title": "Visual Proof via Desmos Intersection",
+      "problem": "Graph y = 2^x + 4^x and y = 8^x together.",
+      "trap": "Missing why there is only one real intersection.",
+      "proof": "8^x grows strictly faster than 2^x + 4^x for x > 0, crossing at exactly one point (0.6942, 4.236).",
+      "visual_mode": "exponential_olympiad",
+      "params": {
+        "x_sol": 0.6942
+      }
+    },
+    {
+      "stage_title": "Bonus Challenge: Solve 3^x + 9^x = 27^x",
+      "problem": "Apply the exact same trick to 3^x + 9^x = 27^x.",
+      "trap": "Thinking the base changes the quadratic structure.",
+      "proof": "Dividing by 3^x gives 1 + 3^x = 9^x, so 3^x = phi again! Therefore x = log_3(phi) \u2248 0.438.",
+      "visual_mode": "exponential_olympiad",
+      "params": {
+        "x_sol": 0.438
+      }
+    },
+    {
+      "stage_title": "Universal Base-Tower Pattern",
+      "problem": "For any a > 1, what solves a^x + (a^2)^x = (a^3)^x?",
+      "trap": "Re-deriving from scratch each contest.",
+      "proof": "Always x = log_a((1 + sqrt(5))/2). Memorize the substitution u = a^x and you crack any geometric exponential equation in seconds.",
+      "visual_mode": "exponential_olympiad",
+      "params": {
+        "x_sol": 0.6942
       }
     }
   ],
@@ -38,16 +79,13 @@
     "video_id": "qhdeTZlKUac",
     "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
     "channel": "UNIVEA",
-    "views": 9253153,
+    "views": 9253209,
     "likes": 122094,
     "duration": "PT40S",
     "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [
-    "olympiad exponential problem",
-    "math olympiad exponential equation"
-  ],
+  "autocomplete_keywords": [],
   "chapters": [
-    "00:00 - Base-7 Golden Ratio Trick"
+    "00:00 - Step 1: Divide Every Term by 2^x"
   ]
 }

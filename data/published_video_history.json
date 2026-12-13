@@ -21,7 +21,8 @@
     "short_night_quad_004",
     "viral_geom_06_square_semicircle",
     "short_aft_desmos3d_ep005",
-    "short_night_oly_005_base7"
+    "short_night_oly_005_base7",
+    "viral_oly_10_exponent_tower"
   ],
   "records": [
     {
@@ -163,6 +164,13 @@
       "blueprint_id": "short_night_oly_005_base7",
       "video_id": "01cxWj4nLxc",
       "title": "Olympiad Hack: 7^x + 49^x = 343^x! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-13T05:46:44.773801+00:00",
+      "format": "short",
+      "blueprint_id": "viral_oly_10_exponent_tower",
+      "video_id": "YMgs5_0dU8k",
+      "title": "Solve 2^x + 4^x = 8^x in 15 Seconds! #Shorts"
     }
   ]
 }
