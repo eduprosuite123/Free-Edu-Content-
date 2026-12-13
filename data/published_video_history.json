@@ -22,7 +22,8 @@
     "viral_geom_06_square_semicircle",
     "short_aft_desmos3d_ep005",
     "short_night_oly_005_base7",
-    "viral_oly_10_exponent_tower"
+    "viral_oly_10_exponent_tower",
+    "short_aft_desmos3d_ep006"
   ],
   "records": [
     {
@@ -171,6 +172,13 @@
       "blueprint_id": "viral_oly_10_exponent_tower",
       "video_id": "YMgs5_0dU8k",
       "title": "Solve 2^x + 4^x = 8^x in 15 Seconds! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-13T10:42:23.834287+00:00",
+      "format": "short",
+      "blueprint_id": "short_aft_desmos3d_ep006",
+      "video_id": "dc1MtliHn-o",
+      "title": "Enneper Surface in Desmos #Shorts"
     }
   ]
 }
