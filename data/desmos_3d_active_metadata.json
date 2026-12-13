@@ -1,19 +1,19 @@
 {
-  "episode_number": 14,
-  "id": "ep014_boys_surface_immersion",
-  "title": "Boy's Surface: The Triple Point Projective Immersion in Desmos",
-  "short_title": "Boy's Surface in Desmos #Shorts",
-  "file": "/home/runner/work/Free-Edu-Content-/Free-Edu-Content-/output/desmos_3d_episode_014_ep014_boys_surface_immersion.mp4",
-  "description": "Boy's Surface: The Triple Point Projective Immersion in Desmos\n\nIn this Desmos 3D Masterclass, we explore 3D Wireframe & Mesh Engines using pure multivariable calculus and linear algebra inside the Desmos Graphing Calculator.\n\n\ud83d\udcd0 Mathematical Architecture:\n- Core Formula: w = u + iv; \\quad g_1 = -\\frac{3}{2}\\text{Im}\\left[\\frac{w(1-w^4)}{w^6 + \\sqrt{5}w^3 - 1}\\right]\n- Concepts: Cross-Cap Singularity-Free, 3-Fold Symmetry, Apery Parametrization\n- Pedagogical Lesson: Boy's surface is an immersion of the real projective plane in 3-space without any pinch points or boundary edges, featuring a central triple point where three sheets cross.\n\n\ud83d\udc49 Open & Explore Interactive Desmos Tools:\nhttps://eduprosuite.pro/\n\n#Desmos #Desmos3D #Calculus #LinearAlgebra #Mathematics #STEM #ComputerGraphics #MathVisualizer",
+  "episode_number": 15,
+  "id": "ep015_hyperboloid_one_sheet",
+  "title": "Cooling Towers & Nuclear Reactors: Hyperboloid of One Sheet in Desmos",
+  "short_title": "Cooling Tower Math in Desmos #Shorts",
+  "file": "/home/runner/work/Free-Edu-Content-/Free-Edu-Content-/output/desmos_3d_episode_015_ep015_hyperboloid_one_sheet.mp4",
+  "description": "Cooling Towers & Nuclear Reactors: Hyperboloid of One Sheet in Desmos\n\nIn this Desmos 3D Masterclass, we explore 3D Wireframe & Mesh Engines using pure multivariable calculus and linear algebra inside the Desmos Graphing Calculator.\n\n\ud83d\udcd0 Mathematical Architecture:\n- Core Formula: \\frac{x^2}{a^2} + \\frac{y^2}{b^2} - \\frac{z^2}{c^2} = 1\n- Concepts: Doubly Ruled Cooling Tower, Hyperbolic Coordinates, Structural Engineering Math\n- Pedagogical Lesson: The hyperboloid of one sheet is used for power plant cooling towers because it is structurally rigid and can be constructed using straight structural steel beams along its ruling lines.\n\n\ud83d\udc49 Open & Explore Interactive Desmos Tools:\nhttps://eduprosuite.pro/\n\n#Desmos #Desmos3D #Calculus #LinearAlgebra #Mathematics #STEM #ComputerGraphics #MathVisualizer",
   "tags": [
     "desmos math",
     "calculus visualizer",
     "desmos 3d",
+    "quadric surface",
     "stem education",
-    "higher math",
-    "topology immersion",
-    "boys surface",
-    "projective plane"
+    "cooling tower math",
+    "hyperboloid",
+    "structural engineering"
   ],
   "duration": 35.0
 }
