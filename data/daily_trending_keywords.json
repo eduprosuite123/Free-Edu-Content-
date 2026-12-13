@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-13T02:13:13.776264+00:00",
+  "last_updated_utc": "2026-12-13T02:45:01.466921+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -66,10 +66,6 @@
     "hvac": {
       "badge": "EPA 608 HVAC CERTIFICATION",
       "google_queries": [
-        "epa 608 universal practice test pdf",
-        "epa 608 universal practice exam",
-        "epa 608 universal practice test free",
-        "epa 608 universal practice test",
         "evacuation microns",
         "hvac vacuum micron chart",
         "how many microns should a system be evacuated",
@@ -87,32 +83,22 @@
         "epa 608 exam practice questions",
         "epa 608 type 1 test answers"
       ],
-      "top_hook": "Epa 608 Universal Practice Test Pdf"
+      "top_hook": "Evacuation Microns"
     },
     "ap_calculus": {
       "badge": "AP CALCULUS AB/BC SCORE 5",
       "google_queries": [
-        "ap calculus ab review sheet pdf",
-        "ap calc ab reference sheet pdf",
-        "ap calculus ab cheat sheet reddit",
-        "ap calculus cheat sheet filetype pdf",
-        "ap calculus ab cheat sheets",
         "ti 84 shortcuts",
         "ti 84 ap calculus programs",
         "ti 84 ap calculus",
         "ti 84 fnint syntax",
-        "ti 84 for ap stats",
-        "ap calculus fundamental theorem of calculus",
-        "ap calculus fundamental theorem",
-        "ap calculus fundamental theorem of calculus frq",
-        "ap calculus fundamental theorem of calculus worksheet",
-        "ap calculus ab fundamental theorem problems"
+        "ti 84 for ap stats"
       ],
       "youtube_queries": [
         "ap calculus fundamental theorem of calculus",
         "ap calc ab fundamental theorem of calculus"
       ],
-      "top_hook": "Ap Calculus Ab Review Sheet Pdf"
+      "top_hook": "Ti 84 Shortcuts"
     },
     "ap_statistics": {
       "badge": "AP STATISTICS SCORE 5",
