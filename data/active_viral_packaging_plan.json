@@ -1,38 +1,70 @@
 {
-  "generated_at_utc": "2026-12-13T17:12:58.352740+00:00",
+  "generated_at_utc": "2026-12-14T05:29:05.246987+00:00",
   "format": "short",
-  "blueprint_id": "short_night_trap_006_h20",
-  "category": "Interview Trap",
+  "blueprint_id": "viral_calc_05_gabriels_horn",
+  "category": "Calculus Paradox",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "INTERVIEW TRAP",
-    "focal_label": "AREA = ?",
-    "sub_tag": "HYP=20, H=11",
+    "badge_top": "MATH PARADOX",
+    "focal_label": "V=\u03c0 | A=\u221e",
+    "sub_tag": "HOW IS THIS REAL?",
     "theme": "cyan_red",
-    "visual_type": "impossible_triangle"
+    "visual_type": "gabriels_horn"
   },
-  "title": "99% Miss This Triangle Trap (Hyp=20, H=11) #Shorts",
-  "short_hook": "A right triangle has hypotenuse 20 and height 11. What is its area?",
+  "title": "Finite Volume, Infinite Surface Area?! #Shorts",
+  "short_hook": "One bucket of paint fills this shape, yet all the paint in the universe can't coat it!",
   "desmos_expressions": [
-    "x^2 + y^2 = 100 {y >= 0}",
-    "y = 11"
+    "y = 1/x {x >= 1}",
+    "y = -1/x {x >= 1}"
   ],
   "stages": [
     {
-      "stage_title": "Thales Semicircle Trap",
-      "problem": "A right triangle has hypotenuse 20 and altitude 11. Find its area.",
-      "trap": "Multiplying 0.5 * 20 * 11 = 110 blindly!",
-      "proof": "Max height on a semicircle of diameter 20 is radius 10! Since 11 > 10, this triangle is geometrically IMPOSSIBLE!",
-      "visual_mode": "impossible_triangle",
+      "stage_title": "The Painter's Paradox Explained Visually",
+      "problem": "Revolve y = 1/x for x >= 1 around the x-axis. Why is volume finite while area is infinite?",
+      "trap": "Assuming infinite length automatically forces infinite volume.",
+      "proof": "Volume integrates (1/x)^2 = 1/x^2, which shrinks fast enough that pi * integral(1 to inf) 1/x^2 dx = pi! Surface area integrates 1/x, and the harmonic integral diverges to infinity!",
+      "visual_mode": "gabriels_horn",
       "params": {
-        "hyp": 20,
-        "h": 11,
-        "max_h": 10
+        "vol": 3.14159
       }
+    },
+    {
+      "stage_title": "Comparing 1/x vs 1/x^2 in Desmos",
+      "problem": "Compare the area under y = 1/x and y = 1/x^2 starting at x = 1.",
+      "trap": "Thinking both tails look identical so both must converge.",
+      "proof": "At x = 100, 1/x = 0.01 while 1/x^2 = 0.0001. That quadratic decay makes all the difference between finite pi and infinite divergence.",
+      "visual_mode": "harmonic_vs_p2",
+      "params": {}
+    },
+    {
+      "stage_title": "Zeno's Infinite Sum: 1/2 + 1/4 + 1/8 + ... = 1",
+      "problem": "How can infinitely many positive pieces add up to exactly 1?",
+      "trap": "Confusing infinite number of terms with infinite total sum.",
+      "proof": "Split a 1x1 square in half repeatedly. Every remaining gap shrinks by 50%, converging smoothly to 1.",
+      "visual_mode": "zeno_square",
+      "params": {}
+    },
+    {
+      "stage_title": "Why Real Paint Resolves the Paradox",
+      "problem": "Wait\u2014if you fill Gabriel's Horn with pi units of paint, doesn't the paint touch the inside wall?",
+      "trap": "Forgetting that real paint molecules have non-zero thickness!",
+      "proof": "Once the horn narrows thinner than a single atom of paint, paint can no longer coat or fill the tip\u2014only an ideal mathematical fluid of zero thickness fills it.",
+      "visual_mode": "gabriels_horn",
+      "params": {
+        "vol": 3.14159
+      }
+    },
+    {
+      "stage_title": "The P-Series Convergence Golden Rule",
+      "problem": "For integral of 1/x^p from 1 to infinity, when does it converge?",
+      "trap": "Testing endpoints incorrectly on AP Calculus BC exams.",
+      "proof": "Strictly p > 1 converges to 1/(p-1); p <= 1 diverges to infinity. One rule unlocks every improper integral on calculus exams.",
+      "visual_mode": "harmonic_vs_p2",
+      "params": {}
     }
   ],
   "competitor_reference": {
@@ -40,17 +72,15 @@
     "video_id": "e68-XmjEGvk",
     "title": "Human Calculator Solves World\u2019s Longest Math Problem #shorts",
     "channel": "zhc",
-    "views": 85204073,
-    "likes": 3166080,
+    "views": 85205419,
+    "likes": 3165975,
     "duration": "PT34S",
     "thumbnail_url": "https://i.ytimg.com/vi/e68-XmjEGvk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "how to prove a triangle is a right triangle",
-    "altitude to the hypotenuse of a right triangle",
-    "right triangle altitude theorem"
+    "gabriel's horn paradox"
   ],
   "chapters": [
-    "00:00 - Thales Semicircle Trap"
+    "00:00 - The Painter's Paradox Explained Visually"
   ]
 }

@@ -25,7 +25,8 @@
     "short_night_oly_005_base7",
     "viral_oly_10_exponent_tower",
     "short_aft_desmos3d_ep006",
-    "short_night_trap_006_h20"
+    "short_night_trap_006_h20",
+    "viral_calc_05_gabriels_horn"
   ],
   "records": [
     {
@@ -195,6 +196,13 @@
       "blueprint_id": "short_night_trap_006_h20",
       "video_id": "LCchEdKSziY",
       "title": "99% Miss This Triangle Trap (Hyp=20, H=11) #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-14T05:29:42.017916+00:00",
+      "format": "short",
+      "blueprint_id": "viral_calc_05_gabriels_horn",
+      "video_id": "Am1to6KLvus",
+      "title": "Finite Volume, Infinite Surface Area?! #Shorts"
     }
   ]
 }
