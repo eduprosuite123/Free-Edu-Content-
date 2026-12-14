@@ -1,15 +1,15 @@
 {
-  "last_updated_utc": "2026-12-14T02:55:48.445085+00:00",
+  "last_updated_utc": "2026-12-14T14:31:42.667810+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
       "badge": "JOURNEYMAN ELECTRICIAN NEC EXAM",
       "google_queries": [
         "master electrician exam prep 2026",
+        "journeyman electrician exam prep new nec 2026 edition",
         "mike holt master electrician exam prep 2026",
         "journeyman electrician practice test 2026",
         "2026 journeyman electrician's exam prep guide by ray holder",
-        "journeyman electrician test pass rate",
         "nec box fill calculator free",
         "nec box fill calc",
         "nec box fill formula",
@@ -24,6 +24,7 @@
         "journeyman electrician exam prep",
         "nec box fill calculations",
         "nec conduit fill calculations",
+        "box fill calculations mike holt",
         "conduit bending formulas",
         "conduit bending calculations",
         "electrician apprenticeship test study guide",
@@ -78,9 +79,10 @@
         "epa 608 universal practice test",
         "epa certification test answers",
         "epa 608 type 2 practice test",
+        "epa 608 certification test answers",
         "hvac vacuum micron gauge",
-        "hvac vacuum pump oil",
         "hvac vacuum pump maintenance",
+        "hvac vacuum pump oil",
         "epa 608 core test answers",
         "epa core test answers",
         "epa 608 exam practice questions",
@@ -127,6 +129,7 @@
         "ap stats formula sheet given"
       ],
       "youtube_queries": [
+        "ap stats normal cdf",
         "stats hypothesis testing (p-value method)",
         "ap stats hypothesis testing review",
         "ap stats hypothesis testing"
@@ -142,13 +145,11 @@
         "self hosted segment"
       ],
       "youtube_queries": [
-        "programmatic seo webflow",
         "programmatic seo tutorial",
         "programmatic seo wordpress",
         "programmatic seo with ai",
         "programmatic seo case study",
         "sitemap google search console",
-        "submitting sitemap to google search console",
         "sitemap url google search console"
       ],
       "top_hook": "Self Service Programmatic"
