@@ -1,54 +1,51 @@
 {
-  "generated_at_utc": "2026-12-14T11:07:17.532667+00:00",
+  "generated_at_utc": "2026-12-14T17:40:56.858237+00:00",
   "format": "short",
-  "blueprint_id": "short_aft_desmos3d_ep007",
-  "category": "Desmos 3D Art",
+  "blueprint_id": "short_night_quad_007",
+  "category": "SAT Algebra Hack",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DESMOS 3D",
-    "focal_label": "WATCH THIS!",
-    "sub_tag": "BONNET FAMILY O",
-    "theme": "purple_cyan",
-    "visual_type": "desmos_3d_parametric"
+    "badge_top": "5-SEC SAT HACK",
+    "focal_label": "x^2-22x+117",
+    "sub_tag": "NO FORMULA!",
+    "theme": "emerald_dark",
+    "visual_type": "parabola_symmetry"
   },
-  "title": "Helicoid to Catenoid in Desmos #Shorts",
-  "short_hook": "Watch how pure calculus builds Helicoid to Catenoid in Desmos!",
+  "title": "Solve x^2-22x+117=0 in 5 Seconds! #Shorts",
+  "short_hook": "Solve x squared minus 22 x plus 117 equals 0 without the quadratic formula!",
   "desmos_expressions": [
-    "\\alpha = 0",
-    "u = [-\\pi, -0.9\\pi ... \\pi]",
-    "v = [-1.5, -1.3 ... 1.5]"
+    "y = x^2 - 22x + 117"
   ],
   "stages": [
     {
-      "stage_title": "Helicoid to Catenoid",
-      "problem": "How does Desmos plot Helicoid to Catenoid using parametric equations?",
-      "trap": "Assuming graphing calculators only draw flat 2D functions.",
-      "proof": "The catenoid and helicoid are locally isometric minimal surfaces. By varying parameter alpha from 0 to pi/2, the surface seamlessly bends without stretching or compressing any distances on the surface.",
-      "visual_mode": "desmos_3d_parametric",
+      "stage_title": "Symmetry Quadratic Trick",
+      "problem": "Solve x^2 - 22x + 117 = 0 in 5 seconds.",
+      "trap": "Plugging huge numbers into b^2 - 4ac.",
+      "proof": "Midpoint is 11. Solve (11-u)(11+u) = 117, so 121 - u^2 = 117, giving u = 2. Roots are 9 and 13!",
+      "visual_mode": "parabola_symmetry",
       "params": {
-        "seed": 7
+        "mid": 11,
+        "u": 2,
+        "c": 117
       }
     }
   ],
   "competitor_reference": {
-    "query": "viral math puzzle geometry",
-    "video_id": "e68-XmjEGvk",
-    "title": "Human Calculator Solves World\u2019s Longest Math Problem #shorts",
-    "channel": "zhc",
-    "views": 85205838,
-    "likes": 3165979,
-    "duration": "PT34S",
-    "thumbnail_url": "https://i.ytimg.com/vi/e68-XmjEGvk/maxresdefault.jpg"
+    "query": "solve quadratic without formula trick",
+    "video_id": "MqvIqR45_wg",
+    "title": "How to do math like this kid",
+    "channel": "Your Math Bestie",
+    "views": 24873744,
+    "likes": 949989,
+    "duration": "PT57S",
+    "thumbnail_url": "https://i.ytimg.com/vi/MqvIqR45_wg/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [
-    "desmos 3d graph",
-    "desmos 3d"
-  ],
+  "autocomplete_keywords": [],
   "chapters": [
-    "00:00 - Helicoid to Catenoid"
+    "00:00 - Symmetry Quadratic Trick"
   ]
 }

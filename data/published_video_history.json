@@ -27,7 +27,8 @@
     "short_aft_desmos3d_ep006",
     "short_night_trap_006_h20",
     "viral_calc_05_gabriels_horn",
-    "short_aft_desmos3d_ep007"
+    "short_aft_desmos3d_ep007",
+    "short_night_quad_007"
   ],
   "records": [
     {
@@ -211,6 +212,13 @@
       "blueprint_id": "short_aft_desmos3d_ep007",
       "video_id": "borPyNEdL18",
       "title": "Helicoid to Catenoid in Desmos #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-14T17:41:24.643445+00:00",
+      "format": "short",
+      "blueprint_id": "short_night_quad_007",
+      "video_id": "CXi7vK9prnI",
+      "title": "Solve x^2-22x+117=0 in 5 Seconds! #Shorts"
     }
   ]
 }
