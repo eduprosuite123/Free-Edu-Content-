@@ -26,7 +26,8 @@
     "viral_oly_10_exponent_tower",
     "short_aft_desmos3d_ep006",
     "short_night_trap_006_h20",
-    "viral_calc_05_gabriels_horn"
+    "viral_calc_05_gabriels_horn",
+    "short_aft_desmos3d_ep007"
   ],
   "records": [
     {
@@ -203,6 +204,13 @@
       "blueprint_id": "viral_calc_05_gabriels_horn",
       "video_id": "Am1to6KLvus",
       "title": "Finite Volume, Infinite Surface Area?! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-14T11:07:47.441853+00:00",
+      "format": "short",
+      "blueprint_id": "short_aft_desmos3d_ep007",
+      "video_id": "borPyNEdL18",
+      "title": "Helicoid to Catenoid in Desmos #Shorts"
     }
   ]
 }

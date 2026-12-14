@@ -1,34 +1,24 @@
 {
-  "generated_at_utc": "2026-12-14T05:29:05.246987+00:00",
+  "generated_at_utc": "2026-12-14T11:07:17.532667+00:00",
   "format": "short",
-  "selected_blueprint_id": "viral_calc_05_gabriels_horn",
+  "selected_blueprint_id": "short_aft_desmos3d_ep007",
   "top_competitor_outliers": [
     {
       "query": "viral math puzzle geometry",
       "video_id": "e68-XmjEGvk",
       "title": "Human Calculator Solves World\u2019s Longest Math Problem #shorts",
       "channel": "zhc",
-      "views": 85205419,
-      "likes": 3165975,
+      "views": 85205838,
+      "likes": 3165979,
       "duration": "PT34S",
       "thumbnail_url": "https://i.ytimg.com/vi/e68-XmjEGvk/maxresdefault.jpg"
-    },
-    {
-      "query": "gabriel's horn paradox infinite surface finite volume",
-      "video_id": "ffUnNaQTfZE",
-      "title": "Supertasks",
-      "channel": "Vsauce",
-      "views": 15316296,
-      "likes": 377500,
-      "duration": "PT21M9S",
-      "thumbnail_url": "https://i.ytimg.com/vi/ffUnNaQTfZE/maxresdefault.jpg"
     },
     {
       "query": "viral math puzzle geometry",
       "video_id": "qhdeTZlKUac",
       "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
       "channel": "UNIVEA",
-      "views": 9253264,
+      "views": 9253288,
       "likes": 122073,
       "duration": "PT40S",
       "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
@@ -38,58 +28,38 @@
       "video_id": "GubTciHY_K4",
       "title": "Worlds Hardest Geometry Dash Math Equation! \ud83d\ude31\ud83e\udd14",
       "channel": "ItzBran",
-      "views": 9214294,
+      "views": 9214307,
       "likes": 133072,
       "duration": "PT19S",
       "thumbnail_url": "https://i.ytimg.com/vi/GubTciHY_K4/maxresdefault.jpg"
     },
     {
-      "query": "gabriel's horn paradox infinite surface finite volume",
-      "video_id": "hqHtS7Zv2aA",
-      "title": "This is strange",
-      "channel": "Mr Alan",
-      "views": 4451525,
-      "likes": 36419,
-      "duration": "PT26S",
-      "thumbnail_url": "https://i.ytimg.com/vi/hqHtS7Zv2aA/maxresdefault.jpg"
-    },
-    {
-      "query": "gabriel's horn paradox infinite surface finite volume",
-      "video_id": "hrStLl5of7I",
-      "title": "One bucket of paint fills a trumpet that never ends #maths #gabrielshorn #infinity #paradox",
-      "channel": "Siddharth Choudhary",
-      "views": 3784189,
-      "likes": 113167,
-      "duration": "PT1M57S",
-      "thumbnail_url": "https://i.ytimg.com/vi/hrStLl5of7I/maxresdefault.jpg"
+      "query": "desmos 3d math visualization",
+      "video_id": "rpxC-g247fU",
+      "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
+      "channel": "Yoru ",
+      "views": 3513884,
+      "likes": 224299,
+      "duration": "PT14S",
+      "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
     {
       "query": "desmos math trick",
       "video_id": "rpxC-g247fU",
       "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
       "channel": "Yoru ",
-      "views": 3513715,
-      "likes": 224298,
+      "views": 3513884,
+      "likes": 224299,
       "duration": "PT14S",
       "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
-    },
-    {
-      "query": "gabriel's horn paradox infinite surface finite volume",
-      "video_id": "q41OH0gYbyE",
-      "title": "This Shape Can Be Filled But Can NEVER Be Painted! \ud83e\udd2f",
-      "channel": "Lumente Shorts ",
-      "views": 3416753,
-      "likes": 0,
-      "duration": "PT16S",
-      "thumbnail_url": "https://i.ytimg.com/vi/q41OH0gYbyE/maxresdefault.jpg"
     },
     {
       "query": "viral math puzzle geometry",
       "video_id": "Rb5oK6xea0U",
       "title": "A Triangle With Four Sides?",
       "channel": "Lingualin",
-      "views": 2790113,
-      "likes": 52453,
+      "views": 2790350,
+      "likes": 52456,
       "duration": "PT37S",
       "thumbnail_url": "https://i.ytimg.com/vi/Rb5oK6xea0U/maxresdefault.jpg"
     },
@@ -98,15 +68,46 @@
       "video_id": "-pGNBb8M3LQ",
       "title": "A Beginner's Guide to Desmos on the SAT Math",
       "channel": "LearnSATMath",
-      "views": 2713399,
+      "views": 2713462,
       "likes": 122786,
       "duration": "PT17M4S",
       "thumbnail_url": "https://i.ytimg.com/vi/-pGNBb8M3LQ/maxresdefault.jpg"
+    },
+    {
+      "query": "viral math puzzle geometry",
+      "video_id": "HQc-54hQ8kw",
+      "title": "How To Solve The Hardest Easy Geometry Problem",
+      "channel": "MindYourDecisions",
+      "views": 2355767,
+      "likes": 32186,
+      "duration": "PT8M5S",
+      "thumbnail_url": "https://i.ytimg.com/vi/HQc-54hQ8kw/maxresdefault.jpg"
+    },
+    {
+      "query": "desmos math trick",
+      "video_id": "1bTkbmHx944",
+      "title": "All of SAT Math Explained in 26 Minutes",
+      "channel": "LearnSATMath",
+      "views": 2332341,
+      "likes": 83271,
+      "duration": "PT26M50S",
+      "thumbnail_url": "https://i.ytimg.com/vi/1bTkbmHx944/maxresdefault.jpg"
+    },
+    {
+      "query": "desmos 3d math visualization",
+      "video_id": "emBwZmXgA6Q",
+      "title": "Desmos Music",
+      "channel": "Andy Math",
+      "views": 2235903,
+      "likes": 107485,
+      "duration": "PT58S",
+      "thumbnail_url": "https://i.ytimg.com/vi/emBwZmXgA6Q/maxresdefault.jpg"
     }
   ],
   "youtube_autocomplete_suggestions": {
-    "gabriel's horn paradox infinite surface finite volume": [
-      "gabriel's horn paradox"
+    "desmos 3d math visualization": [
+      "desmos 3d graph",
+      "desmos 3d"
     ],
     "desmos math trick": [
       "desmos math tricks",
@@ -119,9 +120,9 @@
     "viral math puzzle geometry": [
       "viral math puzzle",
       "puzzles and brain teasers",
-      "math puzzles and riddles",
+      "puzzles and riddles in maths",
       "puzzles or riddles"
     ]
   },
-  "already_published_channel_titles_checked": 28
+  "already_published_channel_titles_checked": 29
 }
