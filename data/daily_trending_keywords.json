@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-14T17:07:47.899062+00:00",
+  "last_updated_utc": "2026-12-14T18:07:54.366014+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -26,7 +26,12 @@
         "nec conduit fill calculations",
         "box fill calculations mike holt",
         "conduit bending formulas",
-        "conduit bending calculations"
+        "conduit bending calculations",
+        "electrician apprenticeship test study guide",
+        "electrician apprenticeship aptitude test",
+        "electrical apprenticeship assessment test",
+        "electrician apprenticeship aptitude test study guide",
+        "electrician apprenticeship test prep"
       ],
       "top_hook": "Master Electrician Exam Prep 2026"
     },
@@ -51,8 +56,8 @@
         "plumbing journeyman test prep",
         "journeyman plumbing test questions",
         "plumbing 45 degree offset",
-        "upc code problem",
         "upc number check digit",
+        "upc code problem",
         "upc code without sms",
         "upc code"
       ],
@@ -74,7 +79,7 @@
         "epa 608 universal practice test",
         "epa certification test answers",
         "epa 608 type 2 practice test",
-        "epa 608 exam practice questions 1-100",
+        "epa 608 certification test answers",
         "hvac vacuum micron gauge",
         "hvac vacuum pump maintenance",
         "hvac vacuum pump oil",
@@ -124,6 +129,8 @@
         "ap stats formula sheet given"
       ],
       "youtube_queries": [
+        "ap stats normal cdf",
+        "stats hypothesis testing (p-value method)",
         "ap stats hypothesis testing review",
         "ap stats hypothesis testing"
       ],
@@ -139,7 +146,6 @@
       ],
       "youtube_queries": [
         "programmatic seo tutorial",
-        "programmatic seo webflow",
         "programmatic seo wordpress",
         "programmatic seo with ai",
         "programmatic seo case study",
