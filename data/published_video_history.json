@@ -28,7 +28,8 @@
     "short_night_trap_006_h20",
     "viral_calc_05_gabriels_horn",
     "short_aft_desmos3d_ep007",
-    "short_night_quad_007"
+    "short_night_quad_007",
+    "viral_alg_08_percent_paradox"
   ],
   "records": [
     {
@@ -219,6 +220,13 @@
       "blueprint_id": "short_night_quad_007",
       "video_id": "CXi7vK9prnI",
       "title": "Solve x^2-22x+117=0 in 5 Seconds! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-15T05:19:47.270646+00:00",
+      "format": "short",
+      "blueprint_id": "viral_alg_08_percent_paradox",
+      "video_id": "viJfsRxHVNs",
+      "title": "99% Water Drops to 98%: Why 100kg Becomes 50kg! #Shorts"
     }
   ]
 }
