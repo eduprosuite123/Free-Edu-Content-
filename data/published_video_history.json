@@ -5,7 +5,8 @@
     "viral_geom_04_triangle_trap",
     "viral_sat_03_regression_hack",
     "viral_geom_06_square_semicircle",
-    "viral_oly_10_exponent_tower"
+    "viral_oly_10_exponent_tower",
+    "viral_calc_05_gabriels_horn"
   ],
   "published_ids_short": [
     "viral_geom_01_circle_radius",
@@ -235,6 +236,13 @@
       "blueprint_id": "short_aft_desmos3d_ep008",
       "video_id": "R_2v3--BR6Y",
       "title": "Pringle Math in Desmos #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-15T14:52:35.281505+00:00",
+      "format": "long",
+      "blueprint_id": "viral_calc_05_gabriels_horn",
+      "video_id": "pI7qf7PQLdU",
+      "title": "You Can Fill This Shape With Paint, But Never Paint It (Gabriel's Horn)"
     }
   ]
 }
