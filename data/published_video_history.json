@@ -29,7 +29,8 @@
     "viral_calc_05_gabriels_horn",
     "short_aft_desmos3d_ep007",
     "short_night_quad_007",
-    "viral_alg_08_percent_paradox"
+    "viral_alg_08_percent_paradox",
+    "short_aft_desmos3d_ep008"
   ],
   "records": [
     {
@@ -227,6 +228,13 @@
       "blueprint_id": "viral_alg_08_percent_paradox",
       "video_id": "viJfsRxHVNs",
       "title": "99% Water Drops to 98%: Why 100kg Becomes 50kg! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-15T10:58:07.312705+00:00",
+      "format": "short",
+      "blueprint_id": "short_aft_desmos3d_ep008",
+      "video_id": "R_2v3--BR6Y",
+      "title": "Pringle Math in Desmos #Shorts"
     }
   ]
 }

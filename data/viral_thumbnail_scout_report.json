@@ -1,24 +1,34 @@
 {
-  "generated_at_utc": "2026-12-15T05:19:12.204071+00:00",
+  "generated_at_utc": "2026-12-15T10:57:30.589432+00:00",
   "format": "short",
-  "selected_blueprint_id": "viral_alg_08_percent_paradox",
+  "selected_blueprint_id": "short_aft_desmos3d_ep008",
   "top_competitor_outliers": [
     {
       "query": "viral math puzzle geometry",
       "video_id": "ZzrViqtQ3qk",
       "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
       "channel": "Jashu Teacher ",
-      "views": 97525777,
-      "likes": 925604,
+      "views": 97598169,
+      "likes": 926051,
       "duration": "PT47S",
       "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
+    },
+    {
+      "query": "viral math puzzle geometry",
+      "video_id": "e68-XmjEGvk",
+      "title": "Human Calculator Solves World\u2019s Longest Math Problem #shorts",
+      "channel": "zhc",
+      "views": 85208477,
+      "likes": 3166002,
+      "duration": "PT34S",
+      "thumbnail_url": "https://i.ytimg.com/vi/e68-XmjEGvk/maxresdefault.jpg"
     },
     {
       "query": "viral math puzzle geometry",
       "video_id": "qhdeTZlKUac",
       "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
       "channel": "UNIVEA",
-      "views": 9253368,
+      "views": 9253394,
       "likes": 122074,
       "duration": "PT40S",
       "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
@@ -28,18 +38,28 @@
       "video_id": "GubTciHY_K4",
       "title": "Worlds Hardest Geometry Dash Math Equation! \ud83d\ude31\ud83e\udd14",
       "channel": "ItzBran",
-      "views": 9214356,
+      "views": 9214359,
       "likes": 133072,
       "duration": "PT19S",
       "thumbnail_url": "https://i.ytimg.com/vi/GubTciHY_K4/maxresdefault.jpg"
+    },
+    {
+      "query": "desmos 3d math visualization",
+      "video_id": "rpxC-g247fU",
+      "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
+      "channel": "Yoru ",
+      "views": 3514692,
+      "likes": 224307,
+      "duration": "PT14S",
+      "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
     {
       "query": "desmos math trick",
       "video_id": "rpxC-g247fU",
       "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
       "channel": "Yoru ",
-      "views": 3514563,
-      "likes": 224303,
+      "views": 3514692,
+      "likes": 224307,
       "duration": "PT14S",
       "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
@@ -48,8 +68,8 @@
       "video_id": "Rb5oK6xea0U",
       "title": "A Triangle With Four Sides?",
       "channel": "Lingualin",
-      "views": 2791386,
-      "likes": 52471,
+      "views": 2791593,
+      "likes": 52475,
       "duration": "PT37S",
       "thumbnail_url": "https://i.ytimg.com/vi/Rb5oK6xea0U/maxresdefault.jpg"
     },
@@ -58,56 +78,36 @@
       "video_id": "-pGNBb8M3LQ",
       "title": "A Beginner's Guide to Desmos on the SAT Math",
       "channel": "LearnSATMath",
-      "views": 2713721,
-      "likes": 122790,
+      "views": 2713832,
+      "likes": 122791,
       "duration": "PT17M4S",
       "thumbnail_url": "https://i.ytimg.com/vi/-pGNBb8M3LQ/maxresdefault.jpg"
-    },
-    {
-      "query": "viral math puzzle geometry",
-      "video_id": "HQc-54hQ8kw",
-      "title": "How To Solve The Hardest Easy Geometry Problem",
-      "channel": "MindYourDecisions",
-      "views": 2355795,
-      "likes": 32187,
-      "duration": "PT8M5S",
-      "thumbnail_url": "https://i.ytimg.com/vi/HQc-54hQ8kw/maxresdefault.jpg"
     },
     {
       "query": "desmos math trick",
       "video_id": "1bTkbmHx944",
       "title": "All of SAT Math Explained in 26 Minutes",
       "channel": "LearnSATMath",
-      "views": 2332896,
-      "likes": 83286,
+      "views": 2333088,
+      "likes": 83285,
       "duration": "PT26M50S",
       "thumbnail_url": "https://i.ytimg.com/vi/1bTkbmHx944/maxresdefault.jpg"
     },
     {
-      "query": "desmos math trick",
-      "video_id": "jCT0jTVzKy0",
-      "title": "The only SAT Math Desmos Guide you'll ever need",
-      "channel": "LearnSATMath",
-      "views": 1272442,
-      "likes": 32808,
-      "duration": "PT33M38S",
-      "thumbnail_url": "https://i.ytimg.com/vi/jCT0jTVzKy0/maxresdefault.jpg"
-    },
-    {
-      "query": "desmos math trick",
-      "video_id": "e-O4nwVHQ-Y",
-      "title": "The Last SAT Desmos Guide You'll Need",
-      "channel": "James Lu SAT",
-      "views": 1226996,
-      "likes": 28400,
-      "duration": "PT1H52M5S",
-      "thumbnail_url": "https://i.ytimg.com/vi/e-O4nwVHQ-Y/maxresdefault.jpg"
+      "query": "desmos 3d math visualization",
+      "video_id": "emBwZmXgA6Q",
+      "title": "Desmos Music",
+      "channel": "Andy Math",
+      "views": 2236937,
+      "likes": 107509,
+      "duration": "PT58S",
+      "thumbnail_url": "https://i.ytimg.com/vi/emBwZmXgA6Q/maxresdefault.jpg"
     }
   ],
   "youtube_autocomplete_suggestions": {
-    "potato paradox math 99 percent water": [
-      "potato paradox",
-      "potato paradox explained"
+    "desmos 3d math visualization": [
+      "desmos 3d graph",
+      "desmos 3d"
     ],
     "desmos math trick": [
       "desmos math tricks",
@@ -120,8 +120,8 @@
     "viral math puzzle geometry": [
       "viral math puzzle",
       "puzzles and brain teasers",
-      "puzzles or riddles",
-      "math puzzles and riddles"
+      "math puzzles and riddles",
+      "puzzles or riddles"
     ]
   },
   "already_published_channel_titles_checked": 30
