@@ -1,12 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-12-02T17:29:33.223876+00:00",
-    "slot_id": "pinterest_video",
-    "platform": "Pinterest",
-    "type": "Video Pin",
-    "mode": "live"
-  },
-  {
     "timestamp_utc": "2026-12-02T18:45:11.608236+00:00",
     "slot_id": "threads_midday",
     "platform": "Threads",
@@ -1394,6 +1387,13 @@
   },
   {
     "timestamp_utc": "2026-12-15T19:57:15.323908+00:00",
+    "slot_id": "bluesky_2",
+    "platform": "Bluesky",
+    "type": "Resource Link",
+    "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-15T20:13:29.695282+00:00",
     "slot_id": "bluesky_2",
     "platform": "Bluesky",
     "type": "Resource Link",
