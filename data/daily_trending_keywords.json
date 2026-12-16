@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-16T00:33:31.388416+00:00",
+  "last_updated_utc": "2026-12-16T01:36:40.459782+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -23,15 +23,15 @@
         "journeyman electrician exam 2023",
         "journeyman electrician exam prep",
         "nec box fill calculations",
-        "box fill calculations mike holt",
         "nec conduit fill calculations",
+        "box fill calculations mike holt",
         "conduit bending formulas",
         "conduit bending calculations",
         "electrician apprenticeship test study guide",
         "electrician apprenticeship aptitude test",
         "electrical apprenticeship assessment test",
-        "electrician apprenticeship test prep",
-        "electrical apprenticeship aptitude test"
+        "electrician apprenticeship aptitude test study guide",
+        "electrician apprenticeship test prep"
       ],
       "top_hook": "Master Electrician Exam Prep 2026"
     },
@@ -58,6 +58,7 @@
         "plumbing 45 degree offset",
         "upc number check digit",
         "upc code problem",
+        "upc code without sms",
         "upc code"
       ],
       "top_hook": "Master Plumber Exam Study Guide"
@@ -79,8 +80,8 @@
         "epa certification test answers",
         "epa 608 type 2 practice test",
         "hvac vacuum micron gauge",
-        "hvac vacuum pump maintenance",
         "hvac vacuum pump oil",
+        "hvac vacuum pump maintenance",
         "epa 608 core test answers",
         "epa core test answers",
         "epa 608 exam practice questions",
@@ -109,8 +110,7 @@
       ],
       "youtube_queries": [
         "ap calculus fundamental theorem of calculus",
-        "proof for fundamental theorem of calculus",
-        "ap calc bc integrals"
+        "ap calc ab fundamental theorem of calculus"
       ],
       "top_hook": "Ap Calculus Ab Review Sheet Pdf"
     },
@@ -129,7 +129,8 @@
       ],
       "youtube_queries": [
         "stats hypothesis testing (p-value method)",
-        "p value approach hypothesis testing"
+        "ap stats hypothesis testing review",
+        "ap stats hypothesis testing"
       ],
       "top_hook": "Ap Stats Normalcdf"
     },
@@ -148,8 +149,7 @@
         "programmatic seo with ai",
         "programmatic seo case study",
         "sitemap google search console",
-        "sitemap url google search console",
-        "submitting sitemap to google search console"
+        "sitemap url google search console"
       ],
       "top_hook": "Self Service Programmatic"
     }
