@@ -6,7 +6,8 @@
     "viral_sat_03_regression_hack",
     "viral_geom_06_square_semicircle",
     "viral_oly_10_exponent_tower",
-    "viral_calc_05_gabriels_horn"
+    "viral_calc_05_gabriels_horn",
+    "viral_alg_08_percent_paradox"
   ],
   "published_ids_short": [
     "viral_geom_01_circle_radius",
@@ -259,6 +260,13 @@
       "blueprint_id": "short_aft_desmos3d_ep009",
       "video_id": "YGHI8ch3Omc",
       "title": "Pseudosphere in Desmos #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-16T13:56:31.281356+00:00",
+      "format": "long",
+      "blueprint_id": "viral_alg_08_percent_paradox",
+      "video_id": "dLzkSBDAjr8",
+      "title": "The 99% to 98% Potato Paradox (Why Intuition Fails Every Time)"
     }
   ]
 }
