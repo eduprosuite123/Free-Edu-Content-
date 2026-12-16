@@ -1,70 +1,92 @@
 {
-  "generated_at_utc": "2026-12-15T14:49:57.884465+00:00",
-  "format": "long",
-  "blueprint_id": "viral_calc_05_gabriels_horn",
-  "category": "Calculus Paradox",
+  "generated_at_utc": "2026-12-16T04:22:51.745202+00:00",
+  "format": "short",
+  "blueprint_id": "viral_geom_11_lunes_hippocrates",
+  "category": "Geometry Visual Proof",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "MATH PARADOX",
-    "focal_label": "V=\u03c0 | A=\u221e",
-    "sub_tag": "HOW IS THIS REAL?",
-    "theme": "cyan_red",
-    "visual_type": "gabriels_horn"
+    "badge_top": "NO PI NEEDED!",
+    "focal_label": "SHADED = ?",
+    "sub_tag": "3-4-5 SECRET",
+    "theme": "emerald_dark",
+    "visual_type": "lunes_hippocrates"
   },
-  "title": "You Can Fill This Shape With Paint, But Never Paint It (Gabriel's Horn)",
-  "short_hook": "One bucket of paint fills this shape, yet all the paint in the universe can't coat it!",
+  "title": "Curved Area WITHOUT Pi?! Ancient Math Trick! #Shorts",
+  "short_hook": "How can two curved moon shapes equal the exact area of a straight triangle?",
   "desmos_expressions": [
-    "y = 1/x {x >= 1}",
-    "y = -1/x {x >= 1}"
+    "(x - 1.5)^2 + y^2 = 2.25",
+    "x^2 + (y - 2)^2 = 4",
+    "(x - 1.5)^2 + (y - 2)^2 = 6.25"
   ],
   "stages": [
     {
-      "stage_title": "The Painter's Paradox Explained Visually",
-      "problem": "Revolve y = 1/x for x >= 1 around the x-axis. Why is volume finite while area is infinite?",
-      "trap": "Assuming infinite length automatically forces infinite volume.",
-      "proof": "Volume integrates (1/x)^2 = 1/x^2, which shrinks fast enough that pi * integral(1 to inf) 1/x^2 dx = pi! Surface area integrates 1/x, and the harmonic integral diverges to infinity!",
-      "visual_mode": "gabriels_horn",
+      "stage_title": "The Curved Crescent Trap (3-4-5 Right Triangle)",
+      "problem": "Semicircles are drawn outward on legs 3 and 4, and inward on hypotenuse 5. Find the total area of the two shaded crescents.",
+      "trap": "Computing 3 separate semicircle areas with pi and getting lost in decimals.",
+      "proof": "By Pythagoras, Semicircle(a) + Semicircle(b) = Semicircle(c)! Adding the triangle area and subtracting Semicircle(c) cancels ALL pi terms completely. Total Crescent Area = Triangle Area = (1/2) * 3 * 4 = 6!",
+      "visual_mode": "lunes_hippocrates",
       "params": {
-        "vol": 3.14159
+        "a": 3,
+        "b": 4,
+        "c": 5,
+        "area": 6
       }
     },
     {
-      "stage_title": "Comparing 1/x vs 1/x^2 in Desmos",
-      "problem": "Compare the area under y = 1/x and y = 1/x^2 starting at x = 1.",
-      "trap": "Thinking both tails look identical so both must converge.",
-      "proof": "At x = 100, 1/x = 0.01 while 1/x^2 = 0.0001. That quadratic decay makes all the difference between finite pi and infinite divergence.",
-      "visual_mode": "harmonic_vs_p2",
-      "params": {}
-    },
-    {
-      "stage_title": "Zeno's Infinite Sum: 1/2 + 1/4 + 1/8 + ... = 1",
-      "problem": "How can infinitely many positive pieces add up to exactly 1?",
-      "trap": "Confusing infinite number of terms with infinite total sum.",
-      "proof": "Split a 1x1 square in half repeatedly. Every remaining gap shrinks by 50%, converging smoothly to 1.",
-      "visual_mode": "zeno_square",
-      "params": {}
-    },
-    {
-      "stage_title": "Why Real Paint Resolves the Paradox",
-      "problem": "Wait\u2014if you fill Gabriel's Horn with pi units of paint, doesn't the paint touch the inside wall?",
-      "trap": "Forgetting that real paint molecules have non-zero thickness!",
-      "proof": "Once the horn narrows thinner than a single atom of paint, paint can no longer coat or fill the tip\u2014only an ideal mathematical fluid of zero thickness fills it.",
-      "visual_mode": "gabriels_horn",
+      "stage_title": "Why Pi Cancels Out Every Single Time",
+      "problem": "Check the algebraic cancellation for any right triangle with legs a, b and hypotenuse c.",
+      "trap": "Forgetting that semicircle area scales with r^2 = (side/2)^2.",
+      "proof": "Shaded = (pi/8)(a^2 + b^2 - c^2) + (1/2)ab. Since a^2 + b^2 = c^2, the pi bracket is identically ZERO!",
+      "visual_mode": "lunes_hippocrates",
       "params": {
-        "vol": 3.14159
+        "a": 3,
+        "b": 4,
+        "c": 5,
+        "area": 6
       }
     },
     {
-      "stage_title": "The P-Series Convergence Golden Rule",
-      "problem": "For integral of 1/x^p from 1 to infinity, when does it converge?",
-      "trap": "Testing endpoints incorrectly on AP Calculus BC exams.",
-      "proof": "Strictly p > 1 converges to 1/(p-1); p <= 1 diverges to infinity. One rule unlocks every improper integral on calculus exams.",
-      "visual_mode": "harmonic_vs_p2",
-      "params": {}
+      "stage_title": "Variation 2: 5-12-13 Triangle Crescents",
+      "problem": "Scale the right triangle to legs 5 and 12. What is the new shaded crescent area?",
+      "trap": "Re-calculating circular segments from scratch.",
+      "proof": "Immediately equals (1/2) * 5 * 12 = 30 square units\u2014zero pi required.",
+      "visual_mode": "lunes_hippocrates",
+      "params": {
+        "a": 5,
+        "b": 12,
+        "c": 13,
+        "area": 30
+      }
+    },
+    {
+      "stage_title": "Plot the Exact Circles in Desmos",
+      "problem": "Graph all three semicircles on a 3-4-5 triangle on the coordinate plane.",
+      "trap": "Misplacing the hypotenuse circle center.",
+      "proof": "Center of hypotenuse circle is the midpoint (1.5, 2) with radius 2.5, passing directly through (0,0), (3,0), and (0,4).",
+      "visual_mode": "lunes_hippocrates",
+      "params": {
+        "a": 3,
+        "b": 4,
+        "c": 5,
+        "area": 6
+      }
+    },
+    {
+      "stage_title": "Exam Takeaway: Area Conservation by Subtraction",
+      "problem": "Whenever an exam asks for shaded curved regions minus a polygon...",
+      "trap": "Jumping straight into integration or arc trigonometry.",
+      "proof": "Write Total = Parts Sum - Overlap. Watch for Pythagorean cancellation before touching pi.",
+      "visual_mode": "lunes_hippocrates",
+      "params": {
+        "a": 3,
+        "b": 4,
+        "c": 5,
+        "area": 6
+      }
     }
   ],
   "competitor_reference": {
@@ -72,19 +94,13 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 97731088,
-    "likes": 927153,
+    "views": 98337963,
+    "likes": 929609,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [
-    "gabriel's horn paradox"
-  ],
+  "autocomplete_keywords": [],
   "chapters": [
-    "00:00 - The Painter's Paradox Explained Visually",
-    "00:55 - Comparing 1/x vs 1/x^2 in Desmos",
-    "01:49 - Zeno's Infinite Sum: 1/2 + 1/4 + 1/8 + ... = 1",
-    "02:43 - Why Real Paint Resolves the Paradox",
-    "03:34 - The P-Series Convergence Golden Rule"
+    "00:00 - The Curved Crescent Trap (3-4-5 Right Triangle)"
   ]
 }

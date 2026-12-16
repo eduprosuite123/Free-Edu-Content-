@@ -31,7 +31,8 @@
     "short_aft_desmos3d_ep007",
     "short_night_quad_007",
     "viral_alg_08_percent_paradox",
-    "short_aft_desmos3d_ep008"
+    "short_aft_desmos3d_ep008",
+    "viral_geom_11_lunes_hippocrates"
   ],
   "records": [
     {
@@ -243,6 +244,13 @@
       "blueprint_id": "viral_calc_05_gabriels_horn",
       "video_id": "pI7qf7PQLdU",
       "title": "You Can Fill This Shape With Paint, But Never Paint It (Gabriel's Horn)"
+    },
+    {
+      "published_at_utc": "2026-12-16T04:23:32.949581+00:00",
+      "format": "short",
+      "blueprint_id": "viral_geom_11_lunes_hippocrates",
+      "video_id": "9HxKCkDj_ls",
+      "title": "Curved Area WITHOUT Pi?! Ancient Math Trick! #Shorts"
     }
   ]
 }
