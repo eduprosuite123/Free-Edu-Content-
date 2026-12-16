@@ -34,7 +34,8 @@
     "viral_alg_08_percent_paradox",
     "short_aft_desmos3d_ep008",
     "viral_geom_11_lunes_hippocrates",
-    "short_aft_desmos3d_ep009"
+    "short_aft_desmos3d_ep009",
+    "short_night_oly_008_base2"
   ],
   "records": [
     {
@@ -267,6 +268,13 @@
       "blueprint_id": "viral_alg_08_percent_paradox",
       "video_id": "dLzkSBDAjr8",
       "title": "The 99% to 98% Potato Paradox (Why Intuition Fails Every Time)"
+    },
+    {
+      "published_at_utc": "2026-12-16T16:43:32.032872+00:00",
+      "format": "short",
+      "blueprint_id": "short_night_oly_008_base2",
+      "video_id": "N6_cfc75vyc",
+      "title": "Olympiad Hack: 2^x + 4^x = 8^x! #Shorts"
     }
   ]
 }

@@ -1,75 +1,35 @@
 {
-  "generated_at_utc": "2026-12-16T13:52:14.101378+00:00",
-  "format": "long",
-  "blueprint_id": "viral_alg_08_percent_paradox",
-  "category": "Viral Logic Paradox",
+  "generated_at_utc": "2026-12-16T16:43:02.412015+00:00",
+  "format": "short",
+  "blueprint_id": "short_night_oly_008_base2",
+  "category": "Olympiad Math",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "BRAIN MELT",
-    "focal_label": "100\u219250kg",
-    "sub_tag": "99% TO 98%",
-    "theme": "red_gold",
-    "visual_type": "potato_paradox"
+    "badge_top": "OLYMPIAD HACK",
+    "focal_label": "2^x+4^x",
+    "sub_tag": "GOLDEN RATIO",
+    "theme": "purple_cyan",
+    "visual_type": "exponential_olympiad"
   },
-  "title": "The 99% to 98% Potato Paradox (Why Intuition Fails Every Time)",
-  "short_hook": "100 kg of potatoes are 99% water. They dry to 98% water. How much do they weigh now?",
+  "title": "Olympiad Hack: 2^x + 4^x = 8^x! #Shorts",
+  "short_hook": "Can you solve 2 to the x plus 4 to the x equals 8 to the x?",
   "desmos_expressions": [
-    "y = 1 / (1 - x) {0 <= x < 1}",
-    "(0.98, 50)",
-    "(0.99, 100)"
+    "y = 2^x + 4^x",
+    "y = 8^x"
   ],
   "stages": [
     {
-      "stage_title": "The Famous 99% -> 98% Weight Illusion",
-      "problem": "You have 100 kg of potatoes that are 99% water. After drying, they are 98% water. What is the new total weight?",
-      "trap": "Almost everyone guesses 98 kg or 99 kg because 99% dropped by only 1%!",
-      "proof": "Track the SOLID matter, not the water! At 99% water, 1% is solid = 1 kg. After drying, the 1 kg solid NEVER evaporates\u2014it now represents 2% of the new total weight. If 2% = 1 kg, then 100% = 50 kg!",
-      "visual_mode": "potato_paradox",
+      "stage_title": "Base-2 Golden Ratio Trick",
+      "problem": "Solve 2^x + 4^x = 8^x for real x.",
+      "trap": "Taking logs across a sum instead of dividing by the smallest exponential term.",
+      "proof": "Divide by 2^x to get 1 + 2^x = (2^x)^2. So 2^x = phi (Golden Ratio), giving x = log base 2 of phi \u2248 0.6942!",
+      "visual_mode": "exponential_olympiad",
       "params": {
-        "solid": 1,
-        "new_total": 50
-      }
-    },
-    {
-      "stage_title": "Graphing the Hyperbola W = 1 / (1 - p) in Desmos",
-      "problem": "Plot Total Weight W = 1 / (1 - p) as water fraction p approaches 1.",
-      "trap": "Assuming linear percentage changes give linear weight changes.",
-      "proof": "Because (1 - p) sits in the denominator, moving from p = 0.99 to p = 0.98 doubles the solid percentage from 1% to 2%, slashing total weight strictly in half!",
-      "visual_mode": "potato_paradox",
-      "params": {
-        "solid": 1,
-        "new_total": 50
-      }
-    },
-    {
-      "stage_title": "Paradox 2: Up 20%, Down 20% Is NOT Zero!",
-      "problem": "A stock rises 20% on Monday and drops 20% on Tuesday. Are you back even?",
-      "trap": "Adding +20% - 20% = 0%.",
-      "proof": "$100 * 1.20 = $120. Dropping 20% of $120 loses $24, leaving $96 \u2014 a permanent 4% loss!",
-      "visual_mode": "percent_asymmetry",
-      "params": {}
-    },
-    {
-      "stage_title": "Paradox 3: The 100% Markup vs 50% Discount",
-      "problem": "If a store marks up a $50 item by 100%, what discount brings it back to $50?",
-      "trap": "Thinking 100% up requires 100% down.",
-      "proof": "$50 -> $100 requires only a 50% discount! Percentages always depend on the current base.",
-      "visual_mode": "percent_asymmetry",
-      "params": {}
-    },
-    {
-      "stage_title": "The Invariant Quantity Rule",
-      "problem": "How to solve every mixture/evaporation SAT word problem in 10 seconds.",
-      "trap": "Setting up equations around the quantity that changes.",
-      "proof": "Always write your equation around the INVARIANT component (solid weight, pure acid, etc.) that stays constant before and after.",
-      "visual_mode": "potato_paradox",
-      "params": {
-        "solid": 1,
-        "new_total": 50
+        "x_sol": 0.6942
       }
     }
   ],
@@ -78,20 +38,15 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 98650735,
-    "likes": 931220,
+    "views": 98831611,
+    "likes": 932220,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "potato paradox",
-    "potato paradox explained"
+    "olympiad exponential problem"
   ],
   "chapters": [
-    "00:00 - The Famous 99% -> 98% Weight Illusion",
-    "00:58 - Graphing the Hyperbola W = 1 / (1 - p) in Desmos",
-    "01:59 - Paradox 2: Up 20%, Down 20% Is NOT Zero!",
-    "03:01 - Paradox 3: The 100% Markup vs 50% Discount",
-    "03:57 - The Invariant Quantity Rule"
+    "00:00 - Base-2 Golden Ratio Trick"
   ]
 }
