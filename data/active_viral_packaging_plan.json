@@ -1,91 +1,37 @@
 {
-  "generated_at_utc": "2026-12-17T13:52:50.665004+00:00",
-  "format": "long",
-  "blueprint_id": "viral_geom_11_lunes_hippocrates",
-  "category": "Geometry Visual Proof",
+  "generated_at_utc": "2026-12-17T16:44:58.675737+00:00",
+  "format": "short",
+  "blueprint_id": "short_night_trap_009_h26",
+  "category": "Interview Trap",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "NO PI NEEDED!",
-    "focal_label": "SHADED = ?",
-    "sub_tag": "3-4-5 SECRET",
-    "theme": "emerald_dark",
-    "visual_type": "lunes_hippocrates"
+    "badge_top": "INTERVIEW TRAP",
+    "focal_label": "AREA = ?",
+    "sub_tag": "HYP=26, H=14",
+    "theme": "cyan_red",
+    "visual_type": "impossible_triangle"
   },
-  "title": "Find This Curved Area Without Using Pi! (2,400-Year-Old Geometry Trick)",
-  "short_hook": "How can two curved moon shapes equal the exact area of a straight triangle?",
+  "title": "99% Miss This Triangle Trap (Hyp=26, H=14) #Shorts",
+  "short_hook": "A right triangle has hypotenuse 26 and height 14. What is its area?",
   "desmos_expressions": [
-    "(x - 1.5)^2 + y^2 = 2.25",
-    "x^2 + (y - 2)^2 = 4",
-    "(x - 1.5)^2 + (y - 2)^2 = 6.25"
+    "x^2 + y^2 = 169 {y >= 0}",
+    "y = 14"
   ],
   "stages": [
     {
-      "stage_title": "The Curved Crescent Trap (3-4-5 Right Triangle)",
-      "problem": "Semicircles are drawn outward on legs 3 and 4, and inward on hypotenuse 5. Find the total area of the two shaded crescents.",
-      "trap": "Computing 3 separate semicircle areas with pi and getting lost in decimals.",
-      "proof": "By Pythagoras, Semicircle(a) + Semicircle(b) = Semicircle(c)! Adding the triangle area and subtracting Semicircle(c) cancels ALL pi terms completely. Total Crescent Area = Triangle Area = (1/2) * 3 * 4 = 6!",
-      "visual_mode": "lunes_hippocrates",
+      "stage_title": "Thales Semicircle Trap",
+      "problem": "A right triangle has hypotenuse 26 and altitude 14. Find its area.",
+      "trap": "Multiplying 0.5 * 26 * 14 = 182 blindly!",
+      "proof": "Max height on a semicircle of diameter 26 is radius 13! Since 14 > 13, this triangle is geometrically IMPOSSIBLE!",
+      "visual_mode": "impossible_triangle",
       "params": {
-        "a": 3,
-        "b": 4,
-        "c": 5,
-        "area": 6
-      }
-    },
-    {
-      "stage_title": "Why Pi Cancels Out Every Single Time",
-      "problem": "Check the algebraic cancellation for any right triangle with legs a, b and hypotenuse c.",
-      "trap": "Forgetting that semicircle area scales with r^2 = (side/2)^2.",
-      "proof": "Shaded = (pi/8)(a^2 + b^2 - c^2) + (1/2)ab. Since a^2 + b^2 = c^2, the pi bracket is identically ZERO!",
-      "visual_mode": "lunes_hippocrates",
-      "params": {
-        "a": 3,
-        "b": 4,
-        "c": 5,
-        "area": 6
-      }
-    },
-    {
-      "stage_title": "Variation 2: 5-12-13 Triangle Crescents",
-      "problem": "Scale the right triangle to legs 5 and 12. What is the new shaded crescent area?",
-      "trap": "Re-calculating circular segments from scratch.",
-      "proof": "Immediately equals (1/2) * 5 * 12 = 30 square units\u2014zero pi required.",
-      "visual_mode": "lunes_hippocrates",
-      "params": {
-        "a": 5,
-        "b": 12,
-        "c": 13,
-        "area": 30
-      }
-    },
-    {
-      "stage_title": "Plot the Exact Circles in Desmos",
-      "problem": "Graph all three semicircles on a 3-4-5 triangle on the coordinate plane.",
-      "trap": "Misplacing the hypotenuse circle center.",
-      "proof": "Center of hypotenuse circle is the midpoint (1.5, 2) with radius 2.5, passing directly through (0,0), (3,0), and (0,4).",
-      "visual_mode": "lunes_hippocrates",
-      "params": {
-        "a": 3,
-        "b": 4,
-        "c": 5,
-        "area": 6
-      }
-    },
-    {
-      "stage_title": "Exam Takeaway: Area Conservation by Subtraction",
-      "problem": "Whenever an exam asks for shaded curved regions minus a polygon...",
-      "trap": "Jumping straight into integration or arc trigonometry.",
-      "proof": "Write Total = Parts Sum - Overlap. Watch for Pythagorean cancellation before touching pi.",
-      "visual_mode": "lunes_hippocrates",
-      "params": {
-        "a": 3,
-        "b": 4,
-        "c": 5,
-        "area": 6
+        "hyp": 26,
+        "h": 14,
+        "max_h": 13
       }
     }
   ],
@@ -94,17 +40,17 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 99811980,
-    "likes": 936156,
+    "views": 100005215,
+    "likes": 937082,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [],
+  "autocomplete_keywords": [
+    "altitude to the hypotenuse of a right triangle",
+    "right triangle altitude theorem",
+    "how to prove a triangle is a right triangle"
+  ],
   "chapters": [
-    "00:00 - The Curved Crescent Trap (3-4-5 Right Triangle)",
-    "01:00 - Why Pi Cancels Out Every Single Time",
-    "01:51 - Variation 2: 5-12-13 Triangle Crescents",
-    "02:42 - Plot the Exact Circles in Desmos",
-    "03:32 - Exam Takeaway: Area Conservation by Subtraction"
+    "00:00 - Thales Semicircle Trap"
   ]
 }

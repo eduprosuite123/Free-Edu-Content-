@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-17T13:52:50.665004+00:00",
-  "format": "long",
-  "selected_blueprint_id": "viral_geom_11_lunes_hippocrates",
+  "generated_at_utc": "2026-12-17T16:44:58.675737+00:00",
+  "format": "short",
+  "selected_blueprint_id": "short_night_trap_009_h26",
   "top_competitor_outliers": [
     {
       "query": "viral math puzzle geometry",
       "video_id": "ZzrViqtQ3qk",
       "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
       "channel": "Jashu Teacher ",
-      "views": 99811980,
-      "likes": 936156,
+      "views": 100005215,
+      "likes": 937082,
       "duration": "PT47S",
       "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
     },
@@ -18,8 +18,8 @@
       "video_id": "8tXWDZxxjQg",
       "title": "Make it 150/innovative teaching idea #youtubeshorts #viral #brainlearning #maths #education #shorts",
       "channel": "study with dk sir 1988",
-      "views": 21272859,
-      "likes": 84569,
+      "views": 21408451,
+      "likes": 85155,
       "duration": "PT25S",
       "thumbnail_url": "https://i.ytimg.com/vi/8tXWDZxxjQg/maxresdefault.jpg"
     },
@@ -28,8 +28,8 @@
       "video_id": "qhdeTZlKUac",
       "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
       "channel": "UNIVEA",
-      "views": 9253617,
-      "likes": 122042,
+      "views": 9253660,
+      "likes": 122041,
       "duration": "PT40S",
       "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
     },
@@ -38,7 +38,7 @@
       "video_id": "GubTciHY_K4",
       "title": "Worlds Hardest Geometry Dash Math Equation! \ud83d\ude31\ud83e\udd14",
       "channel": "ItzBran",
-      "views": 9214464,
+      "views": 9214465,
       "likes": 133049,
       "duration": "PT19S",
       "thumbnail_url": "https://i.ytimg.com/vi/GubTciHY_K4/maxresdefault.jpg"
@@ -48,8 +48,8 @@
       "video_id": "rpxC-g247fU",
       "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
       "channel": "Yoru ",
-      "views": 3516468,
-      "likes": 224306,
+      "views": 3516597,
+      "likes": 224307,
       "duration": "PT14S",
       "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
@@ -58,7 +58,7 @@
       "video_id": "-pGNBb8M3LQ",
       "title": "A Beginner's Guide to Desmos on the SAT Math",
       "channel": "LearnSATMath",
-      "views": 2714605,
+      "views": 2714648,
       "likes": 122788,
       "duration": "PT17M4S",
       "thumbnail_url": "https://i.ytimg.com/vi/-pGNBb8M3LQ/maxresdefault.jpg"
@@ -68,7 +68,7 @@
       "video_id": "HQc-54hQ8kw",
       "title": "How To Solve The Hardest Easy Geometry Problem",
       "channel": "MindYourDecisions",
-      "views": 2355880,
+      "views": 2355886,
       "likes": 32185,
       "duration": "PT8M5S",
       "thumbnail_url": "https://i.ytimg.com/vi/HQc-54hQ8kw/maxresdefault.jpg"
@@ -78,8 +78,8 @@
       "video_id": "1bTkbmHx944",
       "title": "All of SAT Math Explained in 26 Minutes",
       "channel": "LearnSATMath",
-      "views": 2334682,
-      "likes": 83292,
+      "views": 2334814,
+      "likes": 83294,
       "duration": "PT26M50S",
       "thumbnail_url": "https://i.ytimg.com/vi/1bTkbmHx944/maxresdefault.jpg"
     },
@@ -88,7 +88,7 @@
       "video_id": "jCT0jTVzKy0",
       "title": "The only SAT Math Desmos Guide you'll ever need",
       "channel": "LearnSATMath",
-      "views": 1276039,
+      "views": 1276233,
       "likes": 32854,
       "duration": "PT33M38S",
       "thumbnail_url": "https://i.ytimg.com/vi/jCT0jTVzKy0/maxresdefault.jpg"
@@ -98,14 +98,18 @@
       "video_id": "e-O4nwVHQ-Y",
       "title": "The Last SAT Desmos Guide You'll Need",
       "channel": "James Lu SAT",
-      "views": 1228406,
-      "likes": 28411,
+      "views": 1228497,
+      "likes": 28412,
       "duration": "PT1H52M5S",
       "thumbnail_url": "https://i.ytimg.com/vi/e-O4nwVHQ-Y/maxresdefault.jpg"
     }
   ],
   "youtube_autocomplete_suggestions": {
-    "shaded crescent area right triangle semicircle puzzle": [],
+    "impossible right triangle altitude hypotenuse area": [
+      "altitude to the hypotenuse of a right triangle",
+      "right triangle altitude theorem",
+      "how to prove a triangle is a right triangle"
+    ],
     "desmos math trick": [
       "desmos math tricks",
       "desmos math tricks sat",
