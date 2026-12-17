@@ -36,7 +36,8 @@
     "viral_geom_11_lunes_hippocrates",
     "short_aft_desmos3d_ep009",
     "short_night_oly_008_base2",
-    "viral_alg_07_quadratic_hack"
+    "viral_alg_07_quadratic_hack",
+    "short_aft_desmos3d_ep010"
   ],
   "records": [
     {
@@ -283,6 +284,13 @@
       "blueprint_id": "viral_alg_07_quadratic_hack",
       "video_id": "5nw0dBadgTQ",
       "title": "The 5-Second Symmetry Trick for Quadratics! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-17T09:58:49.252932+00:00",
+      "format": "short",
+      "blueprint_id": "short_aft_desmos3d_ep010",
+      "video_id": "LuR8P_Wh0a4",
+      "title": "Roman Surface in Desmos #Shorts"
     }
   ]
 }
