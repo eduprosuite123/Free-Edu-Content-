@@ -35,7 +35,8 @@
     "short_aft_desmos3d_ep008",
     "viral_geom_11_lunes_hippocrates",
     "short_aft_desmos3d_ep009",
-    "short_night_oly_008_base2"
+    "short_night_oly_008_base2",
+    "viral_alg_07_quadratic_hack"
   ],
   "records": [
     {
@@ -275,6 +276,13 @@
       "blueprint_id": "short_night_oly_008_base2",
       "video_id": "N6_cfc75vyc",
       "title": "Olympiad Hack: 2^x + 4^x = 8^x! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-17T04:24:52.741784+00:00",
+      "format": "short",
+      "blueprint_id": "viral_alg_07_quadratic_hack",
+      "video_id": "5nw0dBadgTQ",
+      "title": "The 5-Second Symmetry Trick for Quadratics! #Shorts"
     }
   ]
 }

@@ -1,35 +1,86 @@
 {
-  "generated_at_utc": "2026-12-16T16:43:02.412015+00:00",
+  "generated_at_utc": "2026-12-17T04:24:05.498588+00:00",
   "format": "short",
-  "blueprint_id": "short_night_oly_008_base2",
-  "category": "Olympiad Math",
+  "blueprint_id": "viral_alg_07_quadratic_hack",
+  "category": "Algebra & Desmos Hack",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "OLYMPIAD HACK",
-    "focal_label": "2^x+4^x",
-    "sub_tag": "GOLDEN RATIO",
-    "theme": "purple_cyan",
-    "visual_type": "exponential_olympiad"
+    "badge_top": "STOP USING THIS",
+    "focal_label": "x\u00b2-10x+21",
+    "sub_tag": "5-SEC SYMMETRY",
+    "theme": "gold_navy",
+    "visual_type": "parabola_symmetry"
   },
-  "title": "Olympiad Hack: 2^x + 4^x = 8^x! #Shorts",
-  "short_hook": "Can you solve 2 to the x plus 4 to the x equals 8 to the x?",
+  "title": "The 5-Second Symmetry Trick for Quadratics! #Shorts",
+  "short_hook": "Forget memorizing -b \u00b1 sqrt(b^2 - 4ac)! Use parabola symmetry instead.",
   "desmos_expressions": [
-    "y = 2^x + 4^x",
-    "y = 8^x"
+    "y = x^2 - 10x + 21",
+    "x = 5",
+    "(3, 0), (7, 0)"
   ],
   "stages": [
     {
-      "stage_title": "Base-2 Golden Ratio Trick",
-      "problem": "Solve 2^x + 4^x = 8^x for real x.",
-      "trap": "Taking logs across a sum instead of dividing by the smallest exponential term.",
-      "proof": "Divide by 2^x to get 1 + 2^x = (2^x)^2. So 2^x = phi (Golden Ratio), giving x = log base 2 of phi \u2248 0.6942!",
-      "visual_mode": "exponential_olympiad",
+      "stage_title": "Symmetry Method: Solve x^2 - 10x + 21 = 0",
+      "problem": "Find the roots of x^2 - 10x + 21 = 0 using only vertex symmetry.",
+      "trap": "Plugging into the full quadratic formula and computing discriminant steps.",
+      "proof": "The roots always average to -b/2 = 5! So the roots are (5 - u) and (5 + u). Their product must equal c = 21: (5 - u)(5 + u) = 25 - u^2 = 21 => u^2 = 4 => u = 2. Roots: 5 - 2 = 3 and 5 + 2 = 7!",
+      "visual_mode": "parabola_symmetry",
       "params": {
-        "x_sol": 0.6942
+        "mid": 5,
+        "u": 2,
+        "c": 21
+      }
+    },
+    {
+      "stage_title": "Even When Roots Are Irrational: x^2 - 6x + 4 = 0",
+      "problem": "Solve x^2 - 6x + 4 = 0 with the exact same 2-line symmetry trick.",
+      "trap": "Getting messy fractions under the radical.",
+      "proof": "Midpoint is 3. (3 - u)(3 + u) = 4 => 9 - u^2 = 4 => u = sqrt(5). Roots: 3 \u00b1 sqrt(5) in 5 seconds!",
+      "visual_mode": "parabola_symmetry",
+      "params": {
+        "mid": 3,
+        "u": 2.236,
+        "c": 4
+      }
+    },
+    {
+      "stage_title": "Visualizing (m - u)(m + u) = c on Desmos",
+      "problem": "See why moving the vertex downward splits the x-intercepts symmetrically.",
+      "trap": "Treating roots and vertex as unrelated formulas.",
+      "proof": "The axis of symmetry x = m cuts the parabola down the middle, so both roots sit equidistant \u00b1u from m.",
+      "visual_mode": "parabola_symmetry",
+      "params": {
+        "mid": 5,
+        "u": 2,
+        "c": 21
+      }
+    },
+    {
+      "stage_title": "When Leading Coefficient a \u2260 1: 2x^2 - 12x + 10 = 0",
+      "problem": "Divide by 2 first, or slide across the vertex in Desmos.",
+      "trap": "Forgetting to divide c by a before taking product.",
+      "proof": "Dividing by 2 gives x^2 - 6x + 5 = 0. Midpoint 3: 9 - u^2 = 5 => u = 2 => roots 1 and 5.",
+      "visual_mode": "parabola_symmetry",
+      "params": {
+        "mid": 3,
+        "u": 2,
+        "c": 5
+      }
+    },
+    {
+      "stage_title": "Desmos Instant Root & Discriminant Check",
+      "problem": "How to tell if a quadratic has 0, 1, or 2 real roots instantly.",
+      "trap": "Sign errors inside b^2 - 4ac.",
+      "proof": "Graph y = ax^2 + bx + c in Desmos: 2 x-intercepts = 2 real roots; tangent vertex = 1 root; floating parabola = 0 real roots.",
+      "visual_mode": "parabola_symmetry",
+      "params": {
+        "mid": 5,
+        "u": 2,
+        "c": 21
       }
     }
   ],
@@ -38,15 +89,13 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 98831611,
-    "likes": 932220,
+    "views": 99410684,
+    "likes": 934336,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [
-    "olympiad exponential problem"
-  ],
+  "autocomplete_keywords": [],
   "chapters": [
-    "00:00 - Base-2 Golden Ratio Trick"
+    "00:00 - Symmetry Method: Solve x^2 - 10x + 21 = 0"
   ]
 }
