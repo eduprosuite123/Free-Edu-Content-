@@ -7,7 +7,8 @@
     "viral_geom_06_square_semicircle",
     "viral_oly_10_exponent_tower",
     "viral_calc_05_gabriels_horn",
-    "viral_alg_08_percent_paradox"
+    "viral_alg_08_percent_paradox",
+    "viral_geom_11_lunes_hippocrates"
   ],
   "published_ids_short": [
     "viral_geom_01_circle_radius",
@@ -291,6 +292,13 @@
       "blueprint_id": "short_aft_desmos3d_ep010",
       "video_id": "LuR8P_Wh0a4",
       "title": "Roman Surface in Desmos #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-17T13:55:51.547968+00:00",
+      "format": "long",
+      "blueprint_id": "viral_geom_11_lunes_hippocrates",
+      "video_id": "xZVISU8h2ok",
+      "title": "Find This Curved Area Without Using Pi! (2,400-Year-Old Geometry Trick)"
     }
   ]
 }

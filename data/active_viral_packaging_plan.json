@@ -1,37 +1,91 @@
 {
-  "generated_at_utc": "2026-12-17T09:58:15.974851+00:00",
-  "format": "short",
-  "blueprint_id": "short_aft_desmos3d_ep010",
-  "category": "Desmos 3D Art",
+  "generated_at_utc": "2026-12-17T13:52:50.665004+00:00",
+  "format": "long",
+  "blueprint_id": "viral_geom_11_lunes_hippocrates",
+  "category": "Geometry Visual Proof",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DESMOS 3D",
-    "focal_label": "WATCH THIS!",
-    "sub_tag": "REAL PROJECTIVE",
-    "theme": "purple_cyan",
-    "visual_type": "desmos_3d_parametric"
+    "badge_top": "NO PI NEEDED!",
+    "focal_label": "SHADED = ?",
+    "sub_tag": "3-4-5 SECRET",
+    "theme": "emerald_dark",
+    "visual_type": "lunes_hippocrates"
   },
-  "title": "Roman Surface in Desmos #Shorts",
-  "short_hook": "Watch how pure calculus builds Roman Surface in Desmos!",
+  "title": "Find This Curved Area Without Using Pi! (2,400-Year-Old Geometry Trick)",
+  "short_hook": "How can two curved moon shapes equal the exact area of a straight triangle?",
   "desmos_expressions": [
-    "u = [-\\pi/2, -0.4\\pi ... \\pi/2]",
-    "v = [-\\pi/2, -0.4\\pi ... \\pi/2]",
-    "x(u, v) = \\sin(2u)\\cos(v)^2",
-    "y(u, v) = \\sin(u)\\sin(2v)"
+    "(x - 1.5)^2 + y^2 = 2.25",
+    "x^2 + (y - 2)^2 = 4",
+    "(x - 1.5)^2 + (y - 2)^2 = 6.25"
   ],
   "stages": [
     {
-      "stage_title": "Roman Surface",
-      "problem": "How does Desmos plot Roman Surface using parametric equations?",
-      "trap": "Assuming graphing calculators only draw flat 2D functions.",
-      "proof": "Steiner's Roman surface is a non-orientable immersion of the real projective plane in 3-space. It features tetrahedral symmetry with six pinch-point singularities.",
-      "visual_mode": "desmos_3d_parametric",
+      "stage_title": "The Curved Crescent Trap (3-4-5 Right Triangle)",
+      "problem": "Semicircles are drawn outward on legs 3 and 4, and inward on hypotenuse 5. Find the total area of the two shaded crescents.",
+      "trap": "Computing 3 separate semicircle areas with pi and getting lost in decimals.",
+      "proof": "By Pythagoras, Semicircle(a) + Semicircle(b) = Semicircle(c)! Adding the triangle area and subtracting Semicircle(c) cancels ALL pi terms completely. Total Crescent Area = Triangle Area = (1/2) * 3 * 4 = 6!",
+      "visual_mode": "lunes_hippocrates",
       "params": {
-        "seed": 10
+        "a": 3,
+        "b": 4,
+        "c": 5,
+        "area": 6
+      }
+    },
+    {
+      "stage_title": "Why Pi Cancels Out Every Single Time",
+      "problem": "Check the algebraic cancellation for any right triangle with legs a, b and hypotenuse c.",
+      "trap": "Forgetting that semicircle area scales with r^2 = (side/2)^2.",
+      "proof": "Shaded = (pi/8)(a^2 + b^2 - c^2) + (1/2)ab. Since a^2 + b^2 = c^2, the pi bracket is identically ZERO!",
+      "visual_mode": "lunes_hippocrates",
+      "params": {
+        "a": 3,
+        "b": 4,
+        "c": 5,
+        "area": 6
+      }
+    },
+    {
+      "stage_title": "Variation 2: 5-12-13 Triangle Crescents",
+      "problem": "Scale the right triangle to legs 5 and 12. What is the new shaded crescent area?",
+      "trap": "Re-calculating circular segments from scratch.",
+      "proof": "Immediately equals (1/2) * 5 * 12 = 30 square units\u2014zero pi required.",
+      "visual_mode": "lunes_hippocrates",
+      "params": {
+        "a": 5,
+        "b": 12,
+        "c": 13,
+        "area": 30
+      }
+    },
+    {
+      "stage_title": "Plot the Exact Circles in Desmos",
+      "problem": "Graph all three semicircles on a 3-4-5 triangle on the coordinate plane.",
+      "trap": "Misplacing the hypotenuse circle center.",
+      "proof": "Center of hypotenuse circle is the midpoint (1.5, 2) with radius 2.5, passing directly through (0,0), (3,0), and (0,4).",
+      "visual_mode": "lunes_hippocrates",
+      "params": {
+        "a": 3,
+        "b": 4,
+        "c": 5,
+        "area": 6
+      }
+    },
+    {
+      "stage_title": "Exam Takeaway: Area Conservation by Subtraction",
+      "problem": "Whenever an exam asks for shaded curved regions minus a polygon...",
+      "trap": "Jumping straight into integration or arc trigonometry.",
+      "proof": "Write Total = Parts Sum - Overlap. Watch for Pythagorean cancellation before touching pi.",
+      "visual_mode": "lunes_hippocrates",
+      "params": {
+        "a": 3,
+        "b": 4,
+        "c": 5,
+        "area": 6
       }
     }
   ],
@@ -40,16 +94,17 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 99606215,
-    "likes": 935275,
+    "views": 99811980,
+    "likes": 936156,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [
-    "desmos 3d graph",
-    "desmos 3d"
-  ],
+  "autocomplete_keywords": [],
   "chapters": [
-    "00:00 - Roman Surface"
+    "00:00 - The Curved Crescent Trap (3-4-5 Right Triangle)",
+    "01:00 - Why Pi Cancels Out Every Single Time",
+    "01:51 - Variation 2: 5-12-13 Triangle Crescents",
+    "02:42 - Plot the Exact Circles in Desmos",
+    "03:32 - Exam Takeaway: Area Conservation by Subtraction"
   ]
 }
