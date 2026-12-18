@@ -1,38 +1,66 @@
 {
-  "generated_at_utc": "2026-12-17T16:44:58.675737+00:00",
+  "generated_at_utc": "2026-12-18T04:26:41.913857+00:00",
   "format": "short",
-  "blueprint_id": "short_night_trap_009_h26",
-  "category": "Interview Trap",
+  "blueprint_id": "viral_phys_09_fastest_slide",
+  "category": "Calculus & Physics Visual",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "INTERVIEW TRAP",
-    "focal_label": "AREA = ?",
-    "sub_tag": "HYP=26, H=14",
-    "theme": "cyan_red",
-    "visual_type": "impossible_triangle"
+    "badge_top": "FASTEST PATH?",
+    "focal_label": "CURVE WINS!",
+    "sub_tag": "GRAVITY PARADOX",
+    "theme": "purple_cyan",
+    "visual_type": "brachistochrone_race"
   },
-  "title": "99% Miss This Triangle Trap (Hyp=26, H=14) #Shorts",
-  "short_hook": "A right triangle has hypotenuse 26 and height 14. What is its area?",
+  "title": "Shortest Path Is NOT the Fastest?! #Shorts",
+  "short_hook": "Two balls roll from A to B under gravity. Why does the longer curved track win?",
   "desmos_expressions": [
-    "x^2 + y^2 = 169 {y >= 0}",
-    "y = 14"
+    "y = -x",
+    "(t - sin(t), -(1 - cos(t)))"
   ],
   "stages": [
     {
-      "stage_title": "Thales Semicircle Trap",
-      "problem": "A right triangle has hypotenuse 26 and altitude 14. Find its area.",
-      "trap": "Multiplying 0.5 * 26 * 14 = 182 blindly!",
-      "proof": "Max height on a semicircle of diameter 26 is radius 13! Since 14 > 13, this triangle is geometrically IMPOSSIBLE!",
-      "visual_mode": "impossible_triangle",
-      "params": {
-        "hyp": 26,
-        "h": 14,
-        "max_h": 13
-      }
+      "stage_title": "The Straight Line vs Cycloid Race",
+      "problem": "Between point A (0, 2) and point B (pi, 0), which slide gets a marble there fastest?",
+      "trap": "Assuming the shortest distance (straight line) must take the shortest time.",
+      "proof": "Time = Distance / Speed! By dropping steeply at the very beginning, the cycloid gains huge early kinetic velocity, outrunning the straight-line marble effortlessly.",
+      "visual_mode": "brachistochrone_race",
+      "params": {}
+    },
+    {
+      "stage_title": "Why a Vertical Drop + Flat Track Still Loses",
+      "problem": "If early speed is good, why not drop straight down first and then go horizontal?",
+      "trap": "Optimizing initial speed while ignoring the huge extra path length.",
+      "proof": "A sharp 90-degree drop creates too much total distance. The optimal trade-off found by Bernoulli via Calculus of Variations is the Cycloid.",
+      "visual_mode": "brachistochrone_race",
+      "params": {}
+    },
+    {
+      "stage_title": "Graphing the Cycloid Parametrically in Desmos",
+      "problem": "Plot x(t) = R(t - sin t), y(t) = -R(1 - cos t) from t = 0 to pi.",
+      "trap": "Trying to write y explicitly as a function of x.",
+      "proof": "Desmos plots parametric tuples (t - sin(t), -(1 - cos(t))) natively\u2014the exact path traced by a point on a rolling wheel.",
+      "visual_mode": "brachistochrone_race",
+      "params": {}
+    },
+    {
+      "stage_title": "The Tautochrone Secret: Equal Time from Anywhere",
+      "problem": "Drop two marbles at different heights on the same cycloid ramp.",
+      "trap": "Expecting the higher marble to arrive later.",
+      "proof": "Astonishingly, both marbles reach the bottom at the EXACT same instant\u2014making the cycloid both the fastest curve and an equal-time pendulum!",
+      "visual_mode": "brachistochrone_race",
+      "params": {}
+    },
+    {
+      "stage_title": "Real-World Engineering Applications",
+      "problem": "Where does this 1696 math duel appear today?",
+      "trap": "Thinking it is only a textbook curiosity.",
+      "proof": "Used in skatepark half-pipes, rollercoaster launch drops, and optical light refraction (Snell's Law).",
+      "visual_mode": "brachistochrone_race",
+      "params": {}
     }
   ],
   "competitor_reference": {
@@ -40,17 +68,19 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 100005215,
-    "likes": 937082,
+    "views": 100554704,
+    "likes": 939314,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "altitude to the hypotenuse of a right triangle",
-    "right triangle altitude theorem",
-    "how to prove a triangle is a right triangle"
+    "brachistochrone curve explained",
+    "brachistochrone curve",
+    "brachistochrone curve proof",
+    "brachistochrone curve derivation",
+    "brachistochrone curve vsauce"
   ],
   "chapters": [
-    "00:00 - Thales Semicircle Trap"
+    "00:00 - The Straight Line vs Cycloid Race"
   ]
 }

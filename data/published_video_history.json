@@ -39,7 +39,8 @@
     "short_night_oly_008_base2",
     "viral_alg_07_quadratic_hack",
     "short_aft_desmos3d_ep010",
-    "short_night_trap_009_h26"
+    "short_night_trap_009_h26",
+    "viral_phys_09_fastest_slide"
   ],
   "records": [
     {
@@ -307,6 +308,13 @@
       "blueprint_id": "short_night_trap_009_h26",
       "video_id": "FMRdt3EG6yI",
       "title": "99% Miss This Triangle Trap (Hyp=26, H=14) #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-18T04:27:14.431936+00:00",
+      "format": "short",
+      "blueprint_id": "viral_phys_09_fastest_slide",
+      "video_id": "RHThBFFfZBA",
+      "title": "Shortest Path Is NOT the Fastest?! #Shorts"
     }
   ]
 }
