@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-18T17:57:57.926555+00:00",
+  "last_updated_utc": "2026-12-18T19:19:37.533938+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -93,11 +93,6 @@
     "ap_calculus": {
       "badge": "AP CALCULUS AB/BC SCORE 5",
       "google_queries": [
-        "ap calculus ab review sheet pdf",
-        "ap calc ab reference sheet pdf",
-        "ap calculus ab cheat sheet reddit",
-        "ap calculus cheat sheet filetype pdf",
-        "ap calculus ab cheat sheets",
         "ti 84 shortcuts",
         "ti 84 ap calculus programs",
         "ti 84 ap calculus",
@@ -113,7 +108,7 @@
         "ap calculus fundamental theorem of calculus",
         "ap calc ab fundamental theorem of calculus"
       ],
-      "top_hook": "Ap Calculus Ab Review Sheet Pdf"
+      "top_hook": "Ti 84 Shortcuts"
     },
     "ap_statistics": {
       "badge": "AP STATISTICS SCORE 5",
@@ -149,10 +144,8 @@
         "programmatic seo wordpress",
         "programmatic seo with ai",
         "programmatic seo case study",
-        "submit xml sitemap to google search console",
-        "submit blogger sitemap to google search console",
-        "sitemap wordpress google search console",
-        "how to add sitemap on google search console"
+        "sitemap google search console",
+        "sitemap url google search console"
       ],
       "top_hook": "Self Service Programmatic"
     }
