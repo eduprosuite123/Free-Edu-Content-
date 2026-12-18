@@ -40,7 +40,8 @@
     "viral_alg_07_quadratic_hack",
     "short_aft_desmos3d_ep010",
     "short_night_trap_009_h26",
-    "viral_phys_09_fastest_slide"
+    "viral_phys_09_fastest_slide",
+    "short_aft_desmos3d_ep011"
   ],
   "records": [
     {
@@ -315,6 +316,13 @@
       "blueprint_id": "viral_phys_09_fastest_slide",
       "video_id": "RHThBFFfZBA",
       "title": "Shortest Path Is NOT the Fastest?! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-18T09:58:38.514933+00:00",
+      "format": "short",
+      "blueprint_id": "short_aft_desmos3d_ep011",
+      "video_id": "zFK_J5fQUc4",
+      "title": "3D Dodecahedron in Desmos #Shorts"
     }
   ]
 }

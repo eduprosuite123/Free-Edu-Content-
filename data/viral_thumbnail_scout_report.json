@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-18T04:26:41.913857+00:00",
+  "generated_at_utc": "2026-12-18T09:57:57.073269+00:00",
   "format": "short",
-  "selected_blueprint_id": "viral_phys_09_fastest_slide",
+  "selected_blueprint_id": "short_aft_desmos3d_ep011",
   "top_competitor_outliers": [
     {
       "query": "viral math puzzle geometry",
       "video_id": "ZzrViqtQ3qk",
       "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
       "channel": "Jashu Teacher ",
-      "views": 100554704,
-      "likes": 939314,
+      "views": 100834411,
+      "likes": 940764,
       "duration": "PT47S",
       "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
     },
@@ -18,8 +18,8 @@
       "video_id": "8tXWDZxxjQg",
       "title": "Make it 150/innovative teaching idea #youtubeshorts #viral #brainlearning #maths #education #shorts",
       "channel": "study with dk sir 1988",
-      "views": 21659800,
-      "likes": 85653,
+      "views": 21753620,
+      "likes": 85976,
       "duration": "PT25S",
       "thumbnail_url": "https://i.ytimg.com/vi/8tXWDZxxjQg/maxresdefault.jpg"
     },
@@ -28,8 +28,8 @@
       "video_id": "qhdeTZlKUac",
       "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
       "channel": "UNIVEA",
-      "views": 9253697,
-      "likes": 122028,
+      "views": 9253734,
+      "likes": 122030,
       "duration": "PT40S",
       "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
     },
@@ -38,18 +38,28 @@
       "video_id": "GubTciHY_K4",
       "title": "Worlds Hardest Geometry Dash Math Equation! \ud83d\ude31\ud83e\udd14",
       "channel": "ItzBran",
-      "views": 9214496,
-      "likes": 133030,
+      "views": 9214503,
+      "likes": 133031,
       "duration": "PT19S",
       "thumbnail_url": "https://i.ytimg.com/vi/GubTciHY_K4/maxresdefault.jpg"
+    },
+    {
+      "query": "desmos 3d math visualization",
+      "video_id": "rpxC-g247fU",
+      "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
+      "channel": "Yoru ",
+      "views": 3517153,
+      "likes": 224312,
+      "duration": "PT14S",
+      "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
     {
       "query": "desmos math trick",
       "video_id": "rpxC-g247fU",
       "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
       "channel": "Yoru ",
-      "views": 3516976,
-      "likes": 224311,
+      "views": 3517153,
+      "likes": 224312,
       "duration": "PT14S",
       "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
@@ -58,8 +68,8 @@
       "video_id": "-pGNBb8M3LQ",
       "title": "A Beginner's Guide to Desmos on the SAT Math",
       "channel": "LearnSATMath",
-      "views": 2714781,
-      "likes": 122784,
+      "views": 2714870,
+      "likes": 122783,
       "duration": "PT17M4S",
       "thumbnail_url": "https://i.ytimg.com/vi/-pGNBb8M3LQ/maxresdefault.jpg"
     },
@@ -68,7 +78,7 @@
       "video_id": "HQc-54hQ8kw",
       "title": "How To Solve The Hardest Easy Geometry Problem",
       "channel": "MindYourDecisions",
-      "views": 2355903,
+      "views": 2355905,
       "likes": 32185,
       "duration": "PT8M5S",
       "thumbnail_url": "https://i.ytimg.com/vi/HQc-54hQ8kw/maxresdefault.jpg"
@@ -78,39 +88,27 @@
       "video_id": "1bTkbmHx944",
       "title": "All of SAT Math Explained in 26 Minutes",
       "channel": "LearnSATMath",
-      "views": 2335158,
-      "likes": 83301,
+      "views": 2335315,
+      "likes": 83303,
       "duration": "PT26M50S",
       "thumbnail_url": "https://i.ytimg.com/vi/1bTkbmHx944/maxresdefault.jpg"
     },
     {
-      "query": "brachistochrone curve fastest descent visual",
-      "video_id": "Cld0p3a43fU",
-      "title": "The Brachistochrone, with Steven Strogatz",
-      "channel": "3Blue1Brown",
-      "views": 1443507,
-      "likes": 32228,
-      "duration": "PT16M2S",
-      "thumbnail_url": "https://i.ytimg.com/vi/Cld0p3a43fU/maxresdefault.jpg"
-    },
-    {
-      "query": "desmos math trick",
-      "video_id": "jCT0jTVzKy0",
-      "title": "The only SAT Math Desmos Guide you'll ever need",
-      "channel": "LearnSATMath",
-      "views": 1276930,
-      "likes": 32868,
-      "duration": "PT33M38S",
-      "thumbnail_url": "https://i.ytimg.com/vi/jCT0jTVzKy0/maxresdefault.jpg"
+      "query": "desmos 3d math visualization",
+      "video_id": "emBwZmXgA6Q",
+      "title": "Desmos Music",
+      "channel": "Andy Math",
+      "views": 2240327,
+      "likes": 107591,
+      "duration": "PT58S",
+      "thumbnail_url": "https://i.ytimg.com/vi/emBwZmXgA6Q/maxresdefault.jpg"
     }
   ],
   "youtube_autocomplete_suggestions": {
-    "brachistochrone curve fastest descent visual": [
-      "brachistochrone curve explained",
-      "brachistochrone curve",
-      "brachistochrone curve proof",
-      "brachistochrone curve derivation",
-      "brachistochrone curve vsauce"
+    "desmos 3d math visualization": [
+      "desmos 3d graph",
+      "desmos 3d",
+      "desmos 3d tutorial"
     ],
     "desmos math trick": [
       "desmos math tricks",
@@ -124,7 +122,7 @@
       "viral math puzzle",
       "puzzles and brain teasers",
       "puzzles or riddles",
-      "math puzzles and riddles"
+      "math riddles puzzles and brain teasers"
     ]
   },
   "already_published_channel_titles_checked": 30
