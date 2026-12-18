@@ -8,7 +8,8 @@
     "viral_oly_10_exponent_tower",
     "viral_calc_05_gabriels_horn",
     "viral_alg_08_percent_paradox",
-    "viral_geom_11_lunes_hippocrates"
+    "viral_geom_11_lunes_hippocrates",
+    "viral_alg_07_quadratic_hack"
   ],
   "published_ids_short": [
     "viral_geom_01_circle_radius",
@@ -323,6 +324,13 @@
       "blueprint_id": "short_aft_desmos3d_ep011",
       "video_id": "zFK_J5fQUc4",
       "title": "3D Dodecahedron in Desmos #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-18T13:51:19.835362+00:00",
+      "format": "long",
+      "blueprint_id": "viral_alg_07_quadratic_hack",
+      "video_id": "nwuxAL65fQk",
+      "title": "Why You Never Need the Quadratic Formula Again (Symmetry + Desmos)"
     }
   ]
 }

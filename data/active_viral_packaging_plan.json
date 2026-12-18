@@ -1,34 +1,86 @@
 {
-  "generated_at_utc": "2026-12-18T09:57:57.073269+00:00",
-  "format": "short",
-  "blueprint_id": "short_aft_desmos3d_ep011",
-  "category": "Desmos 3D Art",
+  "generated_at_utc": "2026-12-18T13:48:19.016059+00:00",
+  "format": "long",
+  "blueprint_id": "viral_alg_07_quadratic_hack",
+  "category": "Algebra & Desmos Hack",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DESMOS 3D",
-    "focal_label": "WATCH THIS!",
-    "sub_tag": "PLATONIC SOLIDS",
-    "theme": "purple_cyan",
-    "visual_type": "desmos_3d_parametric"
+    "badge_top": "STOP USING THIS",
+    "focal_label": "x\u00b2-10x+21",
+    "sub_tag": "5-SEC SYMMETRY",
+    "theme": "gold_navy",
+    "visual_type": "parabola_symmetry"
   },
-  "title": "3D Dodecahedron in Desmos #Shorts",
-  "short_hook": "Watch how pure calculus builds 3D Dodecahedron in Desmos!",
+  "title": "Why You Never Need the Quadratic Formula Again (Symmetry + Desmos)",
+  "short_hook": "Forget memorizing -b \u00b1 sqrt(b^2 - 4ac)! Use parabola symmetry instead.",
   "desmos_expressions": [
-    "\\phi = (1 + \\sqrt{5}) / 2"
+    "y = x^2 - 10x + 21",
+    "x = 5",
+    "(3, 0), (7, 0)"
   ],
   "stages": [
     {
-      "stage_title": "3D Dodecahedron",
-      "problem": "How does Desmos plot 3D Dodecahedron using parametric equations?",
-      "trap": "Assuming graphing calculators only draw flat 2D functions.",
-      "proof": "The regular dodecahedron has 20 vertices and 12 regular pentagonal faces. Its coordinates are beautifully tied to the golden ratio phi = (1 + sqrt(5))/2.",
-      "visual_mode": "desmos_3d_parametric",
+      "stage_title": "Symmetry Method: Solve x^2 - 10x + 21 = 0",
+      "problem": "Find the roots of x^2 - 10x + 21 = 0 using only vertex symmetry.",
+      "trap": "Plugging into the full quadratic formula and computing discriminant steps.",
+      "proof": "The roots always average to -b/2 = 5! So the roots are (5 - u) and (5 + u). Their product must equal c = 21: (5 - u)(5 + u) = 25 - u^2 = 21 => u^2 = 4 => u = 2. Roots: 5 - 2 = 3 and 5 + 2 = 7!",
+      "visual_mode": "parabola_symmetry",
       "params": {
-        "seed": 11
+        "mid": 5,
+        "u": 2,
+        "c": 21
+      }
+    },
+    {
+      "stage_title": "Even When Roots Are Irrational: x^2 - 6x + 4 = 0",
+      "problem": "Solve x^2 - 6x + 4 = 0 with the exact same 2-line symmetry trick.",
+      "trap": "Getting messy fractions under the radical.",
+      "proof": "Midpoint is 3. (3 - u)(3 + u) = 4 => 9 - u^2 = 4 => u = sqrt(5). Roots: 3 \u00b1 sqrt(5) in 5 seconds!",
+      "visual_mode": "parabola_symmetry",
+      "params": {
+        "mid": 3,
+        "u": 2.236,
+        "c": 4
+      }
+    },
+    {
+      "stage_title": "Visualizing (m - u)(m + u) = c on Desmos",
+      "problem": "See why moving the vertex downward splits the x-intercepts symmetrically.",
+      "trap": "Treating roots and vertex as unrelated formulas.",
+      "proof": "The axis of symmetry x = m cuts the parabola down the middle, so both roots sit equidistant \u00b1u from m.",
+      "visual_mode": "parabola_symmetry",
+      "params": {
+        "mid": 5,
+        "u": 2,
+        "c": 21
+      }
+    },
+    {
+      "stage_title": "When Leading Coefficient a \u2260 1: 2x^2 - 12x + 10 = 0",
+      "problem": "Divide by 2 first, or slide across the vertex in Desmos.",
+      "trap": "Forgetting to divide c by a before taking product.",
+      "proof": "Dividing by 2 gives x^2 - 6x + 5 = 0. Midpoint 3: 9 - u^2 = 5 => u = 2 => roots 1 and 5.",
+      "visual_mode": "parabola_symmetry",
+      "params": {
+        "mid": 3,
+        "u": 2,
+        "c": 5
+      }
+    },
+    {
+      "stage_title": "Desmos Instant Root & Discriminant Check",
+      "problem": "How to tell if a quadratic has 0, 1, or 2 real roots instantly.",
+      "trap": "Sign errors inside b^2 - 4ac.",
+      "proof": "Graph y = ax^2 + bx + c in Desmos: 2 x-intercepts = 2 real roots; tangent vertex = 1 root; floating parabola = 0 real roots.",
+      "visual_mode": "parabola_symmetry",
+      "params": {
+        "mid": 5,
+        "u": 2,
+        "c": 21
       }
     }
   ],
@@ -37,17 +89,17 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 100834411,
-    "likes": 940764,
+    "views": 101072634,
+    "likes": 941959,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [
-    "desmos 3d graph",
-    "desmos 3d",
-    "desmos 3d tutorial"
-  ],
+  "autocomplete_keywords": [],
   "chapters": [
-    "00:00 - 3D Dodecahedron"
+    "00:00 - Symmetry Method: Solve x^2 - 10x + 21 = 0",
+    "00:54 - Even When Roots Are Irrational: x^2 - 6x + 4 = 0",
+    "01:50 - Visualizing (m - u)(m + u) = c on Desmos",
+    "02:39 - When Leading Coefficient a \u2260 1: 2x^2 - 12x + 10 = 0",
+    "03:37 - Desmos Instant Root & Discriminant Check"
   ]
 }
