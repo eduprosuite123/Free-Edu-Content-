@@ -1,65 +1,65 @@
 {
-  "generated_at_utc": "2026-12-19T04:19:23.572612+00:00",
-  "format": "short",
-  "blueprint_id": "viral_stat_12_simpsons_paradox",
-  "category": "Statistics & Data Paradox",
+  "generated_at_utc": "2026-12-19T13:36:46.510965+00:00",
+  "format": "long",
+  "blueprint_id": "viral_phys_09_fastest_slide",
+  "category": "Calculus & Physics Visual",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DATA ILLUSION",
-    "focal_label": "TREND FLIPS!",
-    "sub_tag": "SIMPSON'S PARADOX",
-    "theme": "split_red_green",
-    "visual_type": "simpsons_paradox"
+    "badge_top": "FASTEST PATH?",
+    "focal_label": "CURVE WINS!",
+    "sub_tag": "GRAVITY PARADOX",
+    "theme": "purple_cyan",
+    "visual_type": "brachistochrone_race"
   },
-  "title": "How Statistics Completely Flip Upside Down! #Shorts",
-  "short_hook": "Player A beats Player B in both seasons\u2014yet Player B has the higher total average!",
+  "title": "Why a Curved Slide Beats a Straight Line Under Gravity (Brachistochrone)",
+  "short_hook": "Two balls roll from A to B under gravity. Why does the longer curved track win?",
   "desmos_expressions": [
-    "y_1 ~ m_1 x_1 + b_1",
-    "y_2 ~ m_2 x_2 + b_2"
+    "y = -x",
+    "(t - sin(t), -(1 - cos(t)))"
   ],
   "stages": [
     {
-      "stage_title": "The Batting Average Paradox",
-      "problem": "Player A has a higher batting average than Player B in Year 1 AND in Year 2. Can Player B still win overall?",
-      "trap": "Assuming weighted averages preserve the order of both individual seasons.",
-      "proof": "YES! Suppose in Year 1, Player A hits 20/100 (20%) while Player B hits 1/10 (10%)\u2014A wins Year 1! In Year 2, Player A hits 9/10 (90%) while Player B hits 80/100 (80%)\u2014A wins Year 2 too! Yet across both seasons combined, A has 29/110 (26.4%) while B has 81/110 (73.6%)!",
-      "visual_mode": "simpsons_paradox",
+      "stage_title": "The Straight Line vs Cycloid Race",
+      "problem": "Between point A (0, 2) and point B (pi, 0), which slide gets a marble there fastest?",
+      "trap": "Assuming the shortest distance (straight line) must take the shortest time.",
+      "proof": "Time = Distance / Speed! By dropping steeply at the very beginning, the cycloid gains huge early kinetic velocity, outrunning the straight-line marble effortlessly.",
+      "visual_mode": "brachistochrone_race",
       "params": {}
     },
     {
-      "stage_title": "Exact Verified Numbers: Test Pass Rate Example",
-      "problem": "Group A scores 9/10 (90%) Easy, 20/100 (20%) Hard = 29/110 (26.4%). Group B scores 80/100 (80%) Easy, 1/10 (10%) Hard = 81/110 (73.6%).",
-      "trap": "Comparing raw aggregate totals without checking the confounding variable (difficulty mix).",
-      "proof": "Group A beats Group B in BOTH Easy (90% > 80%) and Hard (20% > 10%), yet Group B wins overall (73.6% vs 26.4%) because Group B took mostly Easy tests!",
-      "visual_mode": "simpsons_paradox",
+      "stage_title": "Why a Vertical Drop + Flat Track Still Loses",
+      "problem": "If early speed is good, why not drop straight down first and then go horizontal?",
+      "trap": "Optimizing initial speed while ignoring the huge extra path length.",
+      "proof": "A sharp 90-degree drop creates too much total distance. The optimal trade-off found by Bernoulli via Calculus of Variations is the Cycloid.",
+      "visual_mode": "brachistochrone_race",
       "params": {}
     },
     {
-      "stage_title": "Desmos Regression Reversal Visual",
-      "problem": "Plot two negatively sloped clusters in Desmos and run one combined linear regression.",
-      "trap": "Running one global regression line across hidden subgroups.",
-      "proof": "Each subgroup slopes downward individually, while the combined regression line tilts sharply upward across the gap.",
-      "visual_mode": "simpsons_paradox",
+      "stage_title": "Graphing the Cycloid Parametrically in Desmos",
+      "problem": "Plot x(t) = R(t - sin t), y(t) = -R(1 - cos t) from t = 0 to pi.",
+      "trap": "Trying to write y explicitly as a function of x.",
+      "proof": "Desmos plots parametric tuples (t - sin(t), -(1 - cos(t))) natively\u2014the exact path traced by a point on a rolling wheel.",
+      "visual_mode": "brachistochrone_race",
       "params": {}
     },
     {
-      "stage_title": "AP Statistics Exam Warning: Lurking Variables",
-      "problem": "How does College Board test Simpson's Paradox on AP Stats FRQs?",
-      "trap": "Reporting correlation without checking two-way table disaggregation.",
-      "proof": "Always segment two-way tables by confounding variables before drawing conclusions.",
-      "visual_mode": "simpsons_paradox",
+      "stage_title": "The Tautochrone Secret: Equal Time from Anywhere",
+      "problem": "Drop two marbles at different heights on the same cycloid ramp.",
+      "trap": "Expecting the higher marble to arrive later.",
+      "proof": "Astonishingly, both marbles reach the bottom at the EXACT same instant\u2014making the cycloid both the fastest curve and an equal-time pendulum!",
+      "visual_mode": "brachistochrone_race",
       "params": {}
     },
     {
-      "stage_title": "3-Step Defense Against Misleading Charts",
-      "problem": "How to spot Simpson's Paradox in real news & business dashboards.",
-      "trap": "Trusting aggregated KPIs blindly.",
-      "proof": "Check subgroup sizes, look for lurking variables, and never average percentages directly without weights.",
-      "visual_mode": "simpsons_paradox",
+      "stage_title": "Real-World Engineering Applications",
+      "problem": "Where does this 1696 math duel appear today?",
+      "trap": "Thinking it is only a textbook curiosity.",
+      "proof": "Used in skatepark half-pipes, rollercoaster launch drops, and optical light refraction (Snell's Law).",
+      "visual_mode": "brachistochrone_race",
       "params": {}
     }
   ],
@@ -68,19 +68,23 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 101992988,
-    "likes": 945817,
+    "views": 102495990,
+    "likes": 947979,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "simpson paradox in data science",
-    "simpson\u2019s paradox",
-    "simpson's paradox",
-    "simpson's paradox explained",
-    "simpson's paradox statistics"
+    "brachistochrone curve explained",
+    "brachistochrone curve",
+    "brachistochrone curve proof",
+    "brachistochrone curve derivation",
+    "brachistochrone curve vsauce"
   ],
   "chapters": [
-    "00:00 - The Batting Average Paradox"
+    "00:00 - The Straight Line vs Cycloid Race",
+    "00:53 - Why a Vertical Drop + Flat Track Still Loses",
+    "01:43 - Graphing the Cycloid Parametrically in Desmos",
+    "02:36 - The Tautochrone Secret: Equal Time from Anywhere",
+    "03:24 - Real-World Engineering Applications"
   ]
 }
