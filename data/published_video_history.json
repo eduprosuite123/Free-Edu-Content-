@@ -44,7 +44,8 @@
     "short_night_trap_009_h26",
     "viral_phys_09_fastest_slide",
     "short_aft_desmos3d_ep011",
-    "viral_stat_12_simpsons_paradox"
+    "viral_stat_12_simpsons_paradox",
+    "short_night_quad_010"
   ],
   "records": [
     {
@@ -347,6 +348,13 @@
       "blueprint_id": "viral_phys_09_fastest_slide",
       "video_id": "VtX2GXuf6kg",
       "title": "Why a Curved Slide Beats a Straight Line Under Gravity (Brachistochrone)"
+    },
+    {
+      "published_at_utc": "2026-12-19T16:39:49.453826+00:00",
+      "format": "short",
+      "blueprint_id": "short_night_quad_010",
+      "video_id": "RZSlxa5wDHc",
+      "title": "Solve x^2-28x+192=0 in 5 Seconds! #Shorts"
     }
   ]
 }
