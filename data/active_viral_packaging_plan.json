@@ -1,87 +1,66 @@
 {
-  "generated_at_utc": "2026-12-18T13:48:19.016059+00:00",
-  "format": "long",
-  "blueprint_id": "viral_alg_07_quadratic_hack",
-  "category": "Algebra & Desmos Hack",
+  "generated_at_utc": "2026-12-19T04:19:23.572612+00:00",
+  "format": "short",
+  "blueprint_id": "viral_stat_12_simpsons_paradox",
+  "category": "Statistics & Data Paradox",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "STOP USING THIS",
-    "focal_label": "x\u00b2-10x+21",
-    "sub_tag": "5-SEC SYMMETRY",
-    "theme": "gold_navy",
-    "visual_type": "parabola_symmetry"
+    "badge_top": "DATA ILLUSION",
+    "focal_label": "TREND FLIPS!",
+    "sub_tag": "SIMPSON'S PARADOX",
+    "theme": "split_red_green",
+    "visual_type": "simpsons_paradox"
   },
-  "title": "Why You Never Need the Quadratic Formula Again (Symmetry + Desmos)",
-  "short_hook": "Forget memorizing -b \u00b1 sqrt(b^2 - 4ac)! Use parabola symmetry instead.",
+  "title": "How Statistics Completely Flip Upside Down! #Shorts",
+  "short_hook": "Player A beats Player B in both seasons\u2014yet Player B has the higher total average!",
   "desmos_expressions": [
-    "y = x^2 - 10x + 21",
-    "x = 5",
-    "(3, 0), (7, 0)"
+    "y_1 ~ m_1 x_1 + b_1",
+    "y_2 ~ m_2 x_2 + b_2"
   ],
   "stages": [
     {
-      "stage_title": "Symmetry Method: Solve x^2 - 10x + 21 = 0",
-      "problem": "Find the roots of x^2 - 10x + 21 = 0 using only vertex symmetry.",
-      "trap": "Plugging into the full quadratic formula and computing discriminant steps.",
-      "proof": "The roots always average to -b/2 = 5! So the roots are (5 - u) and (5 + u). Their product must equal c = 21: (5 - u)(5 + u) = 25 - u^2 = 21 => u^2 = 4 => u = 2. Roots: 5 - 2 = 3 and 5 + 2 = 7!",
-      "visual_mode": "parabola_symmetry",
-      "params": {
-        "mid": 5,
-        "u": 2,
-        "c": 21
-      }
+      "stage_title": "The Batting Average Paradox",
+      "problem": "Player A has a higher batting average than Player B in Year 1 AND in Year 2. Can Player B still win overall?",
+      "trap": "Assuming weighted averages preserve the order of both individual seasons.",
+      "proof": "YES! Suppose in Year 1, Player A hits 20/100 (20%) while Player B hits 1/10 (10%)\u2014A wins Year 1! In Year 2, Player A hits 9/10 (90%) while Player B hits 80/100 (80%)\u2014A wins Year 2 too! Yet across both seasons combined, A has 29/110 (26.4%) while B has 81/110 (73.6%)!",
+      "visual_mode": "simpsons_paradox",
+      "params": {}
     },
     {
-      "stage_title": "Even When Roots Are Irrational: x^2 - 6x + 4 = 0",
-      "problem": "Solve x^2 - 6x + 4 = 0 with the exact same 2-line symmetry trick.",
-      "trap": "Getting messy fractions under the radical.",
-      "proof": "Midpoint is 3. (3 - u)(3 + u) = 4 => 9 - u^2 = 4 => u = sqrt(5). Roots: 3 \u00b1 sqrt(5) in 5 seconds!",
-      "visual_mode": "parabola_symmetry",
-      "params": {
-        "mid": 3,
-        "u": 2.236,
-        "c": 4
-      }
+      "stage_title": "Exact Verified Numbers: Test Pass Rate Example",
+      "problem": "Group A scores 9/10 (90%) Easy, 20/100 (20%) Hard = 29/110 (26.4%). Group B scores 80/100 (80%) Easy, 1/10 (10%) Hard = 81/110 (73.6%).",
+      "trap": "Comparing raw aggregate totals without checking the confounding variable (difficulty mix).",
+      "proof": "Group A beats Group B in BOTH Easy (90% > 80%) and Hard (20% > 10%), yet Group B wins overall (73.6% vs 26.4%) because Group B took mostly Easy tests!",
+      "visual_mode": "simpsons_paradox",
+      "params": {}
     },
     {
-      "stage_title": "Visualizing (m - u)(m + u) = c on Desmos",
-      "problem": "See why moving the vertex downward splits the x-intercepts symmetrically.",
-      "trap": "Treating roots and vertex as unrelated formulas.",
-      "proof": "The axis of symmetry x = m cuts the parabola down the middle, so both roots sit equidistant \u00b1u from m.",
-      "visual_mode": "parabola_symmetry",
-      "params": {
-        "mid": 5,
-        "u": 2,
-        "c": 21
-      }
+      "stage_title": "Desmos Regression Reversal Visual",
+      "problem": "Plot two negatively sloped clusters in Desmos and run one combined linear regression.",
+      "trap": "Running one global regression line across hidden subgroups.",
+      "proof": "Each subgroup slopes downward individually, while the combined regression line tilts sharply upward across the gap.",
+      "visual_mode": "simpsons_paradox",
+      "params": {}
     },
     {
-      "stage_title": "When Leading Coefficient a \u2260 1: 2x^2 - 12x + 10 = 0",
-      "problem": "Divide by 2 first, or slide across the vertex in Desmos.",
-      "trap": "Forgetting to divide c by a before taking product.",
-      "proof": "Dividing by 2 gives x^2 - 6x + 5 = 0. Midpoint 3: 9 - u^2 = 5 => u = 2 => roots 1 and 5.",
-      "visual_mode": "parabola_symmetry",
-      "params": {
-        "mid": 3,
-        "u": 2,
-        "c": 5
-      }
+      "stage_title": "AP Statistics Exam Warning: Lurking Variables",
+      "problem": "How does College Board test Simpson's Paradox on AP Stats FRQs?",
+      "trap": "Reporting correlation without checking two-way table disaggregation.",
+      "proof": "Always segment two-way tables by confounding variables before drawing conclusions.",
+      "visual_mode": "simpsons_paradox",
+      "params": {}
     },
     {
-      "stage_title": "Desmos Instant Root & Discriminant Check",
-      "problem": "How to tell if a quadratic has 0, 1, or 2 real roots instantly.",
-      "trap": "Sign errors inside b^2 - 4ac.",
-      "proof": "Graph y = ax^2 + bx + c in Desmos: 2 x-intercepts = 2 real roots; tangent vertex = 1 root; floating parabola = 0 real roots.",
-      "visual_mode": "parabola_symmetry",
-      "params": {
-        "mid": 5,
-        "u": 2,
-        "c": 21
-      }
+      "stage_title": "3-Step Defense Against Misleading Charts",
+      "problem": "How to spot Simpson's Paradox in real news & business dashboards.",
+      "trap": "Trusting aggregated KPIs blindly.",
+      "proof": "Check subgroup sizes, look for lurking variables, and never average percentages directly without weights.",
+      "visual_mode": "simpsons_paradox",
+      "params": {}
     }
   ],
   "competitor_reference": {
@@ -89,17 +68,19 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 101072634,
-    "likes": 941959,
+    "views": 101992988,
+    "likes": 945817,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [],
+  "autocomplete_keywords": [
+    "simpson paradox in data science",
+    "simpson\u2019s paradox",
+    "simpson's paradox",
+    "simpson's paradox explained",
+    "simpson's paradox statistics"
+  ],
   "chapters": [
-    "00:00 - Symmetry Method: Solve x^2 - 10x + 21 = 0",
-    "00:54 - Even When Roots Are Irrational: x^2 - 6x + 4 = 0",
-    "01:50 - Visualizing (m - u)(m + u) = c on Desmos",
-    "02:39 - When Leading Coefficient a \u2260 1: 2x^2 - 12x + 10 = 0",
-    "03:37 - Desmos Instant Root & Discriminant Check"
+    "00:00 - The Batting Average Paradox"
   ]
 }

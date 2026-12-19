@@ -42,7 +42,8 @@
     "short_aft_desmos3d_ep010",
     "short_night_trap_009_h26",
     "viral_phys_09_fastest_slide",
-    "short_aft_desmos3d_ep011"
+    "short_aft_desmos3d_ep011",
+    "viral_stat_12_simpsons_paradox"
   ],
   "records": [
     {
@@ -331,6 +332,13 @@
       "blueprint_id": "viral_alg_07_quadratic_hack",
       "video_id": "nwuxAL65fQk",
       "title": "Why You Never Need the Quadratic Formula Again (Symmetry + Desmos)"
+    },
+    {
+      "published_at_utc": "2026-12-19T04:19:58.117079+00:00",
+      "format": "short",
+      "blueprint_id": "viral_stat_12_simpsons_paradox",
+      "video_id": "bb9HdZmoeeI",
+      "title": "How Statistics Completely Flip Upside Down! #Shorts"
     }
   ]
 }
