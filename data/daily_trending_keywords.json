@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-19T13:18:23.013300+00:00",
+  "last_updated_utc": "2026-12-19T13:34:56.149155+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -29,9 +29,9 @@
         "conduit bending calculations",
         "electrician apprenticeship test study guide",
         "electrician apprenticeship aptitude test",
+        "electrician apprenticeship aptitude test study guide",
         "electrical apprenticeship assessment test",
-        "electrician apprenticeship test prep",
-        "electrician apprenticeship aptitude test study guide"
+        "electrician apprenticeship test prep"
       ],
       "top_hook": "Master Electrician Exam Prep 2026"
     },
@@ -79,9 +79,10 @@
         "epa 608 universal practice test",
         "epa certification test answers",
         "epa 608 type 2 practice test",
+        "epa 608 exam practice questions 1-100",
         "hvac vacuum micron gauge",
-        "hvac vacuum pump oil",
         "hvac vacuum pump maintenance",
+        "hvac vacuum pump oil",
         "epa 608 core test answers",
         "epa core test answers",
         "epa 608 exam practice questions",
@@ -110,7 +111,7 @@
       ],
       "youtube_queries": [
         "ap calculus fundamental theorem of calculus",
-        "calculus fundamental theorem of calculus"
+        "ap calc ab fundamental theorem of calculus"
       ],
       "top_hook": "Ap Calculus Ab Review Sheet Pdf"
     },
@@ -128,7 +129,6 @@
         "ap stats formula sheet given"
       ],
       "youtube_queries": [
-        "ap stats normal cdf",
         "stats hypothesis testing (p-value method)",
         "ap stats hypothesis testing review",
         "ap stats hypothesis testing"
@@ -150,8 +150,7 @@
         "programmatic seo with ai",
         "programmatic seo case study",
         "sitemap google search console",
-        "sitemap url google search console",
-        "submitting sitemap to google search console"
+        "sitemap url google search console"
       ],
       "top_hook": "Self Service Programmatic"
     }
