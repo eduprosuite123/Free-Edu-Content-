@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-19T01:28:48.385915+00:00",
+  "last_updated_utc": "2026-12-19T01:51:06.643377+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -24,9 +24,8 @@
         "journeyman electrician exam prep",
         "nec box fill calculations",
         "nec conduit fill calculations",
-        "box fill calculations mike holt",
+        "conduit bending formulas",
         "conduit bending calculations",
-        "conductor sizing and protection calculations",
         "electrician apprenticeship test study guide",
         "electrician apprenticeship aptitude test",
         "electrical apprenticeship assessment test",
@@ -55,7 +54,6 @@
         "journeyman plumber practice exam",
         "plumbing journeyman test prep",
         "journeyman plumbing test questions",
-        "plumbing 45 degree offset",
         "upc code problem",
         "upc number check digit",
         "upc code without sms",
@@ -83,9 +81,8 @@
         "hvac vacuum pump maintenance",
         "hvac vacuum pump oil",
         "epa 608 core test answers",
-        "epa core test answers",
-        "epa 608 exam practice questions",
-        "epa 608 type 1 test answers"
+        "epa 608 certification test answers",
+        "epa 608 core practice test"
       ],
       "top_hook": "Epa 608 Universal Practice Test Pdf"
     },
