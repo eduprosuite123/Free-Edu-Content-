@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-18T23:55:38.330067+00:00",
+  "last_updated_utc": "2026-12-19T01:28:48.385915+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -25,6 +25,8 @@
         "nec box fill calculations",
         "nec conduit fill calculations",
         "box fill calculations mike holt",
+        "conduit bending calculations",
+        "conductor sizing and protection calculations",
         "electrician apprenticeship test study guide",
         "electrician apprenticeship aptitude test",
         "electrical apprenticeship assessment test",
@@ -55,9 +57,9 @@
         "journeyman plumbing test questions",
         "plumbing 45 degree offset",
         "upc code problem",
+        "upc number check digit",
         "upc code without sms",
-        "upc code",
-        "what is upc code for sim"
+        "upc code"
       ],
       "top_hook": "Master Plumber Exam Study Guide"
     },
@@ -108,7 +110,8 @@
       ],
       "youtube_queries": [
         "ap calculus fundamental theorem of calculus",
-        "ap calc ab fundamental theorem of calculus"
+        "ap calc ab fundamental theorem of calculus",
+        "calculus fundamental theorem of calculus"
       ],
       "top_hook": "Ap Calculus Ab Review Sheet Pdf"
     },
