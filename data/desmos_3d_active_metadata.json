@@ -1,19 +1,17 @@
 {
-  "episode_number": 15,
-  "id": "ep015_hyperboloid_one_sheet",
-  "title": "Cooling Towers & Nuclear Reactors: Hyperboloid of One Sheet in Desmos",
-  "short_title": "Cooling Tower Math in Desmos #Shorts",
-  "file": "/home/runner/work/Free-Edu-Content-/Free-Edu-Content-/output/desmos_3d_episode_015_ep015_hyperboloid_one_sheet.mp4",
-  "description": "Cooling Towers & Nuclear Reactors: Hyperboloid of One Sheet in Desmos\n\nIn this Desmos 3D Masterclass, we explore 3D Wireframe & Mesh Engines using pure multivariable calculus and linear algebra inside the Desmos Graphing Calculator.\n\n\ud83d\udcd0 Mathematical Architecture:\n- Core Formula: \\frac{x^2}{a^2} + \\frac{y^2}{b^2} - \\frac{z^2}{c^2} = 1\n- Concepts: Doubly Ruled Cooling Tower, Hyperbolic Coordinates, Structural Engineering Math\n- Pedagogical Lesson: The hyperboloid of one sheet is used for power plant cooling towers because it is structurally rigid and can be constructed using straight structural steel beams along its ruling lines.\n\n\ud83d\udc49 Open & Explore Interactive Desmos Tools:\nhttps://eduprosuite.pro/\n\n#Desmos #Desmos3D #Calculus #LinearAlgebra #Mathematics #STEM #ComputerGraphics #MathVisualizer",
+  "episode_number": 16,
+  "id": "ep016_4d_tesseract_hypercube",
+  "title": "Graphing a 4D Hypercube (Tesseract) Inside 2D Desmos",
+  "short_title": "4D Tesseract in Desmos #Shorts",
+  "file": "/home/runner/work/Free-Edu-Content-/Free-Edu-Content-/output/desmos_3d_episode_016_ep016_4d_tesseract_hypercube.mp4",
+  "description": "Graphing a 4D Hypercube (Tesseract) Inside 2D Desmos\n\nIn this Desmos 3D Masterclass, we explore 4D Hyper-Dimensional Projections using pure multivariable calculus and linear algebra inside the Desmos Graphing Calculator.\n\n\ud83d\udcd0 Mathematical Architecture:\n- Core Formula: V \\in \\{-1, 1\\}^4; \\quad X_w' = X\\cos\\alpha - W\\sin\\alpha, \\quad W' = X\\sin\\alpha + W\\cos\\alpha; \\quad P_{\\text{3D}} = \\frac{K_w \\mathbf{v}}{W' + d_w}\n- Concepts: 4D Coordinates (x,y,z,w), 4D Rotation Planes (XW, ZW), Double Perspective Projection\n- Pedagogical Lesson: A 4D tesseract has 16 vertices, 32 edges, 24 square faces, and 8 cubic cells. Rotating in 4D occurs in planes (such as the XW plane) rather than around axes. Double perspective projection maps 4D to 3D, and 3D to 2D screen space.\n\n\ud83d\udc49 Open & Explore Interactive Desmos Tools:\nhttps://eduprosuite.pro/\n\n#Desmos #Desmos3D #Calculus #LinearAlgebra #Mathematics #STEM #ComputerGraphics #MathVisualizer",
   "tags": [
-    "desmos math",
-    "calculus visualizer",
-    "desmos 3d",
-    "quadric surface",
-    "stem education",
-    "cooling tower math",
-    "hyperboloid",
-    "structural engineering"
+    "4d tesseract",
+    "hypercube desmos",
+    "fourth dimension",
+    "4d math",
+    "tesseract rotation",
+    "linear algebra"
   ],
   "duration": 35.0
 }
