@@ -10,7 +10,8 @@
     "viral_alg_08_percent_paradox",
     "viral_geom_11_lunes_hippocrates",
     "viral_alg_07_quadratic_hack",
-    "viral_phys_09_fastest_slide"
+    "viral_phys_09_fastest_slide",
+    "viral_stat_12_simpsons_paradox"
   ],
   "published_ids_short": [
     "viral_geom_01_circle_radius",
@@ -371,6 +372,13 @@
       "blueprint_id": "short_aft_desmos3d_ep012",
       "video_id": "vV9yVtTvZdg",
       "title": "3D Icosahedron in Desmos #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-20T13:51:32.770242+00:00",
+      "format": "long",
+      "blueprint_id": "viral_stat_12_simpsons_paradox",
+      "video_id": "NIjqVnmFQ8c",
+      "title": "How Combining Two Falling Trends Makes Them Rise (Simpson's Paradox)"
     }
   ]
 }
