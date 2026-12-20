@@ -46,7 +46,8 @@
     "short_aft_desmos3d_ep011",
     "viral_stat_12_simpsons_paradox",
     "short_night_quad_010",
-    "short_morn_semi_013_r40"
+    "short_morn_semi_013_r40",
+    "short_aft_desmos3d_ep012"
   ],
   "records": [
     {
@@ -363,6 +364,13 @@
       "blueprint_id": "short_morn_semi_013_r40",
       "video_id": "PWyyiUskE7Y",
       "title": "Square Inside Semicircle (R=40) #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-20T09:47:13.159446+00:00",
+      "format": "short",
+      "blueprint_id": "short_aft_desmos3d_ep012",
+      "video_id": "vV9yVtTvZdg",
+      "title": "3D Icosahedron in Desmos #Shorts"
     }
   ]
 }
