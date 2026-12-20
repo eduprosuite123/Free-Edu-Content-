@@ -45,7 +45,8 @@
     "viral_phys_09_fastest_slide",
     "short_aft_desmos3d_ep011",
     "viral_stat_12_simpsons_paradox",
-    "short_night_quad_010"
+    "short_night_quad_010",
+    "short_morn_semi_013_r40"
   ],
   "records": [
     {
@@ -355,6 +356,13 @@
       "blueprint_id": "short_night_quad_010",
       "video_id": "RZSlxa5wDHc",
       "title": "Solve x^2-28x+192=0 in 5 Seconds! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-20T04:20:37.713267+00:00",
+      "format": "short",
+      "blueprint_id": "short_morn_semi_013_r40",
+      "video_id": "PWyyiUskE7Y",
+      "title": "Square Inside Semicircle (R=40) #Shorts"
     }
   ]
 }

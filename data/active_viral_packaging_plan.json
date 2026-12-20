@@ -1,36 +1,35 @@
 {
-  "generated_at_utc": "2026-12-19T16:39:15.025743+00:00",
+  "generated_at_utc": "2026-12-20T04:20:07.803248+00:00",
   "format": "short",
-  "blueprint_id": "short_night_quad_010",
-  "category": "SAT Algebra Hack",
+  "blueprint_id": "short_morn_semi_013_r40",
+  "category": "Geometry Puzzle",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "5-SEC SAT HACK",
-    "focal_label": "x^2-28x+192",
-    "sub_tag": "NO FORMULA!",
-    "theme": "emerald_dark",
-    "visual_type": "parabola_symmetry"
+    "badge_top": "10-SEC PUZZLE",
+    "focal_label": "AREA = ?",
+    "sub_tag": "R = 40",
+    "theme": "gold_navy",
+    "visual_type": "square_in_semicircle"
   },
-  "title": "Solve x^2-28x+192=0 in 5 Seconds! #Shorts",
-  "short_hook": "Solve x squared minus 28 x plus 192 equals 0 without the quadratic formula!",
+  "title": "Square Inside Semicircle (R=40) #Shorts",
+  "short_hook": "A square sits inside a semicircle of radius 40. What is its exact area?",
   "desmos_expressions": [
-    "y = x^2 - 28x + 192"
+    "x^2 + y^2 = 1600 {y >= 0}"
   ],
   "stages": [
     {
-      "stage_title": "Symmetry Quadratic Trick",
-      "problem": "Solve x^2 - 28x + 192 = 0 in 5 seconds.",
-      "trap": "Plugging huge numbers into b^2 - 4ac.",
-      "proof": "Midpoint is 14. Solve (14-u)(14+u) = 192, so 196 - u^2 = 192, giving u = 2. Roots are 12 and 16!",
-      "visual_mode": "parabola_symmetry",
+      "stage_title": "Semicircle Square R=40",
+      "problem": "A square is inscribed in a semicircle of radius R = 40. Find the exact area of the square.",
+      "trap": "Solving for irrational side length s first.",
+      "proof": "From (s/2)^2 + s^2 = R^2, we get (5/4)*s^2 = 40^2. Thus Area = s^2 = 0.8 * 1600 = 1280!",
+      "visual_mode": "square_in_semicircle",
       "params": {
-        "mid": 14,
-        "u": 2,
-        "c": 192
+        "R": 40,
+        "area": 1280
       }
     }
   ],
@@ -39,13 +38,17 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 102684494,
-    "likes": 948784,
+    "views": 103062068,
+    "likes": 950139,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [],
+  "autocomplete_keywords": [
+    "square inscribed in a triangle",
+    "construct square inscribed in a circle",
+    "square inscribed in a circle"
+  ],
   "chapters": [
-    "00:00 - Symmetry Quadratic Trick"
+    "00:00 - Semicircle Square R=40"
   ]
 }
