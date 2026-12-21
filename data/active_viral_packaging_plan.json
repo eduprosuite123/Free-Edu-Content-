@@ -1,54 +1,35 @@
 {
-  "generated_at_utc": "2026-12-21T13:57:16.557331+00:00",
-  "format": "long",
-  "blueprint_id": "desmos3d_long_ep005",
-  "category": "3D Wireframe & Mesh Engines",
+  "generated_at_utc": "2026-12-21T16:50:26.503280+00:00",
+  "format": "short",
+  "blueprint_id": "short_night_oly_011_base5",
+  "category": "Olympiad Math",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DESMOS 3D HACK",
-    "focal_label": "PURE MATH",
-    "sub_tag": "POLYHEDRAL VERT",
-    "theme": "cyan_red",
-    "visual_type": "desmos_3d_parametric"
+    "badge_top": "OLYMPIAD HACK",
+    "focal_label": "5^x+25^x",
+    "sub_tag": "GOLDEN RATIO",
+    "theme": "purple_cyan",
+    "visual_type": "exponential_olympiad"
   },
-  "title": "I Built an Interactive 3D Wireframe Cube with Sliders in Desmos (Full Visual & Equation Breakdo",
-  "short_hook": "Watch how pure calculus builds 3D Cube inside Desmos!",
+  "title": "Olympiad Hack: 5^x + 25^x = 125^x! #Shorts",
+  "short_hook": "Can you solve 5 to the x plus 25 to the x equals 125 to the x?",
   "desmos_expressions": [
-    "V = [(-1,-1,-1), (1,-1,-1), (1,1,-1), (-1,1,-1), (-1,-1,1), (1,-1,1), (1,1,1), (-1,1,1)]"
+    "y = 5^x + 25^x",
+    "y = 125^x"
   ],
   "stages": [
     {
-      "stage_title": "Visual Challenge: 3D Cube",
-      "problem": "How can we project 3D Cube onto a 2D Desmos plane using pure equations?",
-      "trap": "Trying to draw 3D surfaces manually without parametric angles and rotation matrices.",
-      "proof": "A cube consists of 8 vertices and 12 connecting edges. Graphing it in Desmos requires parametric line interpolation between adjacent vertices followed by 3D rotation matrix multiplication.",
-      "visual_mode": "desmos_3d_parametric",
+      "stage_title": "Base-5 Golden Ratio Trick",
+      "problem": "Solve 5^x + 25^x = 125^x for real x.",
+      "trap": "Taking logs across a sum instead of dividing by the smallest exponential term.",
+      "proof": "Divide by 5^x to get 1 + 5^x = (5^x)^2. So 5^x = phi (Golden Ratio), giving x = log base 5 of phi \u2248 0.299!",
+      "visual_mode": "exponential_olympiad",
       "params": {
-        "seed": 5
-      }
-    },
-    {
-      "stage_title": "Step 2: Core Parametric & Rotation Equations",
-      "problem": "Examine the key math concepts behind Episode 5: Polyhedral Vertices, Edge Connectivity Matrices, Homogeneous Coordinates.",
-      "trap": "Forgetting perspective depth scaling (Z + K2) when rotating around X and Z axes.",
-      "proof": "Every three-dimensional video game engine begins with a cube. In Desmos, we define the eight vertices of the unit cube and interpolate the twelve connecting edges using parametric segments. As we adjust the rotation sliders, witness how matrix multiplication transforms rigid body geometry in real time.",
-      "visual_mode": "desmos_3d_parametric",
-      "params": {
-        "seed": 12
-      }
-    },
-    {
-      "stage_title": "Step 3: Interactive Slider & Exam Intuition",
-      "problem": "How does changing parameters A and B transform the projected geometry?",
-      "trap": "Treating 3D projections as static drawings instead of dynamic matrix transformations.",
-      "proof": "Animating rotation sliders A and B reveals hidden symmetries, intersections, and curvature properties immediately.",
-      "visual_mode": "desmos_3d_parametric",
-      "params": {
-        "seed": 18
+        "x_sol": 0.299
       }
     }
   ],
@@ -57,18 +38,17 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 103917675,
-    "likes": 953041,
+    "views": 103994377,
+    "likes": 953348,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "desmos 3d graph",
-    "desmos 3d"
+    "math olympiad exponential equation",
+    "olympiad problems maths",
+    "olympiad mathematics grade 8"
   ],
   "chapters": [
-    "00:00 - Visual Challenge: 3D Cube",
-    "00:52 - Step 2: Core Parametric & Rotation Equations",
-    "01:59 - Step 3: Interactive Slider & Exam Intuition"
+    "00:00 - Base-5 Golden Ratio Trick"
   ]
 }
