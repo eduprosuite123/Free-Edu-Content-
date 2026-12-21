@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-21T13:54:55.258555+00:00",
+  "last_updated_utc": "2026-12-21T14:24:27.396975+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -66,6 +66,10 @@
     "hvac": {
       "badge": "EPA 608 HVAC CERTIFICATION",
       "google_queries": [
+        "epa 608 universal practice test pdf",
+        "epa 608 universal practice exam",
+        "epa 608 universal practice test free",
+        "epa 608 universal practice test",
         "evacuation microns",
         "hvac vacuum micron chart",
         "how many microns should a system be evacuated",
@@ -84,7 +88,7 @@
         "epa 608 exam practice questions",
         "epa 608 type 1 test answers"
       ],
-      "top_hook": "Evacuation Microns"
+      "top_hook": "Epa 608 Universal Practice Test Pdf"
     },
     "ap_calculus": {
       "badge": "AP CALCULUS AB/BC SCORE 5",
@@ -114,6 +118,10 @@
     "ap_statistics": {
       "badge": "AP STATISTICS SCORE 5",
       "google_queries": [
+        "ap stats normalcdf",
+        "ap stats invnorm",
+        "ap statistics normal cdf calculator",
+        "how to use normalcdf on ti 84 ap stats video",
         "ap stats formula sheet explained",
         "ap stats formula sheet guide",
         "ap stats formula sheet review",
@@ -126,7 +134,7 @@
         "ap stats hypothesis testing review",
         "ap stats hypothesis testing"
       ],
-      "top_hook": "Ap Stats Formula Sheet Explained"
+      "top_hook": "Ap Stats Normalcdf"
     },
     "gitseo": {
       "badge": "GITSEO PROGRAMMATIC ENGINE",
