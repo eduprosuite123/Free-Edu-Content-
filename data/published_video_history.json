@@ -49,7 +49,8 @@
     "short_night_quad_010",
     "short_morn_semi_013_r40",
     "short_aft_desmos3d_ep012",
-    "short_morn_circle_014_2x1_r5"
+    "short_morn_circle_014_2x1_r5",
+    "short_aft_desmos3d_ep013"
   ],
   "records": [
     {
@@ -387,6 +388,13 @@
       "blueprint_id": "short_morn_circle_014_2x1_r5",
       "video_id": "mPUD8W8P-Jo",
       "title": "Find Radius R (2x1 Corner Puzzle #14) #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-21T10:11:53.164345+00:00",
+      "format": "short",
+      "blueprint_id": "short_aft_desmos3d_ep013",
+      "video_id": "mxjwZvSXxVE",
+      "title": "Catenoid in Desmos #Shorts"
     }
   ]
 }

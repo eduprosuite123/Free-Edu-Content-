@@ -1,36 +1,37 @@
 {
-  "generated_at_utc": "2026-12-21T04:40:22.750965+00:00",
+  "generated_at_utc": "2026-12-21T10:11:21.171383+00:00",
   "format": "short",
-  "blueprint_id": "short_morn_circle_014_2x1_r5",
-  "category": "Geometry Puzzle",
+  "blueprint_id": "short_aft_desmos3d_ep013",
+  "category": "Desmos 3D Art",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "99% FAIL THIS",
-    "focal_label": "R = ?",
-    "sub_tag": "2x1 CORNER",
-    "theme": "red_gold",
-    "visual_type": "corner_rectangle_circle"
+    "badge_top": "DESMOS 3D",
+    "focal_label": "WATCH THIS!",
+    "sub_tag": "CATENARY ROTATI",
+    "theme": "purple_cyan",
+    "visual_type": "desmos_3d_parametric"
   },
-  "title": "Find Radius R (2x1 Corner Puzzle #14) #Shorts",
-  "short_hook": "A 2 by 1 rectangle sits in the corner. Find circle radius R in 10 seconds!",
+  "title": "Catenoid in Desmos #Shorts",
+  "short_hook": "Watch how pure calculus builds Catenoid in Desmos!",
   "desmos_expressions": [
-    "(x - 5)^2 + (y - 5)^2 = 25"
+    "c = 1.5",
+    "u = [-2, -1.8 ... 2]",
+    "v = [0, 0.2 ... 2\\pi]",
+    "x(u, v) = c \\cosh(u / c)\\cos(v)"
   ],
   "stages": [
     {
-      "stage_title": "Corner 2x1 Circle Puzzle",
-      "problem": "A 2 by 1 rectangle sits in the corner of a square. A tangent circle passes through (2, 1). Find radius R.",
-      "trap": "Guessing R by eye instead of drawing the right triangle to center (R, R).",
-      "proof": "By Pythagoras: (R - 2)^2 + (R - 1)^2 = R^2. Expanding gives the 3-4-5 right triangle, so R = 5!",
-      "visual_mode": "corner_rectangle_circle",
+      "stage_title": "Catenoid",
+      "problem": "How does Desmos plot Catenoid using parametric equations?",
+      "trap": "Assuming graphing calculators only draw flat 2D functions.",
+      "proof": "The catenoid was proven by Leonhard Euler in 1744 to be the only non-planar minimal surface of revolution. It minimizes surface area between two coaxial circular rings.",
+      "visual_mode": "desmos_3d_parametric",
       "params": {
-        "w": 2,
-        "h": 1,
-        "R": 5
+        "seed": 13
       }
     }
   ],
@@ -39,15 +40,17 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 103820720,
-    "likes": 952590,
+    "views": 103872307,
+    "likes": 952795,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "geometry circle and triangle"
+    "desmos 3d graph",
+    "desmos 3d",
+    "desmos 3d tutorial"
   ],
   "chapters": [
-    "00:00 - Corner 2x1 Circle Puzzle"
+    "00:00 - Catenoid"
   ]
 }
