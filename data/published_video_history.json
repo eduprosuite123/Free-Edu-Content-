@@ -11,7 +11,8 @@
     "viral_geom_11_lunes_hippocrates",
     "viral_alg_07_quadratic_hack",
     "viral_phys_09_fastest_slide",
-    "viral_stat_12_simpsons_paradox"
+    "viral_stat_12_simpsons_paradox",
+    "desmos3d_long_ep005"
   ],
   "published_ids_short": [
     "viral_geom_01_circle_radius",
@@ -395,6 +396,13 @@
       "blueprint_id": "short_aft_desmos3d_ep013",
       "video_id": "mxjwZvSXxVE",
       "title": "Catenoid in Desmos #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-21T13:58:58.806507+00:00",
+      "format": "long",
+      "blueprint_id": "desmos3d_long_ep005",
+      "video_id": "PniVr2EvOTA",
+      "title": "I Built an Interactive 3D Wireframe Cube with Sliders in Desmos (Full Visual & Equation Breakdo"
     }
   ]
 }

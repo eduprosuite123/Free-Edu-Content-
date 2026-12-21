@@ -1,37 +1,54 @@
 {
-  "generated_at_utc": "2026-12-21T10:11:21.171383+00:00",
-  "format": "short",
-  "blueprint_id": "short_aft_desmos3d_ep013",
-  "category": "Desmos 3D Art",
+  "generated_at_utc": "2026-12-21T13:57:16.557331+00:00",
+  "format": "long",
+  "blueprint_id": "desmos3d_long_ep005",
+  "category": "3D Wireframe & Mesh Engines",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DESMOS 3D",
-    "focal_label": "WATCH THIS!",
-    "sub_tag": "CATENARY ROTATI",
-    "theme": "purple_cyan",
+    "badge_top": "DESMOS 3D HACK",
+    "focal_label": "PURE MATH",
+    "sub_tag": "POLYHEDRAL VERT",
+    "theme": "cyan_red",
     "visual_type": "desmos_3d_parametric"
   },
-  "title": "Catenoid in Desmos #Shorts",
-  "short_hook": "Watch how pure calculus builds Catenoid in Desmos!",
+  "title": "I Built an Interactive 3D Wireframe Cube with Sliders in Desmos (Full Visual & Equation Breakdo",
+  "short_hook": "Watch how pure calculus builds 3D Cube inside Desmos!",
   "desmos_expressions": [
-    "c = 1.5",
-    "u = [-2, -1.8 ... 2]",
-    "v = [0, 0.2 ... 2\\pi]",
-    "x(u, v) = c \\cosh(u / c)\\cos(v)"
+    "V = [(-1,-1,-1), (1,-1,-1), (1,1,-1), (-1,1,-1), (-1,-1,1), (1,-1,1), (1,1,1), (-1,1,1)]"
   ],
   "stages": [
     {
-      "stage_title": "Catenoid",
-      "problem": "How does Desmos plot Catenoid using parametric equations?",
-      "trap": "Assuming graphing calculators only draw flat 2D functions.",
-      "proof": "The catenoid was proven by Leonhard Euler in 1744 to be the only non-planar minimal surface of revolution. It minimizes surface area between two coaxial circular rings.",
+      "stage_title": "Visual Challenge: 3D Cube",
+      "problem": "How can we project 3D Cube onto a 2D Desmos plane using pure equations?",
+      "trap": "Trying to draw 3D surfaces manually without parametric angles and rotation matrices.",
+      "proof": "A cube consists of 8 vertices and 12 connecting edges. Graphing it in Desmos requires parametric line interpolation between adjacent vertices followed by 3D rotation matrix multiplication.",
       "visual_mode": "desmos_3d_parametric",
       "params": {
-        "seed": 13
+        "seed": 5
+      }
+    },
+    {
+      "stage_title": "Step 2: Core Parametric & Rotation Equations",
+      "problem": "Examine the key math concepts behind Episode 5: Polyhedral Vertices, Edge Connectivity Matrices, Homogeneous Coordinates.",
+      "trap": "Forgetting perspective depth scaling (Z + K2) when rotating around X and Z axes.",
+      "proof": "Every three-dimensional video game engine begins with a cube. In Desmos, we define the eight vertices of the unit cube and interpolate the twelve connecting edges using parametric segments. As we adjust the rotation sliders, witness how matrix multiplication transforms rigid body geometry in real time.",
+      "visual_mode": "desmos_3d_parametric",
+      "params": {
+        "seed": 12
+      }
+    },
+    {
+      "stage_title": "Step 3: Interactive Slider & Exam Intuition",
+      "problem": "How does changing parameters A and B transform the projected geometry?",
+      "trap": "Treating 3D projections as static drawings instead of dynamic matrix transformations.",
+      "proof": "Animating rotation sliders A and B reveals hidden symmetries, intersections, and curvature properties immediately.",
+      "visual_mode": "desmos_3d_parametric",
+      "params": {
+        "seed": 18
       }
     }
   ],
@@ -40,17 +57,18 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 103872307,
-    "likes": 952795,
+    "views": 103917675,
+    "likes": 953041,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
     "desmos 3d graph",
-    "desmos 3d",
-    "desmos 3d tutorial"
+    "desmos 3d"
   ],
   "chapters": [
-    "00:00 - Catenoid"
+    "00:00 - Visual Challenge: 3D Cube",
+    "00:52 - Step 2: Core Parametric & Rotation Equations",
+    "01:59 - Step 3: Interactive Slider & Exam Intuition"
   ]
 }

@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-21T10:11:21.171383+00:00",
-  "format": "short",
-  "selected_blueprint_id": "short_aft_desmos3d_ep013",
+  "generated_at_utc": "2026-12-21T13:57:16.557331+00:00",
+  "format": "long",
+  "selected_blueprint_id": "desmos3d_long_ep005",
   "top_competitor_outliers": [
     {
       "query": "viral math puzzle geometry",
       "video_id": "ZzrViqtQ3qk",
       "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
       "channel": "Jashu Teacher ",
-      "views": 103872307,
-      "likes": 952795,
+      "views": 103917675,
+      "likes": 953041,
       "duration": "PT47S",
       "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
     },
@@ -18,8 +18,8 @@
       "video_id": "8tXWDZxxjQg",
       "title": "Make it 150/innovative teaching idea #youtubeshorts #viral #brainlearning #maths #education #shorts",
       "channel": "study with dk sir 1988",
-      "views": 23304500,
-      "likes": 90920,
+      "views": 23354645,
+      "likes": 91153,
       "duration": "PT25S",
       "thumbnail_url": "https://i.ytimg.com/vi/8tXWDZxxjQg/maxresdefault.jpg"
     },
@@ -28,7 +28,7 @@
       "video_id": "qhdeTZlKUac",
       "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
       "channel": "UNIVEA",
-      "views": 9254382,
+      "views": 9254423,
       "likes": 122012,
       "duration": "PT40S",
       "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
@@ -38,7 +38,7 @@
       "video_id": "GubTciHY_K4",
       "title": "Worlds Hardest Geometry Dash Math Equation! \ud83d\ude31\ud83e\udd14",
       "channel": "ItzBran",
-      "views": 9214674,
+      "views": 9214677,
       "likes": 132994,
       "duration": "PT19S",
       "thumbnail_url": "https://i.ytimg.com/vi/GubTciHY_K4/maxresdefault.jpg"
@@ -48,8 +48,8 @@
       "video_id": "rpxC-g247fU",
       "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
       "channel": "Yoru ",
-      "views": 3519568,
-      "likes": 224334,
+      "views": 3519814,
+      "likes": 224337,
       "duration": "PT14S",
       "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
@@ -58,8 +58,8 @@
       "video_id": "rpxC-g247fU",
       "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
       "channel": "Yoru ",
-      "views": 3519568,
-      "likes": 224334,
+      "views": 3519814,
+      "likes": 224337,
       "duration": "PT14S",
       "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
@@ -68,8 +68,8 @@
       "video_id": "Rb5oK6xea0U",
       "title": "A Triangle With Four Sides?",
       "channel": "Lingualin",
-      "views": 2799899,
-      "likes": 52608,
+      "views": 2800121,
+      "likes": 52612,
       "duration": "PT37S",
       "thumbnail_url": "https://i.ytimg.com/vi/Rb5oK6xea0U/maxresdefault.jpg"
     },
@@ -78,8 +78,8 @@
       "video_id": "-pGNBb8M3LQ",
       "title": "A Beginner's Guide to Desmos on the SAT Math",
       "channel": "LearnSATMath",
-      "views": 2715877,
-      "likes": 122792,
+      "views": 2715928,
+      "likes": 122795,
       "duration": "PT17M4S",
       "thumbnail_url": "https://i.ytimg.com/vi/-pGNBb8M3LQ/maxresdefault.jpg"
     },
@@ -88,8 +88,8 @@
       "video_id": "1bTkbmHx944",
       "title": "All of SAT Math Explained in 26 Minutes",
       "channel": "LearnSATMath",
-      "views": 2338262,
-      "likes": 83331,
+      "views": 2338419,
+      "likes": 83334,
       "duration": "PT26M50S",
       "thumbnail_url": "https://i.ytimg.com/vi/1bTkbmHx944/maxresdefault.jpg"
     },
@@ -98,8 +98,8 @@
       "video_id": "emBwZmXgA6Q",
       "title": "Desmos Music",
       "channel": "Andy Math",
-      "views": 2244260,
-      "likes": 107687,
+      "views": 2244364,
+      "likes": 107689,
       "duration": "PT58S",
       "thumbnail_url": "https://i.ytimg.com/vi/emBwZmXgA6Q/maxresdefault.jpg"
     }
@@ -107,8 +107,7 @@
   "youtube_autocomplete_suggestions": {
     "desmos 3d math visualization": [
       "desmos 3d graph",
-      "desmos 3d",
-      "desmos 3d tutorial"
+      "desmos 3d"
     ],
     "desmos math trick": [
       "desmos math tricks",
@@ -121,7 +120,7 @@
     "viral math puzzle geometry": [
       "viral math puzzle",
       "puzzles and brain teasers",
-      "math puzzles and riddles",
+      "puzzles and riddles in maths",
       "puzzles or riddles"
     ]
   },
