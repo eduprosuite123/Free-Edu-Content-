@@ -1,66 +1,37 @@
 {
-  "generated_at_utc": "2026-12-20T13:48:44.459355+00:00",
-  "format": "long",
-  "blueprint_id": "viral_stat_12_simpsons_paradox",
-  "category": "Statistics & Data Paradox",
+  "generated_at_utc": "2026-12-21T04:40:22.750965+00:00",
+  "format": "short",
+  "blueprint_id": "short_morn_circle_014_2x1_r5",
+  "category": "Geometry Puzzle",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DATA ILLUSION",
-    "focal_label": "TREND FLIPS!",
-    "sub_tag": "SIMPSON'S PARADOX",
-    "theme": "split_red_green",
-    "visual_type": "simpsons_paradox"
+    "badge_top": "99% FAIL THIS",
+    "focal_label": "R = ?",
+    "sub_tag": "2x1 CORNER",
+    "theme": "red_gold",
+    "visual_type": "corner_rectangle_circle"
   },
-  "title": "How Combining Two Falling Trends Makes Them Rise (Simpson's Paradox)",
-  "short_hook": "Player A beats Player B in both seasons\u2014yet Player B has the higher total average!",
+  "title": "Find Radius R (2x1 Corner Puzzle #14) #Shorts",
+  "short_hook": "A 2 by 1 rectangle sits in the corner. Find circle radius R in 10 seconds!",
   "desmos_expressions": [
-    "y_1 ~ m_1 x_1 + b_1",
-    "y_2 ~ m_2 x_2 + b_2"
+    "(x - 5)^2 + (y - 5)^2 = 25"
   ],
   "stages": [
     {
-      "stage_title": "The Batting Average Paradox",
-      "problem": "Player A has a higher batting average than Player B in Year 1 AND in Year 2. Can Player B still win overall?",
-      "trap": "Assuming weighted averages preserve the order of both individual seasons.",
-      "proof": "YES! Suppose in Year 1, Player A hits 20/100 (20%) while Player B hits 1/10 (10%)\u2014A wins Year 1! In Year 2, Player A hits 9/10 (90%) while Player B hits 80/100 (80%)\u2014A wins Year 2 too! Yet across both seasons combined, A has 29/110 (26.4%) while B has 81/110 (73.6%)!",
-      "visual_mode": "simpsons_paradox",
-      "params": {}
-    },
-    {
-      "stage_title": "Exact Verified Numbers: Test Pass Rate Example",
-      "problem": "Group A scores 9/10 (90%) Easy, 20/100 (20%) Hard = 29/110 (26.4%). Group B scores 80/100 (80%) Easy, 1/10 (10%) Hard = 81/110 (73.6%).",
-      "trap": "Comparing raw aggregate totals without checking the confounding variable (difficulty mix).",
-      "proof": "Group A beats Group B in BOTH Easy (90% > 80%) and Hard (20% > 10%), yet Group B wins overall (73.6% vs 26.4%) because Group B took mostly Easy tests!",
-      "visual_mode": "simpsons_paradox",
-      "params": {}
-    },
-    {
-      "stage_title": "Desmos Regression Reversal Visual",
-      "problem": "Plot two negatively sloped clusters in Desmos and run one combined linear regression.",
-      "trap": "Running one global regression line across hidden subgroups.",
-      "proof": "Each subgroup slopes downward individually, while the combined regression line tilts sharply upward across the gap.",
-      "visual_mode": "simpsons_paradox",
-      "params": {}
-    },
-    {
-      "stage_title": "AP Statistics Exam Warning: Lurking Variables",
-      "problem": "How does College Board test Simpson's Paradox on AP Stats FRQs?",
-      "trap": "Reporting correlation without checking two-way table disaggregation.",
-      "proof": "Always segment two-way tables by confounding variables before drawing conclusions.",
-      "visual_mode": "simpsons_paradox",
-      "params": {}
-    },
-    {
-      "stage_title": "3-Step Defense Against Misleading Charts",
-      "problem": "How to spot Simpson's Paradox in real news & business dashboards.",
-      "trap": "Trusting aggregated KPIs blindly.",
-      "proof": "Check subgroup sizes, look for lurking variables, and never average percentages directly without weights.",
-      "visual_mode": "simpsons_paradox",
-      "params": {}
+      "stage_title": "Corner 2x1 Circle Puzzle",
+      "problem": "A 2 by 1 rectangle sits in the corner of a square. A tangent circle passes through (2, 1). Find radius R.",
+      "trap": "Guessing R by eye instead of drawing the right triangle to center (R, R).",
+      "proof": "By Pythagoras: (R - 2)^2 + (R - 1)^2 = R^2. Expanding gives the 3-4-5 right triangle, so R = 5!",
+      "visual_mode": "corner_rectangle_circle",
+      "params": {
+        "w": 2,
+        "h": 1,
+        "R": 5
+      }
     }
   ],
   "competitor_reference": {
@@ -68,23 +39,15 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 103396575,
-    "likes": 951569,
+    "views": 103820720,
+    "likes": 952590,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "simpson paradox in data science",
-    "simpson\u2019s paradox",
-    "simpson's paradox",
-    "simpson's paradox statistics",
-    "simpson's paradox explained"
+    "geometry circle and triangle"
   ],
   "chapters": [
-    "00:00 - The Batting Average Paradox",
-    "01:03 - Exact Verified Numbers: Test Pass Rate Example",
-    "02:09 - Desmos Regression Reversal Visual",
-    "02:55 - AP Statistics Exam Warning: Lurking Variables",
-    "03:41 - 3-Step Defense Against Misleading Charts"
+    "00:00 - Corner 2x1 Circle Puzzle"
   ]
 }
