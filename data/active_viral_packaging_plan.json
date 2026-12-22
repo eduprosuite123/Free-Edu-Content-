@@ -1,35 +1,34 @@
 {
-  "generated_at_utc": "2026-12-22T04:29:56.788711+00:00",
+  "generated_at_utc": "2026-12-22T09:59:05.878490+00:00",
   "format": "short",
-  "blueprint_id": "short_morn_semi_015_r45",
-  "category": "Geometry Puzzle",
+  "blueprint_id": "short_aft_desmos3d_ep014",
+  "category": "Desmos 3D Art",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "10-SEC PUZZLE",
-    "focal_label": "AREA = ?",
-    "sub_tag": "R = 45",
-    "theme": "gold_navy",
-    "visual_type": "square_in_semicircle"
+    "badge_top": "DESMOS 3D",
+    "focal_label": "WATCH THIS!",
+    "sub_tag": "CROSS-CAP SINGU",
+    "theme": "purple_cyan",
+    "visual_type": "desmos_3d_parametric"
   },
-  "title": "Square Inside Semicircle (R=45) #Shorts",
-  "short_hook": "A square sits inside a semicircle of radius 45. What is its exact area?",
+  "title": "Boy's Surface in Desmos #Shorts",
+  "short_hook": "Watch how pure calculus builds Boy's Surface in Desmos!",
   "desmos_expressions": [
-    "x^2 + y^2 = 2025 {y >= 0}"
+    "t = [0, 0.1 ... 2\\pi]"
   ],
   "stages": [
     {
-      "stage_title": "Semicircle Square R=45",
-      "problem": "A square is inscribed in a semicircle of radius R = 45. Find the exact area of the square.",
-      "trap": "Solving for irrational side length s first.",
-      "proof": "From (s/2)^2 + s^2 = R^2, we get (5/4)*s^2 = 45^2. Thus Area = s^2 = 0.8 * 2025 = 1620!",
-      "visual_mode": "square_in_semicircle",
+      "stage_title": "Boy's Surface",
+      "problem": "How does Desmos plot Boy's Surface using parametric equations?",
+      "trap": "Assuming graphing calculators only draw flat 2D functions.",
+      "proof": "Boy's surface is an immersion of the real projective plane in 3-space without any pinch points or boundary edges, featuring a central triple point where three sheets cross.",
+      "visual_mode": "desmos_3d_parametric",
       "params": {
-        "R": 45,
-        "area": 1620
+        "seed": 14
       }
     }
   ],
@@ -38,17 +37,16 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 104167754,
-    "likes": 953856,
+    "views": 104247521,
+    "likes": 954244,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "square inscribed in a triangle",
-    "construct square inscribed in a circle",
-    "square inscribed in a circle"
+    "desmos 3d graph",
+    "desmos 3d"
   ],
   "chapters": [
-    "00:00 - Semicircle Square R=45"
+    "00:00 - Boy's Surface"
   ]
 }
