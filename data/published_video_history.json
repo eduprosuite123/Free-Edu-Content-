@@ -12,7 +12,8 @@
     "viral_alg_07_quadratic_hack",
     "viral_phys_09_fastest_slide",
     "viral_stat_12_simpsons_paradox",
-    "desmos3d_long_ep005"
+    "desmos3d_long_ep005",
+    "desmos3d_long_ep006"
   ],
   "published_ids_short": [
     "viral_geom_01_circle_radius",
@@ -427,6 +428,13 @@
       "blueprint_id": "short_aft_desmos3d_ep014",
       "video_id": "SxR-bJGIs4k",
       "title": "Boy's Surface in Desmos #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-22T13:58:24.775559+00:00",
+      "format": "long",
+      "blueprint_id": "desmos3d_long_ep006",
+      "video_id": "i-YBuTlARb8",
+      "title": "The Infinite Saddle: Enneper's Minimal Surface in Desmos (Full Visual & Equation Breakdown)"
     }
   ]
 }
