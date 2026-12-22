@@ -55,7 +55,8 @@
     "short_aft_desmos3d_ep013",
     "short_night_oly_011_base5",
     "short_morn_semi_015_r45",
-    "short_aft_desmos3d_ep014"
+    "short_aft_desmos3d_ep014",
+    "short_night_trap_012_h8"
   ],
   "records": [
     {
@@ -435,6 +436,13 @@
       "blueprint_id": "desmos3d_long_ep006",
       "video_id": "i-YBuTlARb8",
       "title": "The Infinite Saddle: Enneper's Minimal Surface in Desmos (Full Visual & Equation Breakdown)"
+    },
+    {
+      "published_at_utc": "2026-12-22T16:52:33.637007+00:00",
+      "format": "short",
+      "blueprint_id": "short_night_trap_012_h8",
+      "video_id": "GjVUQ-Gaxuo",
+      "title": "99% Miss This Triangle Trap (Hyp=8, H=5) #Shorts"
     }
   ]
 }

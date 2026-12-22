@@ -1,58 +1,37 @@
 {
-  "generated_at_utc": "2026-12-22T13:56:37.032591+00:00",
-  "format": "long",
-  "blueprint_id": "desmos3d_long_ep006",
-  "category": "3D Wireframe & Mesh Engines",
+  "generated_at_utc": "2026-12-22T16:52:00.062699+00:00",
+  "format": "short",
+  "blueprint_id": "short_night_trap_012_h8",
+  "category": "Interview Trap",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DESMOS 3D HACK",
-    "focal_label": "PURE MATH",
-    "sub_tag": "MINIMAL SURFACE",
-    "theme": "emerald_dark",
-    "visual_type": "desmos_3d_parametric"
+    "badge_top": "INTERVIEW TRAP",
+    "focal_label": "AREA = ?",
+    "sub_tag": "HYP=8, H=5",
+    "theme": "cyan_red",
+    "visual_type": "impossible_triangle"
   },
-  "title": "The Infinite Saddle: Enneper's Minimal Surface in Desmos (Full Visual & Equation Breakdown)",
-  "short_hook": "Watch how pure calculus builds Enneper Surface inside Desmos!",
+  "title": "99% Miss This Triangle Trap (Hyp=8, H=5) #Shorts",
+  "short_hook": "A right triangle has hypotenuse 8 and height 5. What is its area?",
   "desmos_expressions": [
-    "u = [-1.5, -1.3 ... 1.5]",
-    "v = [-1.5, -1.3 ... 1.5]",
-    "x(u, v) = u - u^3 / 3 + u v^2",
-    "y(u, v) = -v - u^2 v + v^3 / 3",
-    "z(u, v) = u^2 - v^2"
+    "x^2 + y^2 = 16 {y >= 0}",
+    "y = 5"
   ],
   "stages": [
     {
-      "stage_title": "Visual Challenge: Enneper Surface",
-      "problem": "How can we project Enneper Surface onto a 2D Desmos plane using pure equations?",
-      "trap": "Trying to draw 3D surfaces manually without parametric angles and rotation matrices.",
-      "proof": "Enneper's surface is a self-intersecting minimal surface with mean curvature H = 0 at every point, representing the shape a soap film would take if stretched across its boundary.",
-      "visual_mode": "desmos_3d_parametric",
+      "stage_title": "Thales Semicircle Trap",
+      "problem": "A right triangle has hypotenuse 8 and altitude 5. Find its area.",
+      "trap": "Multiplying 0.5 * 8 * 5 = 20 blindly!",
+      "proof": "Max height on a semicircle of diameter 8 is radius 4! Since 5 > 4, this triangle is geometrically IMPOSSIBLE!",
+      "visual_mode": "impossible_triangle",
       "params": {
-        "seed": 6
-      }
-    },
-    {
-      "stage_title": "Step 2: Core Parametric & Rotation Equations",
-      "problem": "Examine the key math concepts behind Episode 6: Minimal Surfaces, Zero Mean Curvature, Weierstrass-Enneper Parametrization.",
-      "trap": "Forgetting perspective depth scaling (Z + K2) when rotating around X and Z axes.",
-      "proof": "In differential geometry, minimal surfaces minimize surface area while maintaining zero mean curvature. Enneper's surface is a classic example derived from complex analysis. Notice the self-intersecting saddle geometry that mimics the physics of soap film equilibrium.",
-      "visual_mode": "desmos_3d_parametric",
-      "params": {
-        "seed": 13
-      }
-    },
-    {
-      "stage_title": "Step 3: Interactive Slider & Exam Intuition",
-      "problem": "How does changing parameters A and B transform the projected geometry?",
-      "trap": "Treating 3D projections as static drawings instead of dynamic matrix transformations.",
-      "proof": "Animating rotation sliders A and B reveals hidden symmetries, intersections, and curvature properties immediately.",
-      "visual_mode": "desmos_3d_parametric",
-      "params": {
-        "seed": 19
+        "hyp": 8,
+        "h": 5,
+        "max_h": 4
       }
     }
   ],
@@ -61,18 +40,17 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 104331963,
-    "likes": 954565,
+    "views": 104397686,
+    "likes": 954827,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "desmos 3d graph",
-    "desmos 3d"
+    "altitude to the hypotenuse of a right triangle",
+    "right triangle altitude theorem",
+    "how to prove a triangle is a right triangle"
   ],
   "chapters": [
-    "00:00 - Visual Challenge: Enneper Surface",
-    "00:53 - Step 2: Core Parametric & Rotation Equations",
-    "01:57 - Step 3: Interactive Slider & Exam Intuition"
+    "00:00 - Thales Semicircle Trap"
   ]
 }
