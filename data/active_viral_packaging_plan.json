@@ -1,35 +1,35 @@
 {
-  "generated_at_utc": "2026-12-21T16:50:26.503280+00:00",
+  "generated_at_utc": "2026-12-22T04:29:56.788711+00:00",
   "format": "short",
-  "blueprint_id": "short_night_oly_011_base5",
-  "category": "Olympiad Math",
+  "blueprint_id": "short_morn_semi_015_r45",
+  "category": "Geometry Puzzle",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "OLYMPIAD HACK",
-    "focal_label": "5^x+25^x",
-    "sub_tag": "GOLDEN RATIO",
-    "theme": "purple_cyan",
-    "visual_type": "exponential_olympiad"
+    "badge_top": "10-SEC PUZZLE",
+    "focal_label": "AREA = ?",
+    "sub_tag": "R = 45",
+    "theme": "gold_navy",
+    "visual_type": "square_in_semicircle"
   },
-  "title": "Olympiad Hack: 5^x + 25^x = 125^x! #Shorts",
-  "short_hook": "Can you solve 5 to the x plus 25 to the x equals 125 to the x?",
+  "title": "Square Inside Semicircle (R=45) #Shorts",
+  "short_hook": "A square sits inside a semicircle of radius 45. What is its exact area?",
   "desmos_expressions": [
-    "y = 5^x + 25^x",
-    "y = 125^x"
+    "x^2 + y^2 = 2025 {y >= 0}"
   ],
   "stages": [
     {
-      "stage_title": "Base-5 Golden Ratio Trick",
-      "problem": "Solve 5^x + 25^x = 125^x for real x.",
-      "trap": "Taking logs across a sum instead of dividing by the smallest exponential term.",
-      "proof": "Divide by 5^x to get 1 + 5^x = (5^x)^2. So 5^x = phi (Golden Ratio), giving x = log base 5 of phi \u2248 0.299!",
-      "visual_mode": "exponential_olympiad",
+      "stage_title": "Semicircle Square R=45",
+      "problem": "A square is inscribed in a semicircle of radius R = 45. Find the exact area of the square.",
+      "trap": "Solving for irrational side length s first.",
+      "proof": "From (s/2)^2 + s^2 = R^2, we get (5/4)*s^2 = 45^2. Thus Area = s^2 = 0.8 * 2025 = 1620!",
+      "visual_mode": "square_in_semicircle",
       "params": {
-        "x_sol": 0.299
+        "R": 45,
+        "area": 1620
       }
     }
   ],
@@ -38,17 +38,17 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 103994377,
-    "likes": 953348,
+    "views": 104167754,
+    "likes": 953856,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "math olympiad exponential equation",
-    "olympiad problems maths",
-    "olympiad mathematics grade 8"
+    "square inscribed in a triangle",
+    "construct square inscribed in a circle",
+    "square inscribed in a circle"
   ],
   "chapters": [
-    "00:00 - Base-5 Golden Ratio Trick"
+    "00:00 - Semicircle Square R=45"
   ]
 }
