@@ -1,12 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-12-09T18:39:32.234154+00:00",
-    "slot_id": "threads_midday",
-    "platform": "Threads",
-    "type": "Discussion Question",
-    "mode": "live"
-  },
-  {
     "timestamp_utc": "2026-12-09T19:38:21.366119+00:00",
     "slot_id": "youtube_long",
     "platform": "YouTube",
@@ -1397,6 +1390,13 @@
     "slot_id": "pinterest_static_1",
     "platform": "Pinterest",
     "type": "Static Pin 2:3",
+    "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-22T23:00:23.425123+00:00",
+    "slot_id": "fb_reel_2",
+    "platform": "Facebook",
+    "type": "Reel",
     "mode": "live"
   }
 ]
