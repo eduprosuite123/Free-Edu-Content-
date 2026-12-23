@@ -1,56 +1,36 @@
 {
-  "generated_at_utc": "2026-12-23T13:55:31.428236+00:00",
-  "format": "long",
-  "blueprint_id": "desmos3d_long_ep007",
-  "category": "3D Wireframe & Mesh Engines",
+  "generated_at_utc": "2026-12-23T16:51:21.932174+00:00",
+  "format": "short",
+  "blueprint_id": "short_night_quad_013",
+  "category": "SAT Algebra Hack",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DESMOS 3D HACK",
-    "focal_label": "PURE MATH",
-    "sub_tag": "BONNET FAMILY O",
-    "theme": "gold_navy",
-    "visual_type": "desmos_3d_parametric"
+    "badge_top": "5-SEC SAT HACK",
+    "focal_label": "x^2-10x+21",
+    "sub_tag": "NO FORMULA!",
+    "theme": "emerald_dark",
+    "visual_type": "parabola_symmetry"
   },
-  "title": "The Isometric Morph: Helicoid into Catenoid Animation in Desmos (Full Visual & Equation Breakdo",
-  "short_hook": "Watch how pure calculus builds Helicoid to Catenoid inside Desmos!",
+  "title": "Solve x^2-10x+21=0 in 5 Seconds! #Shorts",
+  "short_hook": "Solve x squared minus 10 x plus 21 equals 0 without the quadratic formula!",
   "desmos_expressions": [
-    "\\alpha = 0",
-    "u = [-\\pi, -0.9\\pi ... \\pi]",
-    "v = [-1.5, -1.3 ... 1.5]"
+    "y = x^2 - 10x + 21"
   ],
   "stages": [
     {
-      "stage_title": "Visual Challenge: Helicoid to Catenoid",
-      "problem": "How can we project Helicoid to Catenoid onto a 2D Desmos plane using pure equations?",
-      "trap": "Trying to draw 3D surfaces manually without parametric angles and rotation matrices.",
-      "proof": "The catenoid and helicoid are locally isometric minimal surfaces. By varying parameter alpha from 0 to pi/2, the surface seamlessly bends without stretching or compressing any distances on the surface.",
-      "visual_mode": "desmos_3d_parametric",
+      "stage_title": "Symmetry Quadratic Trick",
+      "problem": "Solve x^2 - 10x + 21 = 0 in 5 seconds.",
+      "trap": "Plugging huge numbers into b^2 - 4ac.",
+      "proof": "Midpoint is 5. Solve (5-u)(5+u) = 21, so 25 - u^2 = 21, giving u = 2. Roots are 3 and 7!",
+      "visual_mode": "parabola_symmetry",
       "params": {
-        "seed": 7
-      }
-    },
-    {
-      "stage_title": "Step 2: Core Parametric & Rotation Equations",
-      "problem": "Examine the key math concepts behind Episode 7: Bonnet Family of Minimal Surfaces, Isometric Deformation, Gauss Curvature Invariance.",
-      "trap": "Forgetting perspective depth scaling (Z + K2) when rotating around X and Z axes.",
-      "proof": "Can one three-dimensional surface transform into another without stretching or tearing? The helicoid and the catenoid belong to the continuous Bonnet family of isometric minimal surfaces. Watch as the slider alpha morphs the helical spiral directly into a catenary hourglass.",
-      "visual_mode": "desmos_3d_parametric",
-      "params": {
-        "seed": 14
-      }
-    },
-    {
-      "stage_title": "Step 3: Interactive Slider & Exam Intuition",
-      "problem": "How does changing parameters A and B transform the projected geometry?",
-      "trap": "Treating 3D projections as static drawings instead of dynamic matrix transformations.",
-      "proof": "Animating rotation sliders A and B reveals hidden symmetries, intersections, and curvature properties immediately.",
-      "visual_mode": "desmos_3d_parametric",
-      "params": {
-        "seed": 20
+        "mid": 5,
+        "u": 2,
+        "c": 21
       }
     }
   ],
@@ -59,18 +39,13 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 104561023,
-    "likes": 955299,
+    "views": 104585296,
+    "likes": 955391,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [
-    "desmos 3d graph",
-    "desmos 3d"
-  ],
+  "autocomplete_keywords": [],
   "chapters": [
-    "00:00 - Visual Challenge: Helicoid to Catenoid",
-    "00:56 - Step 2: Core Parametric & Rotation Equations",
-    "02:00 - Step 3: Interactive Slider & Exam Intuition"
+    "00:00 - Symmetry Quadratic Trick"
   ]
 }

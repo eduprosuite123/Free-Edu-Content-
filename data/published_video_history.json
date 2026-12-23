@@ -57,7 +57,8 @@
     "short_night_oly_011_base5",
     "short_morn_semi_015_r45",
     "short_aft_desmos3d_ep014",
-    "short_night_trap_012_h8"
+    "short_night_trap_012_h8",
+    "short_night_quad_013"
   ],
   "records": [
     {
@@ -451,6 +452,13 @@
       "blueprint_id": "desmos3d_long_ep007",
       "video_id": "Uu7yC28WgJU",
       "title": "The Isometric Morph: Helicoid into Catenoid Animation in Desmos (Full Visual & Equation Breakdo"
+    },
+    {
+      "published_at_utc": "2026-12-23T16:51:47.045363+00:00",
+      "format": "short",
+      "blueprint_id": "short_night_quad_013",
+      "video_id": "ogkaaMgosT8",
+      "title": "Solve x^2-10x+21=0 in 5 Seconds! #Shorts"
     }
   ]
 }
