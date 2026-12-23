@@ -13,7 +13,8 @@
     "viral_phys_09_fastest_slide",
     "viral_stat_12_simpsons_paradox",
     "desmos3d_long_ep005",
-    "desmos3d_long_ep006"
+    "desmos3d_long_ep006",
+    "desmos3d_long_ep007"
   ],
   "published_ids_short": [
     "viral_geom_01_circle_radius",
@@ -443,6 +444,13 @@
       "blueprint_id": "short_night_trap_012_h8",
       "video_id": "GjVUQ-Gaxuo",
       "title": "99% Miss This Triangle Trap (Hyp=8, H=5) #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-23T13:57:35.020396+00:00",
+      "format": "long",
+      "blueprint_id": "desmos3d_long_ep007",
+      "video_id": "Uu7yC28WgJU",
+      "title": "The Isometric Morph: Helicoid into Catenoid Animation in Desmos (Full Visual & Equation Breakdo"
     }
   ]
 }
