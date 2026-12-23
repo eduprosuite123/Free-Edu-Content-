@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-23T01:57:08.830039+00:00",
+  "last_updated_utc": "2026-12-23T13:34:27.743440+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -29,8 +29,8 @@
         "conduit bending calculations",
         "electrician apprenticeship test study guide",
         "electrician apprenticeship aptitude test",
-        "electrical apprenticeship assessment test",
         "electrician apprenticeship aptitude test study guide",
+        "electrical apprenticeship assessment test",
         "electrician apprenticeship test prep"
       ],
       "top_hook": "Master Electrician Exam Prep 2026"
@@ -38,11 +38,6 @@
     "plumbing": {
       "badge": "JOURNEYMAN PLUMBER UPC EXAM",
       "google_queries": [
-        "master plumber exam study guide",
-        "texas journeyman plumber test study guide",
-        "texas master plumber test study guide",
-        "how hard is the journeyman plumber test",
-        "is the journeyman plumber test open book",
         "upc test questions",
         "upc code test",
         "upc test quizlet",
@@ -61,24 +56,16 @@
         "upc code without sms",
         "upc code"
       ],
-      "top_hook": "Master Plumber Exam Study Guide"
+      "top_hook": "Upc Test Questions"
     },
     "hvac": {
       "badge": "EPA 608 HVAC CERTIFICATION",
-      "google_queries": [
-        "epa 608 universal practice test pdf",
-        "epa 608 universal practice exam",
-        "epa 608 universal practice test free",
-        "epa 608 universal practice test",
-        "evacuation microns",
-        "hvac vacuum micron chart",
-        "how many microns should a system be evacuated",
-        "hvac vacuum microns"
-      ],
+      "google_queries": [],
       "youtube_queries": [
         "epa 608 universal practice test",
         "epa certification test answers",
         "epa 608 type 2 practice test",
+        "epa 608 exam practice questions 1-100",
         "hvac vacuum micron gauge",
         "hvac vacuum pump oil",
         "epa 608 core test answers",
@@ -86,7 +73,7 @@
         "epa 608 exam practice questions",
         "epa 608 type 1 test answers"
       ],
-      "top_hook": "Epa 608 Universal Practice Test Pdf"
+      "top_hook": "Epa 608 Universal Practice Test 2026"
     },
     "ap_calculus": {
       "badge": "AP CALCULUS AB/BC SCORE 5",
@@ -142,13 +129,14 @@
         "self hosted segment"
       ],
       "youtube_queries": [
-        "programmatic seo webflow",
         "programmatic seo tutorial",
+        "programmatic seo webflow",
         "programmatic seo wordpress",
         "programmatic seo with ai",
         "programmatic seo case study",
         "sitemap google search console",
-        "sitemap url google search console"
+        "sitemap url google search console",
+        "submitting sitemap to google search console"
       ],
       "top_hook": "Self Service Programmatic"
     }
