@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-23T22:30:22.115819+00:00",
+  "last_updated_utc": "2026-12-23T23:04:41.614251+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -38,11 +38,6 @@
     "plumbing": {
       "badge": "JOURNEYMAN PLUMBER UPC EXAM",
       "google_queries": [
-        "master plumber exam study guide",
-        "texas journeyman plumber test study guide",
-        "texas master plumber test study guide",
-        "how hard is the journeyman plumber test",
-        "is the journeyman plumber test open book",
         "upc test questions",
         "upc code test",
         "upc test quizlet",
@@ -61,15 +56,11 @@
         "upc code without sms",
         "upc code"
       ],
-      "top_hook": "Master Plumber Exam Study Guide"
+      "top_hook": "Upc Test Questions"
     },
     "hvac": {
       "badge": "EPA 608 HVAC CERTIFICATION",
       "google_queries": [
-        "epa 608 universal practice test pdf",
-        "epa 608 universal practice exam",
-        "epa 608 universal practice test free",
-        "epa 608 universal practice test",
         "evacuation microns",
         "hvac vacuum micron chart",
         "how many microns should a system be evacuated",
@@ -86,7 +77,7 @@
         "epa 608 exam practice questions",
         "epa 608 type 1 test answers"
       ],
-      "top_hook": "Epa 608 Universal Practice Test Pdf"
+      "top_hook": "Evacuation Microns"
     },
     "ap_calculus": {
       "badge": "AP CALCULUS AB/BC SCORE 5",
