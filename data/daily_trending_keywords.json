@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-23T18:08:06.314790+00:00",
+  "last_updated_utc": "2026-12-23T19:26:01.013933+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -29,8 +29,8 @@
         "conduit bending calculations",
         "electrician apprenticeship test study guide",
         "electrician apprenticeship aptitude test",
-        "electrician apprenticeship aptitude test study guide",
         "electrical apprenticeship assessment test",
+        "electrician apprenticeship aptitude test study guide",
         "electrician apprenticeship test prep"
       ],
       "top_hook": "Master Electrician Exam Prep 2026"
@@ -78,7 +78,6 @@
       "youtube_queries": [
         "epa 608 universal practice test",
         "epa certification test answers",
-        "epa 608 type 2 practice test",
         "epa 608 exam practice questions 1-100",
         "hvac vacuum micron gauge",
         "hvac vacuum pump oil",
@@ -143,14 +142,11 @@
         "self hosted segment"
       ],
       "youtube_queries": [
-        "programmatic seo tutorial",
-        "programmatic seo webflow",
-        "programmatic seo wordpress",
         "programmatic seo with ai",
         "programmatic seo case study",
         "sitemap google search console",
-        "sitemap url google search console",
-        "submitting sitemap to google search console"
+        "submitting sitemap to google search console",
+        "sitemap url google search console"
       ],
       "top_hook": "Self Service Programmatic"
     }
