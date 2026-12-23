@@ -1,12 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-12-10T20:00:22.272681+00:00",
-    "slot_id": "bluesky_2",
-    "platform": "Bluesky",
-    "type": "Resource Link",
-    "mode": "live"
-  },
-  {
     "timestamp_utc": "2026-12-10T20:21:10.080165+00:00",
     "slot_id": "bluesky_2",
     "platform": "Bluesky",
@@ -1397,6 +1390,13 @@
     "slot_id": "fb_reel_2",
     "platform": "Facebook",
     "type": "Reel",
+    "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-23T23:33:05.681872+00:00",
+    "slot_id": "youtube_shorts",
+    "platform": "YouTube",
+    "type": "Shorts",
     "mode": "live"
   }
 ]
