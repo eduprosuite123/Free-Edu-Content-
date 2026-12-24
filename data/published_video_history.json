@@ -61,7 +61,8 @@
     "short_night_trap_012_h8",
     "short_night_quad_013",
     "short_morn_circle_016_4x2_r10",
-    "short_aft_desmos3d_ep015"
+    "short_aft_desmos3d_ep015",
+    "short_night_oly_014_base8"
   ],
   "records": [
     {
@@ -483,6 +484,13 @@
       "blueprint_id": "desmos3d_long_ep008",
       "video_id": "LLpxbEiZhpw",
       "title": "Why Pringles Are Math: The Hyperbolic Paraboloid in Desmos (Full Visual & Equation Breakdown)"
+    },
+    {
+      "published_at_utc": "2026-12-24T16:51:00.957722+00:00",
+      "format": "short",
+      "blueprint_id": "short_night_oly_014_base8",
+      "video_id": "MRrb6QGaiDY",
+      "title": "Olympiad Hack: 8^x + 64^x = 512^x! #Shorts"
     }
   ]
 }

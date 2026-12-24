@@ -1,56 +1,35 @@
 {
-  "generated_at_utc": "2026-12-24T13:55:43.512585+00:00",
-  "format": "long",
-  "blueprint_id": "desmos3d_long_ep008",
-  "category": "3D Wireframe & Mesh Engines",
+  "generated_at_utc": "2026-12-24T16:50:27.492269+00:00",
+  "format": "short",
+  "blueprint_id": "short_night_oly_014_base8",
+  "category": "Olympiad Math",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DESMOS 3D HACK",
-    "focal_label": "PURE MATH",
-    "sub_tag": "DOUBLY RULED SU",
+    "badge_top": "OLYMPIAD HACK",
+    "focal_label": "8^x+64^x",
+    "sub_tag": "GOLDEN RATIO",
     "theme": "purple_cyan",
-    "visual_type": "desmos_3d_parametric"
+    "visual_type": "exponential_olympiad"
   },
-  "title": "Why Pringles Are Math: The Hyperbolic Paraboloid in Desmos (Full Visual & Equation Breakdown)",
-  "short_hook": "Watch how pure calculus builds Pringle Math inside Desmos!",
+  "title": "Olympiad Hack: 8^x + 64^x = 512^x! #Shorts",
+  "short_hook": "Can you solve 8 to the x plus 64 to the x equals 512 to the x?",
   "desmos_expressions": [
-    "a = 2",
-    "b = 2",
-    "z(x, y) = x^2 / a^2 - y^2 / b^2"
+    "y = 8^x + 64^x",
+    "y = 512^x"
   ],
   "stages": [
     {
-      "stage_title": "Visual Challenge: Pringle Math",
-      "problem": "How can we project Pringle Math onto a 2D Desmos plane using pure equations?",
-      "trap": "Trying to draw 3D surfaces manually without parametric angles and rotation matrices.",
-      "proof": "A hyperbolic paraboloid is a quadric surface shaped like a saddle. Despite being curved everywhere, it is a doubly ruled surface, meaning it can be built entirely from intersecting straight lines.",
-      "visual_mode": "desmos_3d_parametric",
+      "stage_title": "Base-8 Golden Ratio Trick",
+      "problem": "Solve 8^x + 64^x = 512^x for real x.",
+      "trap": "Taking logs across a sum instead of dividing by the smallest exponential term.",
+      "proof": "Divide by 8^x to get 1 + 8^x = (8^x)^2. So 8^x = phi (Golden Ratio), giving x = log base 8 of phi \u2248 0.2314!",
+      "visual_mode": "exponential_olympiad",
       "params": {
-        "seed": 8
-      }
-    },
-    {
-      "stage_title": "Step 2: Core Parametric & Rotation Equations",
-      "problem": "Examine the key math concepts behind Episode 8: Doubly Ruled Surface, Saddle Point, Quadric Surfaces.",
-      "trap": "Forgetting perspective depth scaling (Z + K2) when rotating around X and Z axes.",
-      "proof": "Why does a Pringle chip never break in transit? The secret is the hyperbolic paraboloid. It curves upward along one axis and downward along the other, forming a saddle point. Crucially, it is a doubly ruled surface that can be constructed entirely from straight lines.",
-      "visual_mode": "desmos_3d_parametric",
-      "params": {
-        "seed": 15
-      }
-    },
-    {
-      "stage_title": "Step 3: Interactive Slider & Exam Intuition",
-      "problem": "How does changing parameters A and B transform the projected geometry?",
-      "trap": "Treating 3D projections as static drawings instead of dynamic matrix transformations.",
-      "proof": "Animating rotation sliders A and B reveals hidden symmetries, intersections, and curvature properties immediately.",
-      "visual_mode": "desmos_3d_parametric",
-      "params": {
-        "seed": 21
+        "x_sol": 0.2314
       }
     }
   ],
@@ -59,18 +38,16 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 104747434,
-    "likes": 955963,
+    "views": 104765475,
+    "likes": 956056,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "desmos 3d graph",
-    "desmos 3d"
+    "olympiad exponential problem",
+    "math olympiad exponential equation"
   ],
   "chapters": [
-    "00:00 - Visual Challenge: Pringle Math",
-    "00:53 - Step 2: Core Parametric & Rotation Equations",
-    "01:57 - Step 3: Interactive Slider & Exam Intuition"
+    "00:00 - Base-8 Golden Ratio Trick"
   ]
 }
