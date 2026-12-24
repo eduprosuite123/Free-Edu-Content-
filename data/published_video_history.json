@@ -14,7 +14,8 @@
     "viral_stat_12_simpsons_paradox",
     "desmos3d_long_ep005",
     "desmos3d_long_ep006",
-    "desmos3d_long_ep007"
+    "desmos3d_long_ep007",
+    "desmos3d_long_ep008"
   ],
   "published_ids_short": [
     "viral_geom_01_circle_radius",
@@ -475,6 +476,13 @@
       "blueprint_id": "short_aft_desmos3d_ep015",
       "video_id": "_UfnMDKbcp4",
       "title": "Cooling Tower Math in Desmos #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-24T13:57:32.035610+00:00",
+      "format": "long",
+      "blueprint_id": "desmos3d_long_ep008",
+      "video_id": "LLpxbEiZhpw",
+      "title": "Why Pringles Are Math: The Hyperbolic Paraboloid in Desmos (Full Visual & Equation Breakdown)"
     }
   ]
 }

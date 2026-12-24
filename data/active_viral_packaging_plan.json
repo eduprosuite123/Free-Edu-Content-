@@ -1,37 +1,56 @@
 {
-  "generated_at_utc": "2026-12-24T09:59:50.088829+00:00",
-  "format": "short",
-  "blueprint_id": "short_aft_desmos3d_ep015",
-  "category": "Desmos 3D Art",
+  "generated_at_utc": "2026-12-24T13:55:43.512585+00:00",
+  "format": "long",
+  "blueprint_id": "desmos3d_long_ep008",
+  "category": "3D Wireframe & Mesh Engines",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DESMOS 3D",
-    "focal_label": "WATCH THIS!",
-    "sub_tag": "DOUBLY RULED CO",
+    "badge_top": "DESMOS 3D HACK",
+    "focal_label": "PURE MATH",
+    "sub_tag": "DOUBLY RULED SU",
     "theme": "purple_cyan",
     "visual_type": "desmos_3d_parametric"
   },
-  "title": "Cooling Tower Math in Desmos #Shorts",
-  "short_hook": "Watch how pure calculus builds Cooling Tower Math in Desmos!",
+  "title": "Why Pringles Are Math: The Hyperbolic Paraboloid in Desmos (Full Visual & Equation Breakdown)",
+  "short_hook": "Watch how pure calculus builds Pringle Math inside Desmos!",
   "desmos_expressions": [
     "a = 2",
     "b = 2",
-    "c = 3",
-    "u = [-2, -1.8 ... 2]"
+    "z(x, y) = x^2 / a^2 - y^2 / b^2"
   ],
   "stages": [
     {
-      "stage_title": "Cooling Tower Math",
-      "problem": "How does Desmos plot Cooling Tower Math using parametric equations?",
-      "trap": "Assuming graphing calculators only draw flat 2D functions.",
-      "proof": "The hyperboloid of one sheet is used for power plant cooling towers because it is structurally rigid and can be constructed using straight structural steel beams along its ruling lines.",
+      "stage_title": "Visual Challenge: Pringle Math",
+      "problem": "How can we project Pringle Math onto a 2D Desmos plane using pure equations?",
+      "trap": "Trying to draw 3D surfaces manually without parametric angles and rotation matrices.",
+      "proof": "A hyperbolic paraboloid is a quadric surface shaped like a saddle. Despite being curved everywhere, it is a doubly ruled surface, meaning it can be built entirely from intersecting straight lines.",
+      "visual_mode": "desmos_3d_parametric",
+      "params": {
+        "seed": 8
+      }
+    },
+    {
+      "stage_title": "Step 2: Core Parametric & Rotation Equations",
+      "problem": "Examine the key math concepts behind Episode 8: Doubly Ruled Surface, Saddle Point, Quadric Surfaces.",
+      "trap": "Forgetting perspective depth scaling (Z + K2) when rotating around X and Z axes.",
+      "proof": "Why does a Pringle chip never break in transit? The secret is the hyperbolic paraboloid. It curves upward along one axis and downward along the other, forming a saddle point. Crucially, it is a doubly ruled surface that can be constructed entirely from straight lines.",
       "visual_mode": "desmos_3d_parametric",
       "params": {
         "seed": 15
+      }
+    },
+    {
+      "stage_title": "Step 3: Interactive Slider & Exam Intuition",
+      "problem": "How does changing parameters A and B transform the projected geometry?",
+      "trap": "Treating 3D projections as static drawings instead of dynamic matrix transformations.",
+      "proof": "Animating rotation sliders A and B reveals hidden symmetries, intersections, and curvature properties immediately.",
+      "visual_mode": "desmos_3d_parametric",
+      "params": {
+        "seed": 21
       }
     }
   ],
@@ -40,8 +59,8 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 104708539,
-    "likes": 955868,
+    "views": 104747434,
+    "likes": 955963,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
@@ -50,6 +69,8 @@
     "desmos 3d"
   ],
   "chapters": [
-    "00:00 - Cooling Tower Math"
+    "00:00 - Visual Challenge: Pringle Math",
+    "00:53 - Step 2: Core Parametric & Rotation Equations",
+    "01:57 - Step 3: Interactive Slider & Exam Intuition"
   ]
 }
