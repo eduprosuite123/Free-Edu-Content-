@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-24T19:20:42.665152+00:00",
+  "last_updated_utc": "2026-12-24T19:37:39.931780+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -29,8 +29,8 @@
         "conduit bending calculations",
         "electrician apprenticeship test study guide",
         "electrician apprenticeship aptitude test",
-        "electrical apprenticeship assessment test",
         "electrician apprenticeship aptitude test study guide",
+        "electrical apprenticeship assessment test",
         "electrician apprenticeship test prep"
       ],
       "top_hook": "Master Electrician Exam Prep 2026"
@@ -38,6 +38,11 @@
     "plumbing": {
       "badge": "JOURNEYMAN PLUMBER UPC EXAM",
       "google_queries": [
+        "master plumber exam study guide",
+        "texas journeyman plumber test study guide",
+        "texas master plumber test study guide",
+        "how hard is the journeyman plumber test",
+        "is the journeyman plumber test open book",
         "upc test questions",
         "upc code test",
         "upc test quizlet",
@@ -56,7 +61,7 @@
         "upc code without sms",
         "upc code"
       ],
-      "top_hook": "Upc Test Questions"
+      "top_hook": "Master Plumber Exam Study Guide"
     },
     "hvac": {
       "badge": "EPA 608 HVAC CERTIFICATION",
@@ -77,9 +82,7 @@
         "epa 608 exam practice questions 1-100",
         "hvac vacuum micron gauge",
         "hvac vacuum pump oil",
-        "epa core test answers",
-        "epa 608 exam practice questions",
-        "epa 608 type 1 test answers"
+        "hvac vacuum pump not working"
       ],
       "top_hook": "Epa 608 Universal Practice Test Pdf"
     },
@@ -122,7 +125,6 @@
         "ap stats formula sheet given"
       ],
       "youtube_queries": [
-        "ap stats normal cdf",
         "stats hypothesis testing (p-value method)",
         "ap stats hypothesis testing review",
         "ap stats hypothesis testing"
