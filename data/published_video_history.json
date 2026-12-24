@@ -59,7 +59,8 @@
     "short_aft_desmos3d_ep014",
     "short_night_trap_012_h8",
     "short_night_quad_013",
-    "short_morn_circle_016_4x2_r10"
+    "short_morn_circle_016_4x2_r10",
+    "short_aft_desmos3d_ep015"
   ],
   "records": [
     {
@@ -467,6 +468,13 @@
       "blueprint_id": "short_morn_circle_016_4x2_r10",
       "video_id": "JAY1hbCIa0E",
       "title": "Find Radius R (4x2 Corner Puzzle #16) #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-24T10:00:27.832658+00:00",
+      "format": "short",
+      "blueprint_id": "short_aft_desmos3d_ep015",
+      "video_id": "_UfnMDKbcp4",
+      "title": "Cooling Tower Math in Desmos #Shorts"
     }
   ]
 }

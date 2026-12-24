@@ -1,36 +1,37 @@
 {
-  "generated_at_utc": "2026-12-24T04:32:21.246307+00:00",
+  "generated_at_utc": "2026-12-24T09:59:50.088829+00:00",
   "format": "short",
-  "blueprint_id": "short_morn_circle_016_4x2_r10",
-  "category": "Geometry Puzzle",
+  "blueprint_id": "short_aft_desmos3d_ep015",
+  "category": "Desmos 3D Art",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "99% FAIL THIS",
-    "focal_label": "R = ?",
-    "sub_tag": "4x2 CORNER",
-    "theme": "red_gold",
-    "visual_type": "corner_rectangle_circle"
+    "badge_top": "DESMOS 3D",
+    "focal_label": "WATCH THIS!",
+    "sub_tag": "DOUBLY RULED CO",
+    "theme": "purple_cyan",
+    "visual_type": "desmos_3d_parametric"
   },
-  "title": "Find Radius R (4x2 Corner Puzzle #16) #Shorts",
-  "short_hook": "A 4 by 2 rectangle sits in the corner. Find circle radius R in 10 seconds!",
+  "title": "Cooling Tower Math in Desmos #Shorts",
+  "short_hook": "Watch how pure calculus builds Cooling Tower Math in Desmos!",
   "desmos_expressions": [
-    "(x - 10)^2 + (y - 10)^2 = 100"
+    "a = 2",
+    "b = 2",
+    "c = 3",
+    "u = [-2, -1.8 ... 2]"
   ],
   "stages": [
     {
-      "stage_title": "Corner 4x2 Circle Puzzle",
-      "problem": "A 4 by 2 rectangle sits in the corner of a square. A tangent circle passes through (4, 2). Find radius R.",
-      "trap": "Guessing R by eye instead of drawing the right triangle to center (R, R).",
-      "proof": "By Pythagoras: (R - 4)^2 + (R - 2)^2 = R^2. Expanding gives the 6-8-10 right triangle, so R = 10!",
-      "visual_mode": "corner_rectangle_circle",
+      "stage_title": "Cooling Tower Math",
+      "problem": "How does Desmos plot Cooling Tower Math using parametric equations?",
+      "trap": "Assuming graphing calculators only draw flat 2D functions.",
+      "proof": "The hyperboloid of one sheet is used for power plant cooling towers because it is structurally rigid and can be constructed using straight structural steel beams along its ruling lines.",
+      "visual_mode": "desmos_3d_parametric",
       "params": {
-        "w": 4,
-        "h": 2,
-        "R": 10
+        "seed": 15
       }
     }
   ],
@@ -39,15 +40,16 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 104656905,
-    "likes": 955637,
+    "views": 104708539,
+    "likes": 955868,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "geometry circle and triangle"
+    "desmos 3d graph",
+    "desmos 3d"
   ],
   "chapters": [
-    "00:00 - Corner 4x2 Circle Puzzle"
+    "00:00 - Cooling Tower Math"
   ]
 }
