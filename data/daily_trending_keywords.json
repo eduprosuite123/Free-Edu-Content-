@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-24T18:06:20.433210+00:00",
+  "last_updated_utc": "2026-12-24T19:20:42.665152+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -38,11 +38,6 @@
     "plumbing": {
       "badge": "JOURNEYMAN PLUMBER UPC EXAM",
       "google_queries": [
-        "master plumber exam study guide",
-        "texas journeyman plumber test study guide",
-        "texas master plumber test study guide",
-        "how hard is the journeyman plumber test",
-        "is the journeyman plumber test open book",
         "upc test questions",
         "upc code test",
         "upc test quizlet",
@@ -61,7 +56,7 @@
         "upc code without sms",
         "upc code"
       ],
-      "top_hook": "Master Plumber Exam Study Guide"
+      "top_hook": "Upc Test Questions"
     },
     "hvac": {
       "badge": "EPA 608 HVAC CERTIFICATION",
@@ -82,7 +77,6 @@
         "epa 608 exam practice questions 1-100",
         "hvac vacuum micron gauge",
         "hvac vacuum pump oil",
-        "epa 608 core test answers",
         "epa core test answers",
         "epa 608 exam practice questions",
         "epa 608 type 1 test answers"
