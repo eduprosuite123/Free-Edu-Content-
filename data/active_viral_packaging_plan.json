@@ -1,36 +1,36 @@
 {
-  "generated_at_utc": "2026-12-23T16:51:21.932174+00:00",
+  "generated_at_utc": "2026-12-24T04:32:21.246307+00:00",
   "format": "short",
-  "blueprint_id": "short_night_quad_013",
-  "category": "SAT Algebra Hack",
+  "blueprint_id": "short_morn_circle_016_4x2_r10",
+  "category": "Geometry Puzzle",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "5-SEC SAT HACK",
-    "focal_label": "x^2-10x+21",
-    "sub_tag": "NO FORMULA!",
-    "theme": "emerald_dark",
-    "visual_type": "parabola_symmetry"
+    "badge_top": "99% FAIL THIS",
+    "focal_label": "R = ?",
+    "sub_tag": "4x2 CORNER",
+    "theme": "red_gold",
+    "visual_type": "corner_rectangle_circle"
   },
-  "title": "Solve x^2-10x+21=0 in 5 Seconds! #Shorts",
-  "short_hook": "Solve x squared minus 10 x plus 21 equals 0 without the quadratic formula!",
+  "title": "Find Radius R (4x2 Corner Puzzle #16) #Shorts",
+  "short_hook": "A 4 by 2 rectangle sits in the corner. Find circle radius R in 10 seconds!",
   "desmos_expressions": [
-    "y = x^2 - 10x + 21"
+    "(x - 10)^2 + (y - 10)^2 = 100"
   ],
   "stages": [
     {
-      "stage_title": "Symmetry Quadratic Trick",
-      "problem": "Solve x^2 - 10x + 21 = 0 in 5 seconds.",
-      "trap": "Plugging huge numbers into b^2 - 4ac.",
-      "proof": "Midpoint is 5. Solve (5-u)(5+u) = 21, so 25 - u^2 = 21, giving u = 2. Roots are 3 and 7!",
-      "visual_mode": "parabola_symmetry",
+      "stage_title": "Corner 4x2 Circle Puzzle",
+      "problem": "A 4 by 2 rectangle sits in the corner of a square. A tangent circle passes through (4, 2). Find radius R.",
+      "trap": "Guessing R by eye instead of drawing the right triangle to center (R, R).",
+      "proof": "By Pythagoras: (R - 4)^2 + (R - 2)^2 = R^2. Expanding gives the 6-8-10 right triangle, so R = 10!",
+      "visual_mode": "corner_rectangle_circle",
       "params": {
-        "mid": 5,
-        "u": 2,
-        "c": 21
+        "w": 4,
+        "h": 2,
+        "R": 10
       }
     }
   ],
@@ -39,13 +39,15 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 104585296,
-    "likes": 955391,
+    "views": 104656905,
+    "likes": 955637,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [],
+  "autocomplete_keywords": [
+    "geometry circle and triangle"
+  ],
   "chapters": [
-    "00:00 - Symmetry Quadratic Trick"
+    "00:00 - Corner 4x2 Circle Puzzle"
   ]
 }

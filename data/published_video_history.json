@@ -58,7 +58,8 @@
     "short_morn_semi_015_r45",
     "short_aft_desmos3d_ep014",
     "short_night_trap_012_h8",
-    "short_night_quad_013"
+    "short_night_quad_013",
+    "short_morn_circle_016_4x2_r10"
   ],
   "records": [
     {
@@ -459,6 +460,13 @@
       "blueprint_id": "short_night_quad_013",
       "video_id": "ogkaaMgosT8",
       "title": "Solve x^2-10x+21=0 in 5 Seconds! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-24T04:32:52.607471+00:00",
+      "format": "short",
+      "blueprint_id": "short_morn_circle_016_4x2_r10",
+      "video_id": "JAY1hbCIa0E",
+      "title": "Find Radius R (4x2 Corner Puzzle #16) #Shorts"
     }
   ]
 }
