@@ -15,7 +15,8 @@
     "desmos3d_long_ep005",
     "desmos3d_long_ep006",
     "desmos3d_long_ep007",
-    "desmos3d_long_ep008"
+    "desmos3d_long_ep008",
+    "desmos3d_long_ep009"
   ],
   "published_ids_short": [
     "viral_geom_01_circle_radius",
@@ -507,6 +508,13 @@
       "blueprint_id": "short_aft_desmos3d_ep016",
       "video_id": "l7kx6O4GVyE",
       "title": "4D Tesseract in Desmos #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-25T19:16:42.131799+00:00",
+      "format": "long",
+      "blueprint_id": "desmos3d_long_ep009",
+      "video_id": "lamv6nziOyI",
+      "title": "Negative Curvature Universe: The Pseudosphere in Desmos (Full Visual & Equation Breakdown)"
     }
   ]
 }
