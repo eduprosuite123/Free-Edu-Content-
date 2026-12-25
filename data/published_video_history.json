@@ -62,7 +62,8 @@
     "short_night_quad_013",
     "short_morn_circle_016_4x2_r10",
     "short_aft_desmos3d_ep015",
-    "short_night_oly_014_base8"
+    "short_night_oly_014_base8",
+    "short_morn_semi_017_r50"
   ],
   "records": [
     {
@@ -491,6 +492,13 @@
       "blueprint_id": "short_night_oly_014_base8",
       "video_id": "MRrb6QGaiDY",
       "title": "Olympiad Hack: 8^x + 64^x = 512^x! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-25T04:35:17.496019+00:00",
+      "format": "short",
+      "blueprint_id": "short_morn_semi_017_r50",
+      "video_id": "_aPtbX_DYC0",
+      "title": "Square Inside Semicircle (R=50) #Shorts"
     }
   ]
 }

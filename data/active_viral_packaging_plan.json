@@ -1,35 +1,35 @@
 {
-  "generated_at_utc": "2026-12-24T16:50:27.492269+00:00",
+  "generated_at_utc": "2026-12-25T04:34:46.247177+00:00",
   "format": "short",
-  "blueprint_id": "short_night_oly_014_base8",
-  "category": "Olympiad Math",
+  "blueprint_id": "short_morn_semi_017_r50",
+  "category": "Geometry Puzzle",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "OLYMPIAD HACK",
-    "focal_label": "8^x+64^x",
-    "sub_tag": "GOLDEN RATIO",
-    "theme": "purple_cyan",
-    "visual_type": "exponential_olympiad"
+    "badge_top": "10-SEC PUZZLE",
+    "focal_label": "AREA = ?",
+    "sub_tag": "R = 50",
+    "theme": "gold_navy",
+    "visual_type": "square_in_semicircle"
   },
-  "title": "Olympiad Hack: 8^x + 64^x = 512^x! #Shorts",
-  "short_hook": "Can you solve 8 to the x plus 64 to the x equals 512 to the x?",
+  "title": "Square Inside Semicircle (R=50) #Shorts",
+  "short_hook": "A square sits inside a semicircle of radius 50. What is its exact area?",
   "desmos_expressions": [
-    "y = 8^x + 64^x",
-    "y = 512^x"
+    "x^2 + y^2 = 2500 {y >= 0}"
   ],
   "stages": [
     {
-      "stage_title": "Base-8 Golden Ratio Trick",
-      "problem": "Solve 8^x + 64^x = 512^x for real x.",
-      "trap": "Taking logs across a sum instead of dividing by the smallest exponential term.",
-      "proof": "Divide by 8^x to get 1 + 8^x = (8^x)^2. So 8^x = phi (Golden Ratio), giving x = log base 8 of phi \u2248 0.2314!",
-      "visual_mode": "exponential_olympiad",
+      "stage_title": "Semicircle Square R=50",
+      "problem": "A square is inscribed in a semicircle of radius R = 50. Find the exact area of the square.",
+      "trap": "Solving for irrational side length s first.",
+      "proof": "From (s/2)^2 + s^2 = R^2, we get (5/4)*s^2 = 50^2. Thus Area = s^2 = 0.8 * 2500 = 2000!",
+      "visual_mode": "square_in_semicircle",
       "params": {
-        "x_sol": 0.2314
+        "R": 50,
+        "area": 2000
       }
     }
   ],
@@ -38,16 +38,17 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 104765475,
-    "likes": 956056,
+    "views": 104849427,
+    "likes": 956325,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "olympiad exponential problem",
-    "math olympiad exponential equation"
+    "square inscribed in a triangle",
+    "square inscribed in a circle",
+    "construct square inscribed in a circle"
   ],
   "chapters": [
-    "00:00 - Base-8 Golden Ratio Trick"
+    "00:00 - Semicircle Square R=50"
   ]
 }
