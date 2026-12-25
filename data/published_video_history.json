@@ -63,7 +63,8 @@
     "short_morn_circle_016_4x2_r10",
     "short_aft_desmos3d_ep015",
     "short_night_oly_014_base8",
-    "short_morn_semi_017_r50"
+    "short_morn_semi_017_r50",
+    "short_aft_desmos3d_ep016"
   ],
   "records": [
     {
@@ -499,6 +500,13 @@
       "blueprint_id": "short_morn_semi_017_r50",
       "video_id": "_aPtbX_DYC0",
       "title": "Square Inside Semicircle (R=50) #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-25T16:37:35.659588+00:00",
+      "format": "short",
+      "blueprint_id": "short_aft_desmos3d_ep016",
+      "video_id": "l7kx6O4GVyE",
+      "title": "4D Tesseract in Desmos #Shorts"
     }
   ]
 }

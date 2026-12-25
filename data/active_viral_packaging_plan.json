@@ -1,35 +1,37 @@
 {
-  "generated_at_utc": "2026-12-25T04:34:46.247177+00:00",
+  "generated_at_utc": "2026-12-25T16:37:01.855390+00:00",
   "format": "short",
-  "blueprint_id": "short_morn_semi_017_r50",
-  "category": "Geometry Puzzle",
+  "blueprint_id": "short_aft_desmos3d_ep016",
+  "category": "Desmos 3D Art",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "10-SEC PUZZLE",
-    "focal_label": "AREA = ?",
-    "sub_tag": "R = 50",
-    "theme": "gold_navy",
-    "visual_type": "square_in_semicircle"
+    "badge_top": "DESMOS 3D",
+    "focal_label": "WATCH THIS!",
+    "sub_tag": "4D COORDINATES ",
+    "theme": "purple_cyan",
+    "visual_type": "desmos_3d_parametric"
   },
-  "title": "Square Inside Semicircle (R=50) #Shorts",
-  "short_hook": "A square sits inside a semicircle of radius 50. What is its exact area?",
+  "title": "4D Tesseract in Desmos #Shorts",
+  "short_hook": "Watch how pure calculus builds 4D Tesseract in Desmos!",
   "desmos_expressions": [
-    "x^2 + y^2 = 2500 {y >= 0}"
+    "d_w = 3.0",
+    "d_z = 4.0",
+    "\\alpha = 0.5",
+    "\\beta = 0.8"
   ],
   "stages": [
     {
-      "stage_title": "Semicircle Square R=50",
-      "problem": "A square is inscribed in a semicircle of radius R = 50. Find the exact area of the square.",
-      "trap": "Solving for irrational side length s first.",
-      "proof": "From (s/2)^2 + s^2 = R^2, we get (5/4)*s^2 = 50^2. Thus Area = s^2 = 0.8 * 2500 = 2000!",
-      "visual_mode": "square_in_semicircle",
+      "stage_title": "4D Tesseract",
+      "problem": "How does Desmos plot 4D Tesseract using parametric equations?",
+      "trap": "Assuming graphing calculators only draw flat 2D functions.",
+      "proof": "A 4D tesseract has 16 vertices, 32 edges, 24 square faces, and 8 cubic cells. Rotating in 4D occurs in planes (such as the XW plane) rather than around axes. Double perspective projection maps 4D to 3D, and 3D to 2D screen space.",
+      "visual_mode": "desmos_3d_parametric",
       "params": {
-        "R": 50,
-        "area": 2000
+        "seed": 16
       }
     }
   ],
@@ -38,17 +40,16 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 104849427,
-    "likes": 956325,
+    "views": 105076845,
+    "likes": 957296,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "square inscribed in a triangle",
-    "square inscribed in a circle",
-    "construct square inscribed in a circle"
+    "desmos 3d graph",
+    "desmos 3d"
   ],
   "chapters": [
-    "00:00 - Semicircle Square R=50"
+    "00:00 - 4D Tesseract"
   ]
 }

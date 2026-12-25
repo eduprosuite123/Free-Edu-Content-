@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-25T04:34:46.247177+00:00",
+  "generated_at_utc": "2026-12-25T16:37:01.855390+00:00",
   "format": "short",
-  "selected_blueprint_id": "short_morn_semi_017_r50",
+  "selected_blueprint_id": "short_aft_desmos3d_ep016",
   "top_competitor_outliers": [
     {
       "query": "viral math puzzle geometry",
       "video_id": "ZzrViqtQ3qk",
       "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
       "channel": "Jashu Teacher ",
-      "views": 104849427,
-      "likes": 956325,
+      "views": 105076845,
+      "likes": 957296,
       "duration": "PT47S",
       "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
     },
@@ -18,8 +18,8 @@
       "video_id": "8tXWDZxxjQg",
       "title": "Make it 150/innovative teaching idea #youtubeshorts #viral #brainlearning #maths #education #shorts",
       "channel": "study with dk sir 1988",
-      "views": 24034455,
-      "likes": 93107,
+      "views": 24178210,
+      "likes": 93584,
       "duration": "PT25S",
       "thumbnail_url": "https://i.ytimg.com/vi/8tXWDZxxjQg/maxresdefault.jpg"
     },
@@ -28,8 +28,8 @@
       "video_id": "DvQgpfrI4Ag",
       "title": "How do we fit the little triangle into the frame?#Puzzles #IQ #iqtest",
       "channel": "PuzzleHive",
-      "views": 13115030,
-      "likes": 200586,
+      "views": 13115102,
+      "likes": 200582,
       "duration": "PT1M2S",
       "thumbnail_url": "https://i.ytimg.com/vi/DvQgpfrI4Ag/maxresdefault.jpg"
     },
@@ -38,18 +38,28 @@
       "video_id": "qhdeTZlKUac",
       "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
       "channel": "UNIVEA",
-      "views": 9254876,
-      "likes": 122006,
+      "views": 9254936,
+      "likes": 121984,
       "duration": "PT40S",
       "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
+    },
+    {
+      "query": "desmos 3d math visualization",
+      "video_id": "rpxC-g247fU",
+      "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
+      "channel": "Yoru ",
+      "views": 3523167,
+      "likes": 224343,
+      "duration": "PT14S",
+      "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
     {
       "query": "desmos math trick",
       "video_id": "rpxC-g247fU",
       "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
       "channel": "Yoru ",
-      "views": 3522749,
-      "likes": 224357,
+      "views": 3523167,
+      "likes": 224343,
       "duration": "PT14S",
       "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
@@ -58,8 +68,8 @@
       "video_id": "Rb5oK6xea0U",
       "title": "A Triangle With Four Sides?",
       "channel": "Lingualin",
-      "views": 2803441,
-      "likes": 52640,
+      "views": 2803846,
+      "likes": 52637,
       "duration": "PT37S",
       "thumbnail_url": "https://i.ytimg.com/vi/Rb5oK6xea0U/maxresdefault.jpg"
     },
@@ -68,8 +78,8 @@
       "video_id": "-pGNBb8M3LQ",
       "title": "A Beginner's Guide to Desmos on the SAT Math",
       "channel": "LearnSATMath",
-      "views": 2717264,
-      "likes": 122792,
+      "views": 2717393,
+      "likes": 122785,
       "duration": "PT17M4S",
       "thumbnail_url": "https://i.ytimg.com/vi/-pGNBb8M3LQ/maxresdefault.jpg"
     },
@@ -78,37 +88,26 @@
       "video_id": "1bTkbmHx944",
       "title": "All of SAT Math Explained in 26 Minutes",
       "channel": "LearnSATMath",
-      "views": 2341934,
-      "likes": 83363,
+      "views": 2342328,
+      "likes": 83368,
       "duration": "PT26M50S",
       "thumbnail_url": "https://i.ytimg.com/vi/1bTkbmHx944/maxresdefault.jpg"
     },
     {
-      "query": "desmos math trick",
-      "video_id": "DtdgfXnXN24",
-      "title": "I accidentally cheated on the SAT, so I told the proctor",
-      "channel": "CrocPrep",
-      "views": 2226393,
-      "likes": 40935,
-      "duration": "PT22S",
-      "thumbnail_url": "https://i.ytimg.com/vi/DtdgfXnXN24/maxresdefault.jpg"
-    },
-    {
-      "query": "desmos math trick",
-      "video_id": "e-O4nwVHQ-Y",
-      "title": "The Last SAT Desmos Guide You'll Need",
-      "channel": "James Lu SAT",
-      "views": 1236058,
-      "likes": 28509,
-      "duration": "PT1H52M5S",
-      "thumbnail_url": "https://i.ytimg.com/vi/e-O4nwVHQ-Y/maxresdefault.jpg"
+      "query": "desmos 3d math visualization",
+      "video_id": "emBwZmXgA6Q",
+      "title": "Desmos Music",
+      "channel": "Andy Math",
+      "views": 2247501,
+      "likes": 107770,
+      "duration": "PT58S",
+      "thumbnail_url": "https://i.ytimg.com/vi/emBwZmXgA6Q/maxresdefault.jpg"
     }
   ],
   "youtube_autocomplete_suggestions": {
-    "square inscribed in semicircle area puzzle": [
-      "square inscribed in a triangle",
-      "square inscribed in a circle",
-      "construct square inscribed in a circle"
+    "desmos 3d math visualization": [
+      "desmos 3d graph",
+      "desmos 3d"
     ],
     "desmos math trick": [
       "desmos math tricks",
@@ -121,7 +120,7 @@
     "viral math puzzle geometry": [
       "viral math puzzle",
       "puzzles and brain teasers",
-      "math puzzles and riddles",
+      "puzzles and riddles in maths",
       "puzzles or riddles"
     ]
   },
