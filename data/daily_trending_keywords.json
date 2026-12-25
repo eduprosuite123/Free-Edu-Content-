@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-25T18:56:36.332479+00:00",
+  "last_updated_utc": "2026-12-25T19:13:50.818525+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -56,8 +56,8 @@
         "plumbing journeyman test prep",
         "journeyman plumbing test questions",
         "plumbing 45 degree offset",
-        "upc number check digit",
         "upc code problem",
+        "upc number check digit",
         "upc code without sms",
         "upc code"
       ],
@@ -79,7 +79,7 @@
         "epa 608 universal practice test",
         "epa certification test answers",
         "epa 608 type 2 practice test",
-        "epa 608 certification test answers",
+        "epa 608 exam practice questions 1-100",
         "hvac vacuum micron gauge",
         "hvac vacuum pump oil",
         "epa 608 core test answers",
@@ -101,12 +101,7 @@
         "ti 84 ap calculus programs",
         "ti 84 ap calculus",
         "ti 84 fnint syntax",
-        "ti 84 for ap stats",
-        "ap calculus fundamental theorem of calculus",
-        "ap calculus fundamental theorem",
-        "ap calculus fundamental theorem of calculus frq",
-        "ap calculus fundamental theorem of calculus worksheet",
-        "ap calculus ab fundamental theorem problems"
+        "ti 84 for ap stats"
       ],
       "youtube_queries": [
         "ap calculus fundamental theorem of calculus",
@@ -128,7 +123,6 @@
         "ap stats formula sheet given"
       ],
       "youtube_queries": [
-        "ap stats normal cdf",
         "stats hypothesis testing (p-value method)",
         "ap stats hypothesis testing review",
         "ap stats hypothesis testing"
@@ -137,21 +131,17 @@
     },
     "gitseo": {
       "badge": "GITSEO PROGRAMMATIC ENGINE",
-      "google_queries": [
-        "self service programmatic",
-        "self serve programmatic",
-        "self hosted productivity",
-        "self hosted segment"
-      ],
+      "google_queries": [],
       "youtube_queries": [
         "programmatic seo tutorial",
+        "programmatic seo webflow",
         "programmatic seo wordpress",
         "programmatic seo with ai",
         "programmatic seo case study",
         "sitemap google search console",
         "sitemap url google search console"
       ],
-      "top_hook": "Self Service Programmatic"
+      "top_hook": "Programmatic Seo Github Pages"
     }
   }
 }
