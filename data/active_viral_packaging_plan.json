@@ -1,53 +1,51 @@
 {
-  "generated_at_utc": "2026-12-26T15:42:57.514424+00:00",
+  "generated_at_utc": "2026-12-26T20:05:00.178972+00:00",
   "format": "short",
-  "blueprint_id": "short_aft_desmos3d_ep017",
-  "category": "Desmos 3D Art",
+  "blueprint_id": "short_night_quad_016",
+  "category": "SAT Algebra Hack",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DESMOS 3D",
-    "focal_label": "WATCH THIS!",
-    "sub_tag": "SUBMANIFOLD OF ",
-    "theme": "purple_cyan",
-    "visual_type": "desmos_3d_parametric"
+    "badge_top": "5-SEC SAT HACK",
+    "focal_label": "x^2-16x+60",
+    "sub_tag": "NO FORMULA!",
+    "theme": "emerald_dark",
+    "visual_type": "parabola_symmetry"
   },
-  "title": "Clifford Torus in Desmos #Shorts",
-  "short_hook": "Watch how pure calculus builds Clifford Torus in Desmos!",
+  "title": "Solve x^2-16x+60=0 in 5 Seconds! #Shorts",
+  "short_hook": "Solve x squared minus 16 x plus 60 equals 0 without the quadratic formula!",
   "desmos_expressions": [
-    "u = [0, 0.2 ... 2\\pi]",
-    "v = [0, 0.2 ... 2\\pi]"
+    "y = x^2 - 16x + 60"
   ],
   "stages": [
     {
-      "stage_title": "Clifford Torus",
-      "problem": "How does Desmos plot Clifford Torus using parametric equations?",
-      "trap": "Assuming graphing calculators only draw flat 2D functions.",
-      "proof": "The Clifford torus lives in the 3-sphere S^3 in 4D space. It is a completely flat torus with zero Gaussian curvature everywhere, avoiding the inner distortion of standard 3D donuts.",
-      "visual_mode": "desmos_3d_parametric",
+      "stage_title": "Symmetry Quadratic Trick",
+      "problem": "Solve x^2 - 16x + 60 = 0 in 5 seconds.",
+      "trap": "Plugging huge numbers into b^2 - 4ac.",
+      "proof": "Midpoint is 8. Solve (8-u)(8+u) = 60, so 64 - u^2 = 60, giving u = 2. Roots are 6 and 10!",
+      "visual_mode": "parabola_symmetry",
       "params": {
-        "seed": 17
+        "mid": 8,
+        "u": 2,
+        "c": 60
       }
     }
   ],
   "competitor_reference": {
-    "query": "viral math puzzle geometry",
-    "video_id": "8tXWDZxxjQg",
-    "title": "Make it 150/innovative teaching idea #youtubeshorts #viral #brainlearning #maths #education #shorts",
-    "channel": "study with dk sir 1988",
-    "views": 24310845,
-    "likes": 93918,
-    "duration": "PT25S",
-    "thumbnail_url": "https://i.ytimg.com/vi/8tXWDZxxjQg/maxresdefault.jpg"
+    "query": "solve quadratic without formula trick",
+    "video_id": "MqvIqR45_wg",
+    "title": "How to do math like this kid",
+    "channel": "Your Math Bestie",
+    "views": 24923540,
+    "likes": 950816,
+    "duration": "PT57S",
+    "thumbnail_url": "https://i.ytimg.com/vi/MqvIqR45_wg/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [
-    "desmos 3d graph",
-    "desmos 3d"
-  ],
+  "autocomplete_keywords": [],
   "chapters": [
-    "00:00 - Clifford Torus"
+    "00:00 - Symmetry Quadratic Trick"
   ]
 }

@@ -68,7 +68,8 @@
     "short_aft_desmos3d_ep016",
     "short_night_trap_015_h14",
     "short_morn_circle_018_8x1_r13",
-    "short_aft_desmos3d_ep017"
+    "short_aft_desmos3d_ep017",
+    "short_night_quad_016"
   ],
   "records": [
     {
@@ -539,6 +540,13 @@
       "blueprint_id": "short_aft_desmos3d_ep017",
       "video_id": "6OmiptNNZy0",
       "title": "Clifford Torus in Desmos #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-26T20:05:37.717737+00:00",
+      "format": "short",
+      "blueprint_id": "short_night_quad_016",
+      "video_id": "qRnzhqSviOQ",
+      "title": "Solve x^2-16x+60=0 in 5 Seconds! #Shorts"
     }
   ]
 }
