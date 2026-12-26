@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-25T21:16:30.037685+00:00",
+  "generated_at_utc": "2026-12-26T10:37:19.702874+00:00",
   "format": "short",
-  "selected_blueprint_id": "short_night_trap_015_h14",
+  "selected_blueprint_id": "short_morn_circle_018_8x1_r13",
   "top_competitor_outliers": [
     {
       "query": "viral math puzzle geometry",
       "video_id": "ZzrViqtQ3qk",
       "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
       "channel": "Jashu Teacher ",
-      "views": 105214493,
-      "likes": 957754,
+      "views": 105407742,
+      "likes": 958642,
       "duration": "PT47S",
       "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
     },
@@ -18,8 +18,8 @@
       "video_id": "8tXWDZxxjQg",
       "title": "Make it 150/innovative teaching idea #youtubeshorts #viral #brainlearning #maths #education #shorts",
       "channel": "study with dk sir 1988",
-      "views": 24232392,
-      "likes": 93679,
+      "views": 24289838,
+      "likes": 93873,
       "duration": "PT25S",
       "thumbnail_url": "https://i.ytimg.com/vi/8tXWDZxxjQg/maxresdefault.jpg"
     },
@@ -28,8 +28,8 @@
       "video_id": "DvQgpfrI4Ag",
       "title": "How do we fit the little triangle into the frame?#Puzzles #IQ #iqtest",
       "channel": "PuzzleHive",
-      "views": 13115148,
-      "likes": 200580,
+      "views": 13115231,
+      "likes": 200578,
       "duration": "PT1M2S",
       "thumbnail_url": "https://i.ytimg.com/vi/DvQgpfrI4Ag/maxresdefault.jpg"
     },
@@ -38,18 +38,28 @@
       "video_id": "qhdeTZlKUac",
       "title": "How can I put this triangle in?#iq #iqproject #iqtest #puzzle #puzzles",
       "channel": "UNIVEA",
-      "views": 9254958,
-      "likes": 121977,
+      "views": 9254978,
+      "likes": 121976,
       "duration": "PT40S",
       "thumbnail_url": "https://i.ytimg.com/vi/qhdeTZlKUac/maxresdefault.jpg"
+    },
+    {
+      "query": "geometry puzzle what's the radius",
+      "video_id": "td6pdA3wTLo",
+      "title": "Geometry Box in Just 100 Rs by Radius #shorts SYShorts 202",
+      "channel": "Student Yard",
+      "views": 7176892,
+      "likes": 211680,
+      "duration": "PT41S",
+      "thumbnail_url": "https://i.ytimg.com/vi/td6pdA3wTLo/maxresdefault.jpg"
     },
     {
       "query": "desmos math trick",
       "video_id": "rpxC-g247fU",
       "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
       "channel": "Yoru ",
-      "views": 3523310,
-      "likes": 224337,
+      "views": 3523561,
+      "likes": 224341,
       "duration": "PT14S",
       "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
@@ -58,8 +68,8 @@
       "video_id": "Rb5oK6xea0U",
       "title": "A Triangle With Four Sides?",
       "channel": "Lingualin",
-      "views": 2804011,
-      "likes": 52633,
+      "views": 2804172,
+      "likes": 52635,
       "duration": "PT37S",
       "thumbnail_url": "https://i.ytimg.com/vi/Rb5oK6xea0U/maxresdefault.jpg"
     },
@@ -68,8 +78,8 @@
       "video_id": "-pGNBb8M3LQ",
       "title": "A Beginner's Guide to Desmos on the SAT Math",
       "channel": "LearnSATMath",
-      "views": 2717459,
-      "likes": 122784,
+      "views": 2717576,
+      "likes": 122783,
       "duration": "PT17M4S",
       "thumbnail_url": "https://i.ytimg.com/vi/-pGNBb8M3LQ/maxresdefault.jpg"
     },
@@ -78,8 +88,8 @@
       "video_id": "1bTkbmHx944",
       "title": "All of SAT Math Explained in 26 Minutes",
       "channel": "LearnSATMath",
-      "views": 2342527,
-      "likes": 83366,
+      "views": 2342897,
+      "likes": 83369,
       "duration": "PT26M50S",
       "thumbnail_url": "https://i.ytimg.com/vi/1bTkbmHx944/maxresdefault.jpg"
     },
@@ -88,28 +98,14 @@
       "video_id": "DtdgfXnXN24",
       "title": "I accidentally cheated on the SAT, so I told the proctor",
       "channel": "CrocPrep",
-      "views": 2238111,
-      "likes": 41069,
+      "views": 2239984,
+      "likes": 41088,
       "duration": "PT22S",
       "thumbnail_url": "https://i.ytimg.com/vi/DtdgfXnXN24/maxresdefault.jpg"
-    },
-    {
-      "query": "desmos math trick",
-      "video_id": "e-O4nwVHQ-Y",
-      "title": "The Last SAT Desmos Guide You'll Need",
-      "channel": "James Lu SAT",
-      "views": 1236668,
-      "likes": 28519,
-      "duration": "PT1H52M5S",
-      "thumbnail_url": "https://i.ytimg.com/vi/e-O4nwVHQ-Y/maxresdefault.jpg"
     }
   ],
   "youtube_autocomplete_suggestions": {
-    "impossible right triangle altitude hypotenuse area": [
-      "altitude to the hypotenuse of a right triangle",
-      "right triangle altitude theorem",
-      "how to prove a triangle is a right triangle"
-    ],
+    "geometry puzzle what's the radius": [],
     "desmos math trick": [
       "desmos math tricks",
       "desmos math tricks sat",
@@ -121,8 +117,8 @@
     "viral math puzzle geometry": [
       "viral math puzzle",
       "puzzles and brain teasers",
-      "puzzles or riddles",
-      "math puzzles and riddles"
+      "math puzzles and riddles",
+      "puzzles or riddles"
     ]
   },
   "already_published_channel_titles_checked": 30

@@ -66,7 +66,8 @@
     "short_night_oly_014_base8",
     "short_morn_semi_017_r50",
     "short_aft_desmos3d_ep016",
-    "short_night_trap_015_h14"
+    "short_night_trap_015_h14",
+    "short_morn_circle_018_8x1_r13"
   ],
   "records": [
     {
@@ -523,6 +524,13 @@
       "blueprint_id": "short_night_trap_015_h14",
       "video_id": "UL5VRSCEMcY",
       "title": "99% Miss This Triangle Trap (Hyp=14, H=8) #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-26T10:37:54.912920+00:00",
+      "format": "short",
+      "blueprint_id": "short_morn_circle_018_8x1_r13",
+      "video_id": "NDUyXeK8-cw",
+      "title": "Find Radius R (8x1 Corner Puzzle #18) #Shorts"
     }
   ]
 }

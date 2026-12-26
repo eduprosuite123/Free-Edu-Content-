@@ -1,37 +1,36 @@
 {
-  "generated_at_utc": "2026-12-25T21:16:30.037685+00:00",
+  "generated_at_utc": "2026-12-26T10:37:19.702874+00:00",
   "format": "short",
-  "blueprint_id": "short_night_trap_015_h14",
-  "category": "Interview Trap",
+  "blueprint_id": "short_morn_circle_018_8x1_r13",
+  "category": "Geometry Puzzle",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "INTERVIEW TRAP",
-    "focal_label": "AREA = ?",
-    "sub_tag": "HYP=14, H=8",
-    "theme": "cyan_red",
-    "visual_type": "impossible_triangle"
+    "badge_top": "99% FAIL THIS",
+    "focal_label": "R = ?",
+    "sub_tag": "8x1 CORNER",
+    "theme": "red_gold",
+    "visual_type": "corner_rectangle_circle"
   },
-  "title": "99% Miss This Triangle Trap (Hyp=14, H=8) #Shorts",
-  "short_hook": "A right triangle has hypotenuse 14 and height 8. What is its area?",
+  "title": "Find Radius R (8x1 Corner Puzzle #18) #Shorts",
+  "short_hook": "A 8 by 1 rectangle sits in the corner. Find circle radius R in 10 seconds!",
   "desmos_expressions": [
-    "x^2 + y^2 = 49 {y >= 0}",
-    "y = 8"
+    "(x - 13)^2 + (y - 13)^2 = 169"
   ],
   "stages": [
     {
-      "stage_title": "Thales Semicircle Trap",
-      "problem": "A right triangle has hypotenuse 14 and altitude 8. Find its area.",
-      "trap": "Multiplying 0.5 * 14 * 8 = 56 blindly!",
-      "proof": "Max height on a semicircle of diameter 14 is radius 7! Since 8 > 7, this triangle is geometrically IMPOSSIBLE!",
-      "visual_mode": "impossible_triangle",
+      "stage_title": "Corner 8x1 Circle Puzzle",
+      "problem": "A 8 by 1 rectangle sits in the corner of a square. A tangent circle passes through (8, 1). Find radius R.",
+      "trap": "Guessing R by eye instead of drawing the right triangle to center (R, R).",
+      "proof": "By Pythagoras: (R - 8)^2 + (R - 1)^2 = R^2. Expanding gives the 5-12-13 right triangle, so R = 13!",
+      "visual_mode": "corner_rectangle_circle",
       "params": {
-        "hyp": 14,
-        "h": 8,
-        "max_h": 7
+        "w": 8,
+        "h": 1,
+        "R": 13
       }
     }
   ],
@@ -40,17 +39,13 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 105214493,
-    "likes": 957754,
+    "views": 105407742,
+    "likes": 958642,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [
-    "altitude to the hypotenuse of a right triangle",
-    "right triangle altitude theorem",
-    "how to prove a triangle is a right triangle"
-  ],
+  "autocomplete_keywords": [],
   "chapters": [
-    "00:00 - Thales Semicircle Trap"
+    "00:00 - Corner 8x1 Circle Puzzle"
   ]
 }
