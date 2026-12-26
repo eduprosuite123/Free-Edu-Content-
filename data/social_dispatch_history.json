@@ -1,12 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-12-12T17:52:23.500963+00:00",
-    "slot_id": "pinterest_video",
-    "platform": "Pinterest",
-    "type": "Video Pin",
-    "mode": "live"
-  },
-  {
     "timestamp_utc": "2026-12-12T18:21:43.564020+00:00",
     "slot_id": "threads_midday",
     "platform": "Threads",
@@ -1397,6 +1390,13 @@
     "slot_id": "pinterest_static_2",
     "platform": "Pinterest",
     "type": "Static Pin 2:3",
+    "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-26T02:01:09.691063+00:00",
+    "slot_id": "threads_night",
+    "platform": "Threads",
+    "type": "Night Recap",
     "mode": "live"
   }
 ]
