@@ -1,51 +1,53 @@
 {
-  "generated_at_utc": "2026-12-26T10:37:19.702874+00:00",
+  "generated_at_utc": "2026-12-26T15:42:57.514424+00:00",
   "format": "short",
-  "blueprint_id": "short_morn_circle_018_8x1_r13",
-  "category": "Geometry Puzzle",
+  "blueprint_id": "short_aft_desmos3d_ep017",
+  "category": "Desmos 3D Art",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "99% FAIL THIS",
-    "focal_label": "R = ?",
-    "sub_tag": "8x1 CORNER",
-    "theme": "red_gold",
-    "visual_type": "corner_rectangle_circle"
+    "badge_top": "DESMOS 3D",
+    "focal_label": "WATCH THIS!",
+    "sub_tag": "SUBMANIFOLD OF ",
+    "theme": "purple_cyan",
+    "visual_type": "desmos_3d_parametric"
   },
-  "title": "Find Radius R (8x1 Corner Puzzle #18) #Shorts",
-  "short_hook": "A 8 by 1 rectangle sits in the corner. Find circle radius R in 10 seconds!",
+  "title": "Clifford Torus in Desmos #Shorts",
+  "short_hook": "Watch how pure calculus builds Clifford Torus in Desmos!",
   "desmos_expressions": [
-    "(x - 13)^2 + (y - 13)^2 = 169"
+    "u = [0, 0.2 ... 2\\pi]",
+    "v = [0, 0.2 ... 2\\pi]"
   ],
   "stages": [
     {
-      "stage_title": "Corner 8x1 Circle Puzzle",
-      "problem": "A 8 by 1 rectangle sits in the corner of a square. A tangent circle passes through (8, 1). Find radius R.",
-      "trap": "Guessing R by eye instead of drawing the right triangle to center (R, R).",
-      "proof": "By Pythagoras: (R - 8)^2 + (R - 1)^2 = R^2. Expanding gives the 5-12-13 right triangle, so R = 13!",
-      "visual_mode": "corner_rectangle_circle",
+      "stage_title": "Clifford Torus",
+      "problem": "How does Desmos plot Clifford Torus using parametric equations?",
+      "trap": "Assuming graphing calculators only draw flat 2D functions.",
+      "proof": "The Clifford torus lives in the 3-sphere S^3 in 4D space. It is a completely flat torus with zero Gaussian curvature everywhere, avoiding the inner distortion of standard 3D donuts.",
+      "visual_mode": "desmos_3d_parametric",
       "params": {
-        "w": 8,
-        "h": 1,
-        "R": 13
+        "seed": 17
       }
     }
   ],
   "competitor_reference": {
     "query": "viral math puzzle geometry",
-    "video_id": "ZzrViqtQ3qk",
-    "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
-    "channel": "Jashu Teacher ",
-    "views": 105407742,
-    "likes": 958642,
-    "duration": "PT47S",
-    "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
+    "video_id": "8tXWDZxxjQg",
+    "title": "Make it 150/innovative teaching idea #youtubeshorts #viral #brainlearning #maths #education #shorts",
+    "channel": "study with dk sir 1988",
+    "views": 24310845,
+    "likes": 93918,
+    "duration": "PT25S",
+    "thumbnail_url": "https://i.ytimg.com/vi/8tXWDZxxjQg/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [],
+  "autocomplete_keywords": [
+    "desmos 3d graph",
+    "desmos 3d"
+  ],
   "chapters": [
-    "00:00 - Corner 8x1 Circle Puzzle"
+    "00:00 - Clifford Torus"
   ]
 }
