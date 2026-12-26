@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-26T22:17:50.414015+00:00",
+  "last_updated_utc": "2026-12-26T22:38:21.862210+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -57,9 +57,10 @@
         "journeyman plumbing test questions",
         "plumbing 45 degree offset",
         "upc number check digit",
-        "upc code problem",
         "upc code without sms",
-        "upc code"
+        "what is upc code for sim",
+        "upc code problem",
+        "upc code not received from airtel"
       ],
       "top_hook": "Master Plumber Exam Study Guide"
     },
