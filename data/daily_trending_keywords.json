@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-26T17:57:03.076840+00:00",
+  "last_updated_utc": "2026-12-26T18:18:03.671895+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -54,12 +54,7 @@
         "journeyman plumber test prep",
         "journeyman plumber practice exam",
         "plumbing journeyman test prep",
-        "journeyman plumbing test questions",
-        "plumbing 45 degree offset",
-        "upc number check digit",
-        "upc code problem",
-        "upc code without sms",
-        "upc code"
+        "journeyman plumbing test questions"
       ],
       "top_hook": "Master Plumber Exam Study Guide"
     },
@@ -81,6 +76,7 @@
         "epa 608 type 2 practice test",
         "hvac vacuum micron gauge",
         "hvac vacuum pump oil",
+        "epa 608 core test answers",
         "epa core test answers",
         "epa 608 exam practice questions",
         "epa 608 type 1 test answers"
@@ -108,7 +104,8 @@
       ],
       "youtube_queries": [
         "ap calculus fundamental theorem of calculus",
-        "ap calc ab fundamental theorem of calculus"
+        "proof for fundamental theorem of calculus",
+        "ap calc bc integrals"
       ],
       "top_hook": "Ap Calculus Ab Review Sheet Pdf"
     },
