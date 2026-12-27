@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-27T01:47:00.096889+00:00",
+  "last_updated_utc": "2026-12-27T02:22:02.349718+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -109,7 +109,8 @@
       ],
       "youtube_queries": [
         "ap calculus fundamental theorem of calculus",
-        "ap calc ab fundamental theorem of calculus"
+        "proof for fundamental theorem of calculus",
+        "ap calc bc integrals"
       ],
       "top_hook": "Ap Calculus Ab Review Sheet Pdf"
     },
