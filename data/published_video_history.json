@@ -69,7 +69,8 @@
     "short_night_trap_015_h14",
     "short_morn_circle_018_8x1_r13",
     "short_aft_desmos3d_ep017",
-    "short_night_quad_016"
+    "short_night_quad_016",
+    "short_aft_desmos3d_ep018"
   ],
   "records": [
     {
@@ -547,6 +548,13 @@
       "blueprint_id": "short_night_quad_016",
       "video_id": "qRnzhqSviOQ",
       "title": "Solve x^2-16x+60=0 in 5 Seconds! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-27T16:12:52.403142+00:00",
+      "format": "short",
+      "blueprint_id": "short_aft_desmos3d_ep018",
+      "video_id": "2FdJvL9PaRA",
+      "title": "4D 16-Cell in Desmos #Shorts"
     }
   ]
 }
