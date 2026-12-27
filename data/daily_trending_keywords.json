@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-26T23:53:06.776751+00:00",
+  "last_updated_utc": "2026-12-27T01:10:29.407720+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -19,11 +19,7 @@
       "youtube_queries": [
         "journeyman electrician exam prep 2026",
         "master electrician exam prep 2026",
-        "journeyman electrician exam prep 2023",
-        "journeyman electrician exam 2023",
-        "journeyman electrician exam prep",
         "nec box fill calculations",
-        "nec conduit fill calculations",
         "conduit bending formulas",
         "conduit bending calculations",
         "electrician apprenticeship test study guide",
@@ -54,6 +50,7 @@
         "journeyman plumber practice exam",
         "plumbing journeyman test prep",
         "journeyman plumbing test questions",
+        "plumbing 45 degree offset",
         "upc number check digit",
         "upc code problem",
         "upc code without sms",
@@ -107,8 +104,7 @@
       ],
       "youtube_queries": [
         "ap calculus fundamental theorem of calculus",
-        "ap calc ab fundamental theorem of calculus",
-        "calculus fundamental theorem of calculus"
+        "ap calc ab fundamental theorem of calculus"
       ],
       "top_hook": "Ap Calculus Ab Review Sheet Pdf"
     },
@@ -126,6 +122,7 @@
         "ap stats formula sheet given"
       ],
       "youtube_queries": [
+        "stats hypothesis testing (p-value method)",
         "ap stats hypothesis testing review",
         "ap stats hypothesis testing"
       ],
@@ -146,8 +143,7 @@
         "programmatic seo with ai",
         "programmatic seo case study",
         "sitemap google search console",
-        "sitemap url google search console",
-        "submitting sitemap to google search console"
+        "sitemap url google search console"
       ],
       "top_hook": "Self Service Programmatic"
     }
