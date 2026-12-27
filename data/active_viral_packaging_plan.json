@@ -1,34 +1,35 @@
 {
-  "generated_at_utc": "2026-12-27T16:12:20.770583+00:00",
+  "generated_at_utc": "2026-12-27T20:35:25.582482+00:00",
   "format": "short",
-  "blueprint_id": "short_aft_desmos3d_ep018",
-  "category": "Desmos 3D Art",
+  "blueprint_id": "short_night_oly_017_base3",
+  "category": "Olympiad Math",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DESMOS 3D",
-    "focal_label": "WATCH THIS!",
-    "sub_tag": "REGULAR 4-POLYT",
+    "badge_top": "OLYMPIAD HACK",
+    "focal_label": "3^x+9^x",
+    "sub_tag": "GOLDEN RATIO",
     "theme": "purple_cyan",
-    "visual_type": "desmos_3d_parametric"
+    "visual_type": "exponential_olympiad"
   },
-  "title": "4D 16-Cell in Desmos #Shorts",
-  "short_hook": "Watch how pure calculus builds 4D 16-Cell in Desmos!",
+  "title": "Olympiad Hack: 3^x + 9^x = 27^x! #Shorts",
+  "short_hook": "Can you solve 3 to the x plus 9 to the x equals 27 to the x?",
   "desmos_expressions": [
-    "V_{16} = \\text{Permutations of } (\\pm 1, 0, 0, 0)"
+    "y = 3^x + 9^x",
+    "y = 27^x"
   ],
   "stages": [
     {
-      "stage_title": "4D 16-Cell",
-      "problem": "How does Desmos plot 4D 16-Cell using parametric equations?",
-      "trap": "Assuming graphing calculators only draw flat 2D functions.",
-      "proof": "The 16-cell is the 4D analogue of the octahedron. It has 8 vertices, 24 edges, 32 triangular faces, and 16 tetrahedral cells, serving as the dual polytope to the tesseract.",
-      "visual_mode": "desmos_3d_parametric",
+      "stage_title": "Base-3 Golden Ratio Trick",
+      "problem": "Solve 3^x + 9^x = 27^x for real x.",
+      "trap": "Taking logs across a sum instead of dividing by the smallest exponential term.",
+      "proof": "Divide by 3^x to get 1 + 3^x = (3^x)^2. So 3^x = phi (Golden Ratio), giving x = log base 3 of phi \u2248 0.438!",
+      "visual_mode": "exponential_olympiad",
       "params": {
-        "seed": 18
+        "x_sol": 0.438
       }
     }
   ],
@@ -37,16 +38,15 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 105854805,
-    "likes": 960277,
+    "views": 105936672,
+    "likes": 960639,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "desmos 3d graph",
-    "desmos 3d"
+    "olympiad exponential problem"
   ],
   "chapters": [
-    "00:00 - 4D 16-Cell"
+    "00:00 - Base-3 Golden Ratio Trick"
   ]
 }
