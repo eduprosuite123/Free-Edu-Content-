@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-27T21:11:23.478370+00:00",
+  "last_updated_utc": "2026-12-27T21:32:47.159379+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -25,8 +25,6 @@
         "nec box fill calculations",
         "nec conduit fill calculations",
         "box fill calculations mike holt",
-        "conduit bending formulas",
-        "conduit bending calculations",
         "electrician apprenticeship test study guide",
         "electrician apprenticeship aptitude test",
         "electrical apprenticeship assessment test",
@@ -79,11 +77,9 @@
         "epa 608 universal practice test",
         "epa certification test answers",
         "epa 608 exam practice questions 1-100",
-        "hvac vacuum micron gauge",
-        "hvac vacuum pump oil",
-        "epa core test answers",
-        "epa 608 exam practice questions",
-        "epa 608 type 1 test answers"
+        "epa 608 core test answers",
+        "epa 608 certification test answers",
+        "epa 608 core practice test"
       ],
       "top_hook": "Epa 608 Universal Practice Test Pdf"
     },
@@ -127,7 +123,8 @@
       ],
       "youtube_queries": [
         "stats hypothesis testing (p-value method)",
-        "p value method for hypothesis testing"
+        "ap stats hypothesis testing review",
+        "ap stats hypothesis testing"
       ],
       "top_hook": "Ap Stats Normalcdf"
     },
