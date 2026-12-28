@@ -1,35 +1,35 @@
 {
-  "generated_at_utc": "2026-12-27T20:35:25.582482+00:00",
+  "generated_at_utc": "2026-12-28T12:27:31.933778+00:00",
   "format": "short",
-  "blueprint_id": "short_night_oly_017_base3",
-  "category": "Olympiad Math",
+  "blueprint_id": "short_morn_semi_019_r55",
+  "category": "Geometry Puzzle",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "OLYMPIAD HACK",
-    "focal_label": "3^x+9^x",
-    "sub_tag": "GOLDEN RATIO",
-    "theme": "purple_cyan",
-    "visual_type": "exponential_olympiad"
+    "badge_top": "10-SEC PUZZLE",
+    "focal_label": "AREA = ?",
+    "sub_tag": "R = 55",
+    "theme": "gold_navy",
+    "visual_type": "square_in_semicircle"
   },
-  "title": "Olympiad Hack: 3^x + 9^x = 27^x! #Shorts",
-  "short_hook": "Can you solve 3 to the x plus 9 to the x equals 27 to the x?",
+  "title": "Square Inside Semicircle (R=55) #Shorts",
+  "short_hook": "A square sits inside a semicircle of radius 55. What is its exact area?",
   "desmos_expressions": [
-    "y = 3^x + 9^x",
-    "y = 27^x"
+    "x^2 + y^2 = 3025 {y >= 0}"
   ],
   "stages": [
     {
-      "stage_title": "Base-3 Golden Ratio Trick",
-      "problem": "Solve 3^x + 9^x = 27^x for real x.",
-      "trap": "Taking logs across a sum instead of dividing by the smallest exponential term.",
-      "proof": "Divide by 3^x to get 1 + 3^x = (3^x)^2. So 3^x = phi (Golden Ratio), giving x = log base 3 of phi \u2248 0.438!",
-      "visual_mode": "exponential_olympiad",
+      "stage_title": "Semicircle Square R=55",
+      "problem": "A square is inscribed in a semicircle of radius R = 55. Find the exact area of the square.",
+      "trap": "Solving for irrational side length s first.",
+      "proof": "From (s/2)^2 + s^2 = R^2, we get (5/4)*s^2 = 55^2. Thus Area = s^2 = 0.8 * 3025 = 2420!",
+      "visual_mode": "square_in_semicircle",
       "params": {
-        "x_sol": 0.438
+        "R": 55,
+        "area": 2420
       }
     }
   ],
@@ -38,15 +38,17 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 105936672,
-    "likes": 960639,
+    "views": 106123948,
+    "likes": 961261,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "olympiad exponential problem"
+    "square inscribed in a triangle",
+    "square inscribed in a circle",
+    "construct square inscribed in a circle"
   ],
   "chapters": [
-    "00:00 - Base-3 Golden Ratio Trick"
+    "00:00 - Semicircle Square R=55"
   ]
 }

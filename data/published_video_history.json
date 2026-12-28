@@ -71,7 +71,8 @@
     "short_aft_desmos3d_ep017",
     "short_night_quad_016",
     "short_aft_desmos3d_ep018",
-    "short_night_oly_017_base3"
+    "short_night_oly_017_base3",
+    "short_morn_semi_019_r55"
   ],
   "records": [
     {
@@ -563,6 +564,13 @@
       "blueprint_id": "short_night_oly_017_base3",
       "video_id": "YlKc8rS82Z8",
       "title": "Olympiad Hack: 3^x + 9^x = 27^x! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-28T12:28:08.145893+00:00",
+      "format": "short",
+      "blueprint_id": "short_morn_semi_019_r55",
+      "video_id": "F9pz_9C6pe0",
+      "title": "Square Inside Semicircle (R=55) #Shorts"
     }
   ]
 }
