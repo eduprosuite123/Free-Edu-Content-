@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-28T03:03:44.572405+00:00",
+  "last_updated_utc": "2026-12-28T07:04:55.358152+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -30,8 +30,8 @@
         "electrician apprenticeship test study guide",
         "electrician apprenticeship aptitude test",
         "electrical apprenticeship assessment test",
-        "electrician apprenticeship aptitude test study guide",
-        "electrician apprenticeship test prep"
+        "electrician apprenticeship test prep",
+        "electrician apprenticeship aptitude test study guide"
       ],
       "top_hook": "Master Electrician Exam Prep 2026"
     },
@@ -79,6 +79,7 @@
         "epa 608 universal practice test",
         "epa certification test answers",
         "epa 608 type 2 practice test",
+        "epa 608 certification test answers",
         "hvac vacuum micron gauge",
         "hvac vacuum pump oil",
         "epa 608 core test answers",
@@ -109,7 +110,7 @@
       ],
       "youtube_queries": [
         "ap calculus fundamental theorem of calculus",
-        "ap calc ab fundamental theorem of calculus"
+        "calculus fundamental theorem of calculus"
       ],
       "top_hook": "Ap Calculus Ab Review Sheet Pdf"
     },
@@ -127,6 +128,8 @@
         "ap stats formula sheet given"
       ],
       "youtube_queries": [
+        "ap stats normal cdf",
+        "invnorm ti 84 plus ce",
         "stats hypothesis testing (p-value method)",
         "ap stats hypothesis testing review",
         "ap stats hypothesis testing"
@@ -142,14 +145,14 @@
         "self hosted segment"
       ],
       "youtube_queries": [
-        "programmatic seo webflow",
         "programmatic seo tutorial",
         "programmatic seo wordpress",
+        "programmatic seo webflow",
         "programmatic seo with ai",
         "programmatic seo case study",
         "sitemap google search console",
-        "submitting sitemap to google search console",
-        "sitemap url google search console"
+        "sitemap url google search console",
+        "submitting sitemap to google search console"
       ],
       "top_hook": "Self Service Programmatic"
     }
