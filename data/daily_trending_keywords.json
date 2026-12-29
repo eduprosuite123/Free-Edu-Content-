@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-29T20:39:17.039864+00:00",
+  "last_updated_utc": "2026-12-29T20:56:48.822367+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -55,6 +55,7 @@
         "journeyman plumber practice exam",
         "plumbing journeyman test prep",
         "journeyman plumbing test questions",
+        "plumbing 45 degree offset",
         "upc number check digit",
         "upc code problem",
         "upc code without sms",
@@ -75,11 +76,15 @@
         "hvac vacuum microns"
       ],
       "youtube_queries": [
+        "epa 608 universal practice test",
+        "epa certification test answers",
+        "epa 608 type 2 practice test",
         "hvac vacuum micron gauge",
         "hvac vacuum pump oil",
         "epa 608 core test answers",
-        "epa 608 certification test answers",
-        "epa 608 core practice test"
+        "epa core test answers",
+        "epa 608 exam practice questions",
+        "epa 608 type 1 test answers"
       ],
       "top_hook": "Epa 608 Universal Practice Test Pdf"
     },
@@ -91,13 +96,21 @@
         "ap calculus ab cheat sheet reddit",
         "ap calculus cheat sheet filetype pdf",
         "ap calculus ab cheat sheets",
+        "ti 84 shortcuts",
+        "ti 84 ap calculus programs",
+        "ti 84 ap calculus",
+        "ti 84 fnint syntax",
+        "ti 84 for ap stats",
         "ap calculus fundamental theorem of calculus",
         "ap calculus fundamental theorem",
         "ap calculus fundamental theorem of calculus frq",
         "ap calculus fundamental theorem of calculus worksheet",
         "ap calculus ab fundamental theorem problems"
       ],
-      "youtube_queries": [],
+      "youtube_queries": [
+        "ap calculus fundamental theorem of calculus",
+        "ap calc ab fundamental theorem of calculus"
+      ],
       "top_hook": "Ap Calculus Ab Review Sheet Pdf"
     },
     "ap_statistics": {
@@ -106,11 +119,17 @@
         "ap stats normalcdf",
         "ap stats invnorm",
         "ap statistics normal cdf calculator",
-        "how to use normalcdf on ti 84 ap stats video"
+        "how to use normalcdf on ti 84 ap stats video",
+        "ap stats formula sheet explained",
+        "ap stats formula sheet guide",
+        "ap stats formula sheet review",
+        "ap stats formula sheet pdf",
+        "ap stats formula sheet given"
       ],
       "youtube_queries": [
         "stats hypothesis testing (p-value method)",
-        "p value approach hypothesis testing"
+        "ap stats hypothesis testing review",
+        "ap stats hypothesis testing"
       ],
       "top_hook": "Ap Stats Normalcdf"
     },
@@ -123,6 +142,11 @@
         "self hosted segment"
       ],
       "youtube_queries": [
+        "programmatic seo webflow",
+        "programmatic seo tutorial",
+        "programmatic seo wordpress",
+        "programmatic seo with ai",
+        "programmatic seo case study",
         "sitemap google search console",
         "sitemap url google search console",
         "submitting sitemap to google search console"
