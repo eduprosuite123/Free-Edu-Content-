@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-29T01:12:53.465704+00:00",
+  "last_updated_utc": "2026-12-29T02:04:03.979771+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -80,11 +80,7 @@
         "epa certification test answers",
         "epa 608 type 2 practice test",
         "hvac vacuum micron gauge",
-        "hvac vacuum pump oil",
-        "epa 608 core test answers",
-        "epa core test answers",
-        "epa 608 exam practice questions",
-        "epa 608 type 1 test answers"
+        "hvac vacuum pump oil"
       ],
       "top_hook": "Epa 608 Universal Practice Test Pdf"
     },
@@ -109,7 +105,8 @@
       ],
       "youtube_queries": [
         "ap calculus fundamental theorem of calculus",
-        "ap calc ab fundamental theorem of calculus"
+        "ap calc bc integrals",
+        "proof for fundamental theorem of calculus"
       ],
       "top_hook": "Ap Calculus Ab Review Sheet Pdf"
     },
@@ -126,11 +123,7 @@
         "ap stats formula sheet pdf",
         "ap stats formula sheet given"
       ],
-      "youtube_queries": [
-        "stats hypothesis testing (p-value method)",
-        "ap stats hypothesis testing review",
-        "ap stats hypothesis testing"
-      ],
+      "youtube_queries": [],
       "top_hook": "Ap Stats Normalcdf"
     },
     "gitseo": {
@@ -142,13 +135,8 @@
         "self hosted segment"
       ],
       "youtube_queries": [
-        "programmatic seo tutorial",
-        "programmatic seo webflow",
-        "programmatic seo wordpress",
         "programmatic seo with ai",
-        "programmatic seo case study",
-        "sitemap google search console",
-        "sitemap url google search console"
+        "programmatic seo case study"
       ],
       "top_hook": "Self Service Programmatic"
     }
