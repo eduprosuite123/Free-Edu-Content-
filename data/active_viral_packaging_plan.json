@@ -1,34 +1,36 @@
 {
-  "generated_at_utc": "2026-12-29T17:17:08.305066+00:00",
+  "generated_at_utc": "2026-12-29T22:10:14.083163+00:00",
   "format": "short",
-  "blueprint_id": "short_aft_desmos3d_ep019",
-  "category": "Desmos 3D Art",
+  "blueprint_id": "short_night_quad_019",
+  "category": "SAT Algebra Hack",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DESMOS 3D",
-    "focal_label": "WATCH THIS!",
-    "sub_tag": "SELF-DUAL 4-POL",
-    "theme": "purple_cyan",
-    "visual_type": "desmos_3d_parametric"
+    "badge_top": "5-SEC SAT HACK",
+    "focal_label": "x^2-22x+117",
+    "sub_tag": "NO FORMULA!",
+    "theme": "emerald_dark",
+    "visual_type": "parabola_symmetry"
   },
-  "title": "The 24-Cell in Desmos #Shorts",
-  "short_hook": "Watch how pure calculus builds The 24-Cell in Desmos!",
+  "title": "Solve x^2-22x+117=0 in 5 Seconds! #Shorts",
+  "short_hook": "Solve x squared minus 22 x plus 117 equals 0 without the quadratic formula!",
   "desmos_expressions": [
-    "\\text{24 Octahedral Cells in 4-Space}"
+    "y = x^2 - 22x + 117"
   ],
   "stages": [
     {
-      "stage_title": "The 24-Cell",
-      "problem": "How does Desmos plot The 24-Cell using parametric equations?",
-      "trap": "Assuming graphing calculators only draw flat 2D functions.",
-      "proof": "The 24-cell is entirely unique to four dimensions; it has no analogue in 3D or any other dimension. It is self-dual and made of 24 regular octahedra.",
-      "visual_mode": "desmos_3d_parametric",
+      "stage_title": "Symmetry Quadratic Trick",
+      "problem": "Solve x^2 - 22x + 117 = 0 in 5 seconds.",
+      "trap": "Plugging huge numbers into b^2 - 4ac.",
+      "proof": "Midpoint is 11. Solve (11-u)(11+u) = 117, so 121 - u^2 = 117, giving u = 2. Roots are 9 and 13!",
+      "visual_mode": "parabola_symmetry",
       "params": {
-        "seed": 19
+        "mid": 11,
+        "u": 2,
+        "c": 117
       }
     }
   ],
@@ -37,16 +39,13 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 106223756,
-    "likes": 961560,
+    "views": 106232871,
+    "likes": 961584,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [
-    "desmos 3d graph",
-    "desmos 3d"
-  ],
+  "autocomplete_keywords": [],
   "chapters": [
-    "00:00 - The 24-Cell"
+    "00:00 - Symmetry Quadratic Trick"
   ]
 }
