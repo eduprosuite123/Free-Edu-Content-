@@ -1,35 +1,37 @@
 {
-  "generated_at_utc": "2026-12-28T12:27:31.933778+00:00",
+  "generated_at_utc": "2026-12-29T00:36:28.692486+00:00",
   "format": "short",
-  "blueprint_id": "short_morn_semi_019_r55",
-  "category": "Geometry Puzzle",
+  "blueprint_id": "short_night_trap_018_h20",
+  "category": "Interview Trap",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "10-SEC PUZZLE",
+    "badge_top": "INTERVIEW TRAP",
     "focal_label": "AREA = ?",
-    "sub_tag": "R = 55",
-    "theme": "gold_navy",
-    "visual_type": "square_in_semicircle"
+    "sub_tag": "HYP=20, H=11",
+    "theme": "cyan_red",
+    "visual_type": "impossible_triangle"
   },
-  "title": "Square Inside Semicircle (R=55) #Shorts",
-  "short_hook": "A square sits inside a semicircle of radius 55. What is its exact area?",
+  "title": "99% Miss This Triangle Trap (Hyp=20, H=11) #Shorts",
+  "short_hook": "A right triangle has hypotenuse 20 and height 11. What is its area?",
   "desmos_expressions": [
-    "x^2 + y^2 = 3025 {y >= 0}"
+    "x^2 + y^2 = 100 {y >= 0}",
+    "y = 11"
   ],
   "stages": [
     {
-      "stage_title": "Semicircle Square R=55",
-      "problem": "A square is inscribed in a semicircle of radius R = 55. Find the exact area of the square.",
-      "trap": "Solving for irrational side length s first.",
-      "proof": "From (s/2)^2 + s^2 = R^2, we get (5/4)*s^2 = 55^2. Thus Area = s^2 = 0.8 * 3025 = 2420!",
-      "visual_mode": "square_in_semicircle",
+      "stage_title": "Thales Semicircle Trap",
+      "problem": "A right triangle has hypotenuse 20 and altitude 11. Find its area.",
+      "trap": "Multiplying 0.5 * 20 * 11 = 110 blindly!",
+      "proof": "Max height on a semicircle of diameter 20 is radius 10! Since 11 > 10, this triangle is geometrically IMPOSSIBLE!",
+      "visual_mode": "impossible_triangle",
       "params": {
-        "R": 55,
-        "area": 2420
+        "hyp": 20,
+        "h": 11,
+        "max_h": 10
       }
     }
   ],
@@ -38,17 +40,17 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 106123948,
-    "likes": 961261,
+    "views": 106195887,
+    "likes": 961475,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "square inscribed in a triangle",
-    "square inscribed in a circle",
-    "construct square inscribed in a circle"
+    "altitude to the hypotenuse of a right triangle",
+    "right triangle altitude theorem",
+    "how to prove a triangle is a right triangle"
   ],
   "chapters": [
-    "00:00 - Semicircle Square R=55"
+    "00:00 - Thales Semicircle Trap"
   ]
 }
