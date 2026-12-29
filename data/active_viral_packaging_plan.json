@@ -1,36 +1,34 @@
 {
-  "generated_at_utc": "2026-12-29T11:40:18.202348+00:00",
+  "generated_at_utc": "2026-12-29T17:17:08.305066+00:00",
   "format": "short",
-  "blueprint_id": "short_morn_circle_020_6x3_r15",
-  "category": "Geometry Puzzle",
+  "blueprint_id": "short_aft_desmos3d_ep019",
+  "category": "Desmos 3D Art",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "99% FAIL THIS",
-    "focal_label": "R = ?",
-    "sub_tag": "6x3 CORNER",
-    "theme": "red_gold",
-    "visual_type": "corner_rectangle_circle"
+    "badge_top": "DESMOS 3D",
+    "focal_label": "WATCH THIS!",
+    "sub_tag": "SELF-DUAL 4-POL",
+    "theme": "purple_cyan",
+    "visual_type": "desmos_3d_parametric"
   },
-  "title": "Find Radius R (6x3 Corner Puzzle #20) #Shorts",
-  "short_hook": "A 6 by 3 rectangle sits in the corner. Find circle radius R in 10 seconds!",
+  "title": "The 24-Cell in Desmos #Shorts",
+  "short_hook": "Watch how pure calculus builds The 24-Cell in Desmos!",
   "desmos_expressions": [
-    "(x - 15)^2 + (y - 15)^2 = 225"
+    "\\text{24 Octahedral Cells in 4-Space}"
   ],
   "stages": [
     {
-      "stage_title": "Corner 6x3 Circle Puzzle",
-      "problem": "A 6 by 3 rectangle sits in the corner of a square. A tangent circle passes through (6, 3). Find radius R.",
-      "trap": "Guessing R by eye instead of drawing the right triangle to center (R, R).",
-      "proof": "By Pythagoras: (R - 6)^2 + (R - 3)^2 = R^2. Expanding gives the 9-12-15 right triangle, so R = 15!",
-      "visual_mode": "corner_rectangle_circle",
+      "stage_title": "The 24-Cell",
+      "problem": "How does Desmos plot The 24-Cell using parametric equations?",
+      "trap": "Assuming graphing calculators only draw flat 2D functions.",
+      "proof": "The 24-cell is entirely unique to four dimensions; it has no analogue in 3D or any other dimension. It is self-dual and made of 24 regular octahedra.",
+      "visual_mode": "desmos_3d_parametric",
       "params": {
-        "w": 6,
-        "h": 3,
-        "R": 15
+        "seed": 19
       }
     }
   ],
@@ -39,15 +37,16 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 106210799,
-    "likes": 961524,
+    "views": 106223756,
+    "likes": 961560,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "geometry circle and triangle"
+    "desmos 3d graph",
+    "desmos 3d"
   ],
   "chapters": [
-    "00:00 - Corner 6x3 Circle Puzzle"
+    "00:00 - The 24-Cell"
   ]
 }

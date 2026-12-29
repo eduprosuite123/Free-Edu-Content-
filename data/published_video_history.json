@@ -74,7 +74,8 @@
     "short_night_oly_017_base3",
     "short_morn_semi_019_r55",
     "short_night_trap_018_h20",
-    "short_morn_circle_020_6x3_r15"
+    "short_morn_circle_020_6x3_r15",
+    "short_aft_desmos3d_ep019"
   ],
   "records": [
     {
@@ -587,6 +588,13 @@
       "blueprint_id": "short_morn_circle_020_6x3_r15",
       "video_id": "-fI6paSaCds",
       "title": "Find Radius R (6x3 Corner Puzzle #20) #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-29T17:18:13.522947+00:00",
+      "format": "short",
+      "blueprint_id": "short_aft_desmos3d_ep019",
+      "video_id": "x9Mdr54e-Pk",
+      "title": "The 24-Cell in Desmos #Shorts"
     }
   ]
 }
