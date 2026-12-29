@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-29T22:47:58.948979+00:00",
+  "last_updated_utc": "2026-12-29T23:53:43.797208+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -23,9 +23,10 @@
         "journeyman electrician exam 2023",
         "journeyman electrician exam prep",
         "nec box fill calculations",
-        "box fill calculations mike holt",
         "nec conduit fill calculations",
-        "nec 2020 box fill",
+        "box fill calculations mike holt",
+        "conduit bending formulas",
+        "conduit bending calculations",
         "electrician apprenticeship test study guide",
         "electrician apprenticeship aptitude test",
         "electrical apprenticeship assessment test",
@@ -147,8 +148,7 @@
         "programmatic seo with ai",
         "programmatic seo case study",
         "sitemap google search console",
-        "sitemap url google search console",
-        "submitting sitemap to google search console"
+        "sitemap url google search console"
       ],
       "top_hook": "Self Service Programmatic"
     }
