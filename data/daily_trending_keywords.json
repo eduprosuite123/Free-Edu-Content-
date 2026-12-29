@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-29T04:48:15.482417+00:00",
+  "last_updated_utc": "2026-12-29T07:29:52.486036+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -30,8 +30,8 @@
         "electrician apprenticeship test study guide",
         "electrician apprenticeship aptitude test",
         "electrical apprenticeship assessment test",
-        "electrician apprenticeship aptitude test study guide",
-        "electrician apprenticeship test prep"
+        "electrician apprenticeship test prep",
+        "electrician apprenticeship aptitude test study guide"
       ],
       "top_hook": "Master Electrician Exam Prep 2026"
     },
@@ -56,8 +56,8 @@
         "plumbing journeyman test prep",
         "journeyman plumbing test questions",
         "plumbing 45 degree offset",
-        "upc code problem",
         "upc number check digit",
+        "upc code problem",
         "upc code without sms",
         "upc code"
       ],
@@ -109,13 +109,17 @@
       ],
       "youtube_queries": [
         "ap calculus fundamental theorem of calculus",
-        "ap calc ab fundamental theorem of calculus"
+        "calculus fundamental theorem of calculus"
       ],
       "top_hook": "Ap Calculus Ab Review Sheet Pdf"
     },
     "ap_statistics": {
       "badge": "AP STATISTICS SCORE 5",
       "google_queries": [
+        "ap stats normalcdf",
+        "ap stats invnorm",
+        "ap statistics normal cdf calculator",
+        "how to use normalcdf on ti 84 ap stats video",
         "ap stats formula sheet explained",
         "ap stats formula sheet guide",
         "ap stats formula sheet review",
@@ -123,11 +127,12 @@
         "ap stats formula sheet given"
       ],
       "youtube_queries": [
+        "ap stats normal cdf",
         "stats hypothesis testing (p-value method)",
         "ap stats hypothesis testing review",
         "ap stats hypothesis testing"
       ],
-      "top_hook": "Ap Stats Formula Sheet Explained"
+      "top_hook": "Ap Stats Normalcdf"
     },
     "gitseo": {
       "badge": "GITSEO PROGRAMMATIC ENGINE",
@@ -144,7 +149,8 @@
         "programmatic seo with ai",
         "programmatic seo case study",
         "sitemap google search console",
-        "sitemap url google search console"
+        "sitemap url google search console",
+        "submitting sitemap to google search console"
       ],
       "top_hook": "Self Service Programmatic"
     }
