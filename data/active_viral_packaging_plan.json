@@ -1,35 +1,58 @@
 {
-  "generated_at_utc": "2026-12-30T17:01:18.117002+00:00",
-  "format": "short",
-  "blueprint_id": "short_aft_desmos3d_ep020",
-  "category": "Desmos 3D Art",
+  "generated_at_utc": "2026-12-30T20:08:06.306522+00:00",
+  "format": "long",
+  "blueprint_id": "desmos3d_long_ep010",
+  "category": "3D Wireframe & Mesh Engines",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DESMOS 3D",
-    "focal_label": "WATCH THIS!",
-    "sub_tag": "EMBEDDED NON-OR",
-    "theme": "purple_cyan",
+    "badge_top": "DESMOS 3D HACK",
+    "focal_label": "PURE MATH",
+    "sub_tag": "REAL PROJECTIVE",
+    "theme": "emerald_dark",
     "visual_type": "desmos_3d_parametric"
   },
-  "title": "True 4D Klein Bottle in Desmos #Shorts",
-  "short_hook": "Watch how pure calculus builds True 4D Klein Bottle in Desmos!",
+  "title": "Steiner's Roman Surface: Projective Plane in 3D Desmos (Full Visual & Equation Breakdown)",
+  "short_hook": "Watch how pure calculus builds Roman Surface inside Desmos!",
   "desmos_expressions": [
-    "u = [0, 0.2 ... 2\\pi]",
-    "v = [0, 0.2 ... 2\\pi]"
+    "u = [-\\pi/2, -0.4\\pi ... \\pi/2]",
+    "v = [-\\pi/2, -0.4\\pi ... \\pi/2]",
+    "x(u, v) = \\sin(2u)\\cos(v)^2",
+    "y(u, v) = \\sin(u)\\sin(2v)",
+    "z(u, v) = \\cos(u)\\sin(2v)"
   ],
   "stages": [
     {
-      "stage_title": "True 4D Klein Bottle",
-      "problem": "How does Desmos plot True 4D Klein Bottle using parametric equations?",
-      "trap": "Assuming graphing calculators only draw flat 2D functions.",
-      "proof": "In 3-space, a Klein bottle is forced to intersect itself. In 4D space, the fourth coordinate w acts as a spatial bridge, allowing the tube to loop back into itself with zero self-intersection.",
+      "stage_title": "Visual Challenge: Roman Surface",
+      "problem": "How can we project Roman Surface onto a 2D Desmos plane using pure equations?",
+      "trap": "Trying to draw 3D surfaces manually without parametric angles and rotation matrices.",
+      "proof": "Steiner's Roman surface is a non-orientable immersion of the real projective plane in 3-space. It features tetrahedral symmetry with six pinch-point singularities.",
       "visual_mode": "desmos_3d_parametric",
       "params": {
-        "seed": 20
+        "seed": 10
+      }
+    },
+    {
+      "stage_title": "Step 2: Core Parametric & Rotation Equations",
+      "problem": "Examine the key math concepts behind Episode 10: Real Projective Plane RP^2, Self-Intersection Pinch Points, Steiner Cross-Cap.",
+      "trap": "Forgetting perspective depth scaling (Z + K2) when rotating around X and Z axes.",
+      "proof": "The real projective plane cannot be embedded in three dimensions without intersecting itself. Steiner's Roman surface is one of its most elegant immersions, possessing tetrahedral symmetry and six singular pinch points.",
+      "visual_mode": "desmos_3d_parametric",
+      "params": {
+        "seed": 17
+      }
+    },
+    {
+      "stage_title": "Step 3: Interactive Slider & Exam Intuition",
+      "problem": "How does changing parameters A and B transform the projected geometry?",
+      "trap": "Treating 3D projections as static drawings instead of dynamic matrix transformations.",
+      "proof": "Animating rotation sliders A and B reveals hidden symmetries, intersections, and curvature properties immediately.",
+      "visual_mode": "desmos_3d_parametric",
+      "params": {
+        "seed": 23
       }
     }
   ],
@@ -38,15 +61,18 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 106249368,
-    "likes": 961648,
+    "views": 106254278,
+    "likes": 961662,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "3d graphing in desmos"
+    "desmos 3d graph",
+    "desmos 3d"
   ],
   "chapters": [
-    "00:00 - True 4D Klein Bottle"
+    "00:00 - Visual Challenge: Roman Surface",
+    "00:51 - Step 2: Core Parametric & Rotation Equations",
+    "01:51 - Step 3: Interactive Slider & Exam Intuition"
   ]
 }

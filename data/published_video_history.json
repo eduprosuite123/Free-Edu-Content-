@@ -16,7 +16,8 @@
     "desmos3d_long_ep006",
     "desmos3d_long_ep007",
     "desmos3d_long_ep008",
-    "desmos3d_long_ep009"
+    "desmos3d_long_ep009",
+    "desmos3d_long_ep010"
   ],
   "published_ids_short": [
     "viral_geom_01_circle_radius",
@@ -619,6 +620,13 @@
       "blueprint_id": "short_aft_desmos3d_ep020",
       "video_id": "MfxWJFrAZZI",
       "title": "True 4D Klein Bottle in Desmos #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-30T20:10:01.524737+00:00",
+      "format": "long",
+      "blueprint_id": "desmos3d_long_ep010",
+      "video_id": "POV_5gGn7BI",
+      "title": "Steiner's Roman Surface: Projective Plane in 3D Desmos (Full Visual & Equation Breakdown)"
     }
   ]
 }
