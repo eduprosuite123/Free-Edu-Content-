@@ -1,58 +1,35 @@
 {
-  "generated_at_utc": "2026-12-30T20:08:06.306522+00:00",
-  "format": "long",
-  "blueprint_id": "desmos3d_long_ep010",
-  "category": "3D Wireframe & Mesh Engines",
+  "generated_at_utc": "2026-12-30T21:59:38.529760+00:00",
+  "format": "short",
+  "blueprint_id": "short_night_oly_020_base6",
+  "category": "Olympiad Math",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DESMOS 3D HACK",
-    "focal_label": "PURE MATH",
-    "sub_tag": "REAL PROJECTIVE",
-    "theme": "emerald_dark",
-    "visual_type": "desmos_3d_parametric"
+    "badge_top": "OLYMPIAD HACK",
+    "focal_label": "6^x+36^x",
+    "sub_tag": "GOLDEN RATIO",
+    "theme": "purple_cyan",
+    "visual_type": "exponential_olympiad"
   },
-  "title": "Steiner's Roman Surface: Projective Plane in 3D Desmos (Full Visual & Equation Breakdown)",
-  "short_hook": "Watch how pure calculus builds Roman Surface inside Desmos!",
+  "title": "Olympiad Hack: 6^x + 36^x = 216^x! #Shorts",
+  "short_hook": "Can you solve 6 to the x plus 36 to the x equals 216 to the x?",
   "desmos_expressions": [
-    "u = [-\\pi/2, -0.4\\pi ... \\pi/2]",
-    "v = [-\\pi/2, -0.4\\pi ... \\pi/2]",
-    "x(u, v) = \\sin(2u)\\cos(v)^2",
-    "y(u, v) = \\sin(u)\\sin(2v)",
-    "z(u, v) = \\cos(u)\\sin(2v)"
+    "y = 6^x + 36^x",
+    "y = 216^x"
   ],
   "stages": [
     {
-      "stage_title": "Visual Challenge: Roman Surface",
-      "problem": "How can we project Roman Surface onto a 2D Desmos plane using pure equations?",
-      "trap": "Trying to draw 3D surfaces manually without parametric angles and rotation matrices.",
-      "proof": "Steiner's Roman surface is a non-orientable immersion of the real projective plane in 3-space. It features tetrahedral symmetry with six pinch-point singularities.",
-      "visual_mode": "desmos_3d_parametric",
+      "stage_title": "Base-6 Golden Ratio Trick",
+      "problem": "Solve 6^x + 36^x = 216^x for real x.",
+      "trap": "Taking logs across a sum instead of dividing by the smallest exponential term.",
+      "proof": "Divide by 6^x to get 1 + 6^x = (6^x)^2. So 6^x = phi (Golden Ratio), giving x = log base 6 of phi \u2248 0.2686!",
+      "visual_mode": "exponential_olympiad",
       "params": {
-        "seed": 10
-      }
-    },
-    {
-      "stage_title": "Step 2: Core Parametric & Rotation Equations",
-      "problem": "Examine the key math concepts behind Episode 10: Real Projective Plane RP^2, Self-Intersection Pinch Points, Steiner Cross-Cap.",
-      "trap": "Forgetting perspective depth scaling (Z + K2) when rotating around X and Z axes.",
-      "proof": "The real projective plane cannot be embedded in three dimensions without intersecting itself. Steiner's Roman surface is one of its most elegant immersions, possessing tetrahedral symmetry and six singular pinch points.",
-      "visual_mode": "desmos_3d_parametric",
-      "params": {
-        "seed": 17
-      }
-    },
-    {
-      "stage_title": "Step 3: Interactive Slider & Exam Intuition",
-      "problem": "How does changing parameters A and B transform the projected geometry?",
-      "trap": "Treating 3D projections as static drawings instead of dynamic matrix transformations.",
-      "proof": "Animating rotation sliders A and B reveals hidden symmetries, intersections, and curvature properties immediately.",
-      "visual_mode": "desmos_3d_parametric",
-      "params": {
-        "seed": 23
+        "x_sol": 0.2686
       }
     }
   ],
@@ -61,18 +38,15 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 106254278,
-    "likes": 961662,
+    "views": 106256174,
+    "likes": 961663,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "desmos 3d graph",
-    "desmos 3d"
+    "olympiad exponential problem"
   ],
   "chapters": [
-    "00:00 - Visual Challenge: Roman Surface",
-    "00:51 - Step 2: Core Parametric & Rotation Equations",
-    "01:51 - Step 3: Interactive Slider & Exam Intuition"
+    "00:00 - Base-6 Golden Ratio Trick"
   ]
 }

@@ -79,7 +79,8 @@
     "short_aft_desmos3d_ep019",
     "short_night_quad_019",
     "short_morn_semi_021_r60",
-    "short_aft_desmos3d_ep020"
+    "short_aft_desmos3d_ep020",
+    "short_night_oly_020_base6"
   ],
   "records": [
     {
@@ -627,6 +628,13 @@
       "blueprint_id": "desmos3d_long_ep010",
       "video_id": "POV_5gGn7BI",
       "title": "Steiner's Roman Surface: Projective Plane in 3D Desmos (Full Visual & Equation Breakdown)"
+    },
+    {
+      "published_at_utc": "2026-12-30T22:00:21.518820+00:00",
+      "format": "short",
+      "blueprint_id": "short_night_oly_020_base6",
+      "video_id": "CjxDS82W90I",
+      "title": "Olympiad Hack: 6^x + 36^x = 216^x! #Shorts"
     }
   ]
 }
