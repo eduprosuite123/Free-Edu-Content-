@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-29T23:53:43.797208+00:00",
+  "last_updated_utc": "2026-12-30T00:06:46.306759+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -135,12 +135,7 @@
     },
     "gitseo": {
       "badge": "GITSEO PROGRAMMATIC ENGINE",
-      "google_queries": [
-        "self service programmatic",
-        "self serve programmatic",
-        "self hosted productivity",
-        "self hosted segment"
-      ],
+      "google_queries": [],
       "youtube_queries": [
         "programmatic seo webflow",
         "programmatic seo tutorial",
@@ -150,7 +145,7 @@
         "sitemap google search console",
         "sitemap url google search console"
       ],
-      "top_hook": "Self Service Programmatic"
+      "top_hook": "Programmatic Seo Github Pages"
     }
   }
 }
