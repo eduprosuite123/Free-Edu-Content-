@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-30T22:53:42.373056+00:00",
+  "last_updated_utc": "2026-12-30T23:54:57.861808+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -78,7 +78,7 @@
       "youtube_queries": [
         "epa 608 universal practice test",
         "epa certification test answers",
-        "epa 608 exam practice questions 1-100",
+        "epa 608 type 2 practice test",
         "hvac vacuum micron gauge",
         "hvac vacuum pump oil",
         "epa 608 core test answers",
@@ -127,7 +127,6 @@
         "ap stats formula sheet given"
       ],
       "youtube_queries": [
-        "stats hypothesis testing (p-value method)",
         "ap stats hypothesis testing review",
         "ap stats hypothesis testing"
       ],
@@ -144,9 +143,10 @@
       "youtube_queries": [
         "programmatic seo with ai",
         "programmatic seo case study",
-        "sitemap google search console",
-        "submitting sitemap to google search console",
-        "sitemap url google search console"
+        "sitemap wordpress google search console",
+        "how to add sitemap on google search console",
+        "google search console sitemap",
+        "google search console sitemap blogger"
       ],
       "top_hook": "Self Service Programmatic"
     }
