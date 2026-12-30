@@ -1,12 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-12-16T22:27:45.143795+00:00",
-    "slot_id": "pinterest_static_1",
-    "platform": "Pinterest",
-    "type": "Static Pin 2:3",
-    "mode": "live"
-  },
-  {
     "timestamp_utc": "2026-12-16T22:59:47.140201+00:00",
     "slot_id": "fb_reel_2",
     "platform": "Facebook",
@@ -1394,6 +1387,13 @@
   },
   {
     "timestamp_utc": "2026-12-30T06:56:25.478663+00:00",
+    "slot_id": "threads_morning",
+    "platform": "Threads",
+    "type": "Morning Quick Tip",
+    "mode": "live"
+  },
+  {
+    "timestamp_utc": "2026-12-30T07:47:57.847017+00:00",
     "slot_id": "threads_morning",
     "platform": "Threads",
     "type": "Morning Quick Tip",
