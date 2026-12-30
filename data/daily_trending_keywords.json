@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-30T07:47:39.538484+00:00",
+  "last_updated_utc": "2026-12-30T19:51:29.106592+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -53,8 +53,8 @@
         "master plumber exam study guide philippines",
         "journeyman plumber test prep",
         "journeyman plumber practice exam",
-        "journeyman plumbing test questions",
         "plumbing journeyman test prep",
+        "journeyman plumbing test questions",
         "plumbing 45 degree offset",
         "upc number check digit",
         "upc code problem",
@@ -78,7 +78,7 @@
       "youtube_queries": [
         "epa 608 universal practice test",
         "epa certification test answers",
-        "epa 608 type 2 practice test",
+        "epa 608 exam practice questions 1-100",
         "hvac vacuum micron gauge",
         "hvac vacuum pump oil",
         "epa 608 core test answers",
@@ -109,7 +109,7 @@
       ],
       "youtube_queries": [
         "ap calculus fundamental theorem of calculus",
-        "calculus fundamental theorem of calculus"
+        "ap calc ab fundamental theorem of calculus"
       ],
       "top_hook": "Ap Calculus Ab Review Sheet Pdf"
     },
@@ -127,6 +127,7 @@
         "ap stats formula sheet given"
       ],
       "youtube_queries": [
+        "stats hypothesis testing (p-value method)",
         "ap stats hypothesis testing review",
         "ap stats hypothesis testing"
       ],
@@ -141,14 +142,11 @@
         "self hosted segment"
       ],
       "youtube_queries": [
-        "programmatic seo webflow",
-        "programmatic seo tutorial",
-        "programmatic seo wordpress",
         "programmatic seo with ai",
         "programmatic seo case study",
         "sitemap google search console",
-        "sitemap url google search console",
-        "submitting sitemap to google search console"
+        "submitting sitemap to google search console",
+        "sitemap url google search console"
       ],
       "top_hook": "Self Service Programmatic"
     }
