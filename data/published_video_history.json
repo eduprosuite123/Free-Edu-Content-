@@ -77,7 +77,8 @@
     "short_morn_circle_020_6x3_r15",
     "short_aft_desmos3d_ep019",
     "short_night_quad_019",
-    "short_morn_semi_021_r60"
+    "short_morn_semi_021_r60",
+    "short_aft_desmos3d_ep020"
   ],
   "records": [
     {
@@ -611,6 +612,13 @@
       "blueprint_id": "short_morn_semi_021_r60",
       "video_id": "z1iYz9OjiRM",
       "title": "Square Inside Semicircle (R=60) #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-30T17:01:52.418023+00:00",
+      "format": "short",
+      "blueprint_id": "short_aft_desmos3d_ep020",
+      "video_id": "MfxWJFrAZZI",
+      "title": "True 4D Klein Bottle in Desmos #Shorts"
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-30T11:15:44.972050+00:00",
+  "generated_at_utc": "2026-12-30T17:01:18.117002+00:00",
   "format": "short",
-  "selected_blueprint_id": "short_morn_semi_021_r60",
+  "selected_blueprint_id": "short_aft_desmos3d_ep020",
   "top_competitor_outliers": [
     {
       "query": "viral math puzzle geometry",
       "video_id": "ZzrViqtQ3qk",
       "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
       "channel": "Jashu Teacher ",
-      "views": 106243416,
-      "likes": 961617,
+      "views": 106249368,
+      "likes": 961648,
       "duration": "PT47S",
       "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
     },
@@ -18,7 +18,7 @@
       "video_id": "DvQgpfrI4Ag",
       "title": "How do we fit the little triangle into the frame?#Puzzles #IQ #iqtest",
       "channel": "PuzzleHive",
-      "views": 13115838,
+      "views": 13115849,
       "likes": 200571,
       "duration": "PT1M2S",
       "thumbnail_url": "https://i.ytimg.com/vi/DvQgpfrI4Ag/maxresdefault.jpg"
@@ -28,18 +28,28 @@
       "video_id": "GubTciHY_K4",
       "title": "Worlds Hardest Geometry Dash Math Equation! \ud83d\ude31\ud83e\udd14",
       "channel": "ItzBran",
-      "views": 9215041,
+      "views": 9215058,
       "likes": 132917,
       "duration": "PT19S",
       "thumbnail_url": "https://i.ytimg.com/vi/GubTciHY_K4/maxresdefault.jpg"
+    },
+    {
+      "query": "desmos 3d math visualization",
+      "video_id": "rpxC-g247fU",
+      "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
+      "channel": "Yoru ",
+      "views": 3526466,
+      "likes": 224352,
+      "duration": "PT14S",
+      "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
     {
       "query": "desmos math trick",
       "video_id": "rpxC-g247fU",
       "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
       "channel": "Yoru ",
-      "views": 3526266,
-      "likes": 224351,
+      "views": 3526466,
+      "likes": 224352,
       "duration": "PT14S",
       "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
@@ -48,8 +58,8 @@
       "video_id": "Rb5oK6xea0U",
       "title": "A Triangle With Four Sides?",
       "channel": "Lingualin",
-      "views": 2806148,
-      "likes": 52648,
+      "views": 2806279,
+      "likes": 52653,
       "duration": "PT37S",
       "thumbnail_url": "https://i.ytimg.com/vi/Rb5oK6xea0U/maxresdefault.jpg"
     },
@@ -58,8 +68,8 @@
       "video_id": "-pGNBb8M3LQ",
       "title": "A Beginner's Guide to Desmos on the SAT Math",
       "channel": "LearnSATMath",
-      "views": 2719074,
-      "likes": 122793,
+      "views": 2719159,
+      "likes": 122795,
       "duration": "PT17M4S",
       "thumbnail_url": "https://i.ytimg.com/vi/-pGNBb8M3LQ/maxresdefault.jpg"
     },
@@ -68,7 +78,7 @@
       "video_id": "HQc-54hQ8kw",
       "title": "How To Solve The Hardest Easy Geometry Problem",
       "channel": "MindYourDecisions",
-      "views": 2356287,
+      "views": 2356301,
       "likes": 32184,
       "duration": "PT8M5S",
       "thumbnail_url": "https://i.ytimg.com/vi/HQc-54hQ8kw/maxresdefault.jpg"
@@ -78,8 +88,8 @@
       "video_id": "1bTkbmHx944",
       "title": "All of SAT Math Explained in 26 Minutes",
       "channel": "LearnSATMath",
-      "views": 2347246,
-      "likes": 83414,
+      "views": 2347493,
+      "likes": 83418,
       "duration": "PT26M50S",
       "thumbnail_url": "https://i.ytimg.com/vi/1bTkbmHx944/maxresdefault.jpg"
     },
@@ -88,27 +98,15 @@
       "video_id": "DtdgfXnXN24",
       "title": "I accidentally cheated on the SAT, so I told the proctor",
       "channel": "CrocPrep",
-      "views": 2253208,
-      "likes": 41206,
+      "views": 2253375,
+      "likes": 41209,
       "duration": "PT22S",
       "thumbnail_url": "https://i.ytimg.com/vi/DtdgfXnXN24/maxresdefault.jpg"
-    },
-    {
-      "query": "desmos math trick",
-      "video_id": "e-O4nwVHQ-Y",
-      "title": "The Last SAT Desmos Guide You'll Need",
-      "channel": "James Lu SAT",
-      "views": 1241944,
-      "likes": 28586,
-      "duration": "PT1H52M5S",
-      "thumbnail_url": "https://i.ytimg.com/vi/e-O4nwVHQ-Y/maxresdefault.jpg"
     }
   ],
   "youtube_autocomplete_suggestions": {
-    "square inscribed in semicircle area puzzle": [
-      "square inscribed in a triangle",
-      "construct square inscribed in a circle",
-      "square inscribed in a circle"
+    "desmos 3d math visualization": [
+      "3d graphing in desmos"
     ],
     "desmos math trick": [
       "desmos math tricks",
@@ -121,8 +119,7 @@
     "viral math puzzle geometry": [
       "viral math puzzle",
       "puzzles and brain teasers",
-      "puzzles or riddles",
-      "math puzzles and riddles"
+      "puzzles or riddles"
     ]
   },
   "already_published_channel_titles_checked": 30
