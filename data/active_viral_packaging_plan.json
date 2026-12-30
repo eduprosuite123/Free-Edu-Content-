@@ -1,36 +1,35 @@
 {
-  "generated_at_utc": "2026-12-29T22:10:14.083163+00:00",
+  "generated_at_utc": "2026-12-30T11:15:44.972050+00:00",
   "format": "short",
-  "blueprint_id": "short_night_quad_019",
-  "category": "SAT Algebra Hack",
+  "blueprint_id": "short_morn_semi_021_r60",
+  "category": "Geometry Puzzle",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "5-SEC SAT HACK",
-    "focal_label": "x^2-22x+117",
-    "sub_tag": "NO FORMULA!",
-    "theme": "emerald_dark",
-    "visual_type": "parabola_symmetry"
+    "badge_top": "10-SEC PUZZLE",
+    "focal_label": "AREA = ?",
+    "sub_tag": "R = 60",
+    "theme": "gold_navy",
+    "visual_type": "square_in_semicircle"
   },
-  "title": "Solve x^2-22x+117=0 in 5 Seconds! #Shorts",
-  "short_hook": "Solve x squared minus 22 x plus 117 equals 0 without the quadratic formula!",
+  "title": "Square Inside Semicircle (R=60) #Shorts",
+  "short_hook": "A square sits inside a semicircle of radius 60. What is its exact area?",
   "desmos_expressions": [
-    "y = x^2 - 22x + 117"
+    "x^2 + y^2 = 3600 {y >= 0}"
   ],
   "stages": [
     {
-      "stage_title": "Symmetry Quadratic Trick",
-      "problem": "Solve x^2 - 22x + 117 = 0 in 5 seconds.",
-      "trap": "Plugging huge numbers into b^2 - 4ac.",
-      "proof": "Midpoint is 11. Solve (11-u)(11+u) = 117, so 121 - u^2 = 117, giving u = 2. Roots are 9 and 13!",
-      "visual_mode": "parabola_symmetry",
+      "stage_title": "Semicircle Square R=60",
+      "problem": "A square is inscribed in a semicircle of radius R = 60. Find the exact area of the square.",
+      "trap": "Solving for irrational side length s first.",
+      "proof": "From (s/2)^2 + s^2 = R^2, we get (5/4)*s^2 = 60^2. Thus Area = s^2 = 0.8 * 3600 = 2880!",
+      "visual_mode": "square_in_semicircle",
       "params": {
-        "mid": 11,
-        "u": 2,
-        "c": 117
+        "R": 60,
+        "area": 2880
       }
     }
   ],
@@ -39,13 +38,17 @@
     "video_id": "ZzrViqtQ3qk",
     "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
     "channel": "Jashu Teacher ",
-    "views": 106232871,
-    "likes": 961584,
+    "views": 106243416,
+    "likes": 961617,
     "duration": "PT47S",
     "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [],
+  "autocomplete_keywords": [
+    "square inscribed in a triangle",
+    "construct square inscribed in a circle",
+    "square inscribed in a circle"
+  ],
   "chapters": [
-    "00:00 - Symmetry Quadratic Trick"
+    "00:00 - Semicircle Square R=60"
   ]
 }
