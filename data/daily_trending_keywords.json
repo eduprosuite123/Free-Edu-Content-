@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-31T01:13:13.562216+00:00",
+  "last_updated_utc": "2026-12-31T02:07:57.021382+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -19,11 +19,19 @@
       "youtube_queries": [
         "journeyman electrician exam prep 2026",
         "master electrician exam prep 2026",
+        "journeyman electrician exam prep 2023",
+        "journeyman electrician exam 2023",
+        "journeyman electrician exam prep",
         "nec box fill calculations",
-        "box fill calculations mike holt",
         "nec conduit fill calculations",
+        "box fill calculations mike holt",
         "conduit bending formulas",
-        "conduit bending calculations"
+        "conduit bending calculations",
+        "electrician apprenticeship test study guide",
+        "electrician apprenticeship aptitude test",
+        "electrical apprenticeship assessment test",
+        "electrician apprenticeship aptitude test study guide",
+        "electrician apprenticeship test prep"
       ],
       "top_hook": "Master Electrician Exam Prep 2026"
     },
@@ -43,9 +51,14 @@
       ],
       "youtube_queries": [
         "master plumber exam study guide philippines",
+        "journeyman plumber test prep",
+        "journeyman plumber practice exam",
+        "plumbing journeyman test prep",
+        "journeyman plumbing test questions",
         "plumbing 45 degree offset",
         "upc number check digit",
         "upc code problem",
+        "upc code without sms",
         "upc code"
       ],
       "top_hook": "Master Plumber Exam Study Guide"
@@ -68,8 +81,6 @@
         "epa 608 type 2 practice test",
         "hvac vacuum micron gauge",
         "hvac vacuum pump oil",
-        "hvac vacuum pump not working",
-        "hvac vacuum pump repair",
         "epa 608 core test answers",
         "epa core test answers",
         "epa 608 exam practice questions",
@@ -96,7 +107,10 @@
         "ap calculus fundamental theorem of calculus worksheet",
         "ap calculus ab fundamental theorem problems"
       ],
-      "youtube_queries": [],
+      "youtube_queries": [
+        "ap calculus fundamental theorem of calculus",
+        "ap calc ab fundamental theorem of calculus"
+      ],
       "top_hook": "Ap Calculus Ab Review Sheet Pdf"
     },
     "ap_statistics": {
@@ -114,7 +128,8 @@
       ],
       "youtube_queries": [
         "stats hypothesis testing (p-value method)",
-        "p value approach hypothesis testing"
+        "ap stats hypothesis testing review",
+        "ap stats hypothesis testing"
       ],
       "top_hook": "Ap Stats Normalcdf"
     },
@@ -127,6 +142,9 @@
         "self hosted segment"
       ],
       "youtube_queries": [
+        "programmatic seo webflow",
+        "programmatic seo tutorial",
+        "programmatic seo wordpress",
         "programmatic seo with ai",
         "programmatic seo case study",
         "sitemap google search console",
