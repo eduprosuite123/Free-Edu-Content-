@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-31T20:07:11.338553+00:00",
+  "last_updated_utc": "2026-12-31T20:26:21.123004+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -82,7 +82,6 @@
         "epa 608 exam practice questions 1-100",
         "hvac vacuum micron gauge",
         "hvac vacuum pump oil",
-        "hvac vacuum pump not working",
         "epa 608 core test answers",
         "epa core test answers",
         "epa 608 exam practice questions",
@@ -129,10 +128,7 @@
         "ap stats formula sheet given"
       ],
       "youtube_queries": [
-        "ap stats normal cdf",
-        "stats hypothesis testing (p-value method)",
-        "ap stats hypothesis testing review",
-        "ap stats hypothesis testing"
+        "ap stats normal cdf"
       ],
       "top_hook": "Ap Stats Normalcdf"
     },
@@ -148,8 +144,6 @@
         "programmatic seo tutorial",
         "programmatic seo wordpress",
         "programmatic seo webflow",
-        "programmatic seo with ai",
-        "programmatic seo case study",
         "sitemap google search console",
         "sitemap url google search console"
       ],
