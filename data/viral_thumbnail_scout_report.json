@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-31T17:14:06.490896+00:00",
-  "format": "short",
-  "selected_blueprint_id": "short_aft_desmos3d_ep021",
+  "generated_at_utc": "2026-12-31T20:28:07.127844+00:00",
+  "format": "long",
+  "selected_blueprint_id": "desmos3d_long_ep011",
   "top_competitor_outliers": [
     {
       "query": "viral math puzzle geometry",
       "video_id": "DvQgpfrI4Ag",
       "title": "How do we fit the little triangle into the frame?#Puzzles #IQ #iqtest",
       "channel": "PuzzleHive",
-      "views": 13115961,
-      "likes": 200564,
+      "views": 13115981,
+      "likes": 200562,
       "duration": "PT1M2S",
       "thumbnail_url": "https://i.ytimg.com/vi/DvQgpfrI4Ag/maxresdefault.jpg"
     },
@@ -18,7 +18,7 @@
       "video_id": "GubTciHY_K4",
       "title": "Worlds Hardest Geometry Dash Math Equation! \ud83d\ude31\ud83e\udd14",
       "channel": "ItzBran",
-      "views": 9215113,
+      "views": 9215117,
       "likes": 132872,
       "duration": "PT19S",
       "thumbnail_url": "https://i.ytimg.com/vi/GubTciHY_K4/maxresdefault.jpg"
@@ -28,7 +28,7 @@
       "video_id": "rWRfn-j5nvY",
       "title": "Can you solve this equation?",
       "channel": "Sambucha",
-      "views": 6684920,
+      "views": 6684928,
       "likes": 324559,
       "duration": "PT28S",
       "thumbnail_url": "https://i.ytimg.com/vi/rWRfn-j5nvY/hqdefault.jpg"
@@ -38,8 +38,8 @@
       "video_id": "rpxC-g247fU",
       "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
       "channel": "Yoru ",
-      "views": 3527146,
-      "likes": 224340,
+      "views": 3527249,
+      "likes": 224339,
       "duration": "PT14S",
       "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
@@ -48,8 +48,8 @@
       "video_id": "rpxC-g247fU",
       "title": "Desmos drawing #maths #art #desmos #drawing #graphs",
       "channel": "Yoru ",
-      "views": 3527146,
-      "likes": 224340,
+      "views": 3527249,
+      "likes": 224339,
       "duration": "PT14S",
       "thumbnail_url": "https://i.ytimg.com/vi/rpxC-g247fU/maxresdefault.jpg"
     },
@@ -58,8 +58,8 @@
       "video_id": "Rb5oK6xea0U",
       "title": "A Triangle With Four Sides?",
       "channel": "Lingualin",
-      "views": 2806574,
-      "likes": 52648,
+      "views": 2806627,
+      "likes": 52646,
       "duration": "PT37S",
       "thumbnail_url": "https://i.ytimg.com/vi/Rb5oK6xea0U/maxresdefault.jpg"
     },
@@ -68,8 +68,8 @@
       "video_id": "-pGNBb8M3LQ",
       "title": "A Beginner's Guide to Desmos on the SAT Math",
       "channel": "LearnSATMath",
-      "views": 2719522,
-      "likes": 122791,
+      "views": 2719533,
+      "likes": 122792,
       "duration": "PT17M4S",
       "thumbnail_url": "https://i.ytimg.com/vi/-pGNBb8M3LQ/maxresdefault.jpg"
     },
@@ -78,7 +78,7 @@
       "video_id": "HQc-54hQ8kw",
       "title": "How To Solve The Hardest Easy Geometry Problem",
       "channel": "MindYourDecisions",
-      "views": 2356354,
+      "views": 2356365,
       "likes": 32185,
       "duration": "PT8M5S",
       "thumbnail_url": "https://i.ytimg.com/vi/HQc-54hQ8kw/maxresdefault.jpg"
@@ -88,20 +88,20 @@
       "video_id": "1bTkbmHx944",
       "title": "All of SAT Math Explained in 26 Minutes",
       "channel": "LearnSATMath",
-      "views": 2348392,
+      "views": 2348536,
       "likes": 83430,
       "duration": "PT26M50S",
       "thumbnail_url": "https://i.ytimg.com/vi/1bTkbmHx944/maxresdefault.jpg"
     },
     {
       "query": "desmos math trick",
-      "video_id": "jCT0jTVzKy0",
-      "title": "The only SAT Math Desmos Guide you'll ever need",
-      "channel": "LearnSATMath",
-      "views": 1303628,
-      "likes": 33301,
-      "duration": "PT33M38S",
-      "thumbnail_url": "https://i.ytimg.com/vi/jCT0jTVzKy0/maxresdefault.jpg"
+      "video_id": "DtdgfXnXN24",
+      "title": "I accidentally cheated on the SAT, so I told the proctor",
+      "channel": "CrocPrep",
+      "views": 2254106,
+      "likes": 41197,
+      "duration": "PT22S",
+      "thumbnail_url": "https://i.ytimg.com/vi/DtdgfXnXN24/maxresdefault.jpg"
     }
   ],
   "youtube_autocomplete_suggestions": {
@@ -121,7 +121,7 @@
       "viral math puzzle",
       "puzzles and brain teasers",
       "puzzles or riddles",
-      "math puzzles and riddles"
+      "puzzles and riddles in maths"
     ]
   },
   "already_published_channel_titles_checked": 30

@@ -17,7 +17,8 @@
     "desmos3d_long_ep007",
     "desmos3d_long_ep008",
     "desmos3d_long_ep009",
-    "desmos3d_long_ep010"
+    "desmos3d_long_ep010",
+    "desmos3d_long_ep011"
   ],
   "published_ids_short": [
     "viral_geom_01_circle_radius",
@@ -651,6 +652,13 @@
       "blueprint_id": "short_aft_desmos3d_ep021",
       "video_id": "bVenF42gEfw",
       "title": "Mega 4D Dodecahedron #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-31T20:30:22.682202+00:00",
+      "format": "long",
+      "blueprint_id": "desmos3d_long_ep011",
+      "video_id": "AIZIJ2NgCzk",
+      "title": "The Golden Ratio Solid: Regular Dodecahedron in Desmos (Full Visual & Equation Breakdown)"
     }
   ]
 }
