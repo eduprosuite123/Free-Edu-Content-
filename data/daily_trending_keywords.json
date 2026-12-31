@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-31T20:26:21.123004+00:00",
+  "last_updated_utc": "2026-12-31T20:40:19.441015+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -128,7 +128,10 @@
         "ap stats formula sheet given"
       ],
       "youtube_queries": [
-        "ap stats normal cdf"
+        "ap stats normal cdf",
+        "stats hypothesis testing (p-value method)",
+        "ap stats hypothesis testing review",
+        "ap stats hypothesis testing"
       ],
       "top_hook": "Ap Stats Normalcdf"
     },
@@ -144,6 +147,8 @@
         "programmatic seo tutorial",
         "programmatic seo wordpress",
         "programmatic seo webflow",
+        "programmatic seo with ai",
+        "programmatic seo case study",
         "sitemap google search console",
         "sitemap url google search console"
       ],
