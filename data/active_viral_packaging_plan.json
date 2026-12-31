@@ -1,51 +1,55 @@
 {
-  "generated_at_utc": "2026-12-31T11:35:04.609169+00:00",
+  "generated_at_utc": "2026-12-31T17:14:06.490896+00:00",
   "format": "short",
-  "blueprint_id": "short_morn_circle_022_9x2_r17",
-  "category": "Geometry Puzzle",
+  "blueprint_id": "short_aft_desmos3d_ep021",
+  "category": "Desmos 3D Art",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "99% FAIL THIS",
-    "focal_label": "R = ?",
-    "sub_tag": "9x2 CORNER",
-    "theme": "red_gold",
-    "visual_type": "corner_rectangle_circle"
+    "badge_top": "DESMOS 3D",
+    "focal_label": "WATCH THIS!",
+    "sub_tag": "120-CELL COORDI",
+    "theme": "purple_cyan",
+    "visual_type": "desmos_3d_parametric"
   },
-  "title": "Find Radius R (9x2 Corner Puzzle #22) #Shorts",
-  "short_hook": "A 9 by 2 rectangle sits in the corner. Find circle radius R in 10 seconds!",
+  "title": "Mega 4D Dodecahedron #Shorts",
+  "short_hook": "Watch how pure calculus builds Mega 4D Dodecahedron in Desmos!",
   "desmos_expressions": [
-    "(x - 17)^2 + (y - 17)^2 = 289"
+    "K_1 = 4.0",
+    "K_2 = 5.0",
+    "A = 0.5",
+    "B = 0.8"
   ],
   "stages": [
     {
-      "stage_title": "Corner 9x2 Circle Puzzle",
-      "problem": "A 9 by 2 rectangle sits in the corner of a square. A tangent circle passes through (9, 2). Find radius R.",
-      "trap": "Guessing R by eye instead of drawing the right triangle to center (R, R).",
-      "proof": "By Pythagoras: (R - 9)^2 + (R - 2)^2 = R^2. Expanding gives the 8-15-17 right triangle, so R = 17!",
-      "visual_mode": "corner_rectangle_circle",
+      "stage_title": "Mega 4D Dodecahedron",
+      "problem": "How does Desmos plot Mega 4D Dodecahedron using parametric equations?",
+      "trap": "Assuming graphing calculators only draw flat 2D functions.",
+      "proof": "Exploring Mega 4D Dodecahedron teaches multivariable calculus and computer graphics principles, showing how linear transformations and perspective projections translate higher-dimensional coordinate geometry into interactive visuals.",
+      "visual_mode": "desmos_3d_parametric",
       "params": {
-        "w": 9,
-        "h": 2,
-        "R": 17
+        "seed": 21
       }
     }
   ],
   "competitor_reference": {
     "query": "viral math puzzle geometry",
-    "video_id": "ZzrViqtQ3qk",
-    "title": "Math Puzzle/Brain Test/innovative ideas #education #school #students #short #youtubeshorts #maths",
-    "channel": "Jashu Teacher ",
-    "views": 106264808,
-    "likes": 961509,
-    "duration": "PT47S",
-    "thumbnail_url": "https://i.ytimg.com/vi/ZzrViqtQ3qk/maxresdefault.jpg"
+    "video_id": "DvQgpfrI4Ag",
+    "title": "How do we fit the little triangle into the frame?#Puzzles #IQ #iqtest",
+    "channel": "PuzzleHive",
+    "views": 13115961,
+    "likes": 200564,
+    "duration": "PT1M2S",
+    "thumbnail_url": "https://i.ytimg.com/vi/DvQgpfrI4Ag/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [],
+  "autocomplete_keywords": [
+    "desmos 3d graph",
+    "desmos 3d"
+  ],
   "chapters": [
-    "00:00 - Corner 9x2 Circle Puzzle"
+    "00:00 - Mega 4D Dodecahedron"
   ]
 }
