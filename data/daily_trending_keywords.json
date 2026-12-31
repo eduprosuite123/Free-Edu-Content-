@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-30T23:54:57.861808+00:00",
+  "last_updated_utc": "2026-12-31T00:20:11.581468+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -127,6 +127,7 @@
         "ap stats formula sheet given"
       ],
       "youtube_queries": [
+        "stats hypothesis testing (p-value method)",
         "ap stats hypothesis testing review",
         "ap stats hypothesis testing"
       ],
@@ -141,12 +142,14 @@
         "self hosted segment"
       ],
       "youtube_queries": [
+        "programmatic seo webflow",
+        "programmatic seo tutorial",
+        "programmatic seo wordpress",
         "programmatic seo with ai",
         "programmatic seo case study",
-        "sitemap wordpress google search console",
-        "how to add sitemap on google search console",
-        "google search console sitemap",
-        "google search console sitemap blogger"
+        "sitemap google search console",
+        "submitting sitemap to google search console",
+        "sitemap url google search console"
       ],
       "top_hook": "Self Service Programmatic"
     }
