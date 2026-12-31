@@ -1,54 +1,37 @@
 {
-  "generated_at_utc": "2026-12-31T20:28:07.127844+00:00",
-  "format": "long",
-  "blueprint_id": "desmos3d_long_ep011",
-  "category": "3D Wireframe & Mesh Engines",
+  "generated_at_utc": "2026-12-31T21:50:34.717531+00:00",
+  "format": "short",
+  "blueprint_id": "short_night_trap_021_h26",
+  "category": "Interview Trap",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DESMOS 3D HACK",
-    "focal_label": "PURE MATH",
-    "sub_tag": "PLATONIC SOLIDS",
-    "theme": "gold_navy",
-    "visual_type": "desmos_3d_parametric"
+    "badge_top": "INTERVIEW TRAP",
+    "focal_label": "AREA = ?",
+    "sub_tag": "HYP=26, H=14",
+    "theme": "cyan_red",
+    "visual_type": "impossible_triangle"
   },
-  "title": "The Golden Ratio Solid: Regular Dodecahedron in Desmos (Full Visual & Equation Breakdown)",
-  "short_hook": "Watch how pure calculus builds 3D Dodecahedron inside Desmos!",
+  "title": "99% Miss This Triangle Trap (Hyp=26, H=14) #Shorts",
+  "short_hook": "A right triangle has hypotenuse 26 and height 14. What is its area?",
   "desmos_expressions": [
-    "\\phi = (1 + \\sqrt{5}) / 2"
+    "x^2 + y^2 = 169 {y >= 0}",
+    "y = 14"
   ],
   "stages": [
     {
-      "stage_title": "Visual Challenge: 3D Dodecahedron",
-      "problem": "How can we project 3D Dodecahedron onto a 2D Desmos plane using pure equations?",
-      "trap": "Trying to draw 3D surfaces manually without parametric angles and rotation matrices.",
-      "proof": "The regular dodecahedron has 20 vertices and 12 regular pentagonal faces. Its coordinates are beautifully tied to the golden ratio phi = (1 + sqrt(5))/2.",
-      "visual_mode": "desmos_3d_parametric",
+      "stage_title": "Thales Semicircle Trap",
+      "problem": "A right triangle has hypotenuse 26 and altitude 14. Find its area.",
+      "trap": "Multiplying 0.5 * 26 * 14 = 182 blindly!",
+      "proof": "Max height on a semicircle of diameter 26 is radius 13! Since 14 > 13, this triangle is geometrically IMPOSSIBLE!",
+      "visual_mode": "impossible_triangle",
       "params": {
-        "seed": 11
-      }
-    },
-    {
-      "stage_title": "Step 2: Core Parametric & Rotation Equations",
-      "problem": "Examine the key math concepts behind Episode 11: Platonic Solids, Golden Ratio Coordinates, Icosahedral Symmetry.",
-      "trap": "Forgetting perspective depth scaling (Z + K2) when rotating around X and Z axes.",
-      "proof": "The dodecahedron is the quintessential Platonic solid of sacred geometry. Its twenty vertices are defined precisely by the golden ratio, phi. In Desmos, connecting these vertices yields twelve intersecting pentagons rotating seamlessly in three dimensions.",
-      "visual_mode": "desmos_3d_parametric",
-      "params": {
-        "seed": 18
-      }
-    },
-    {
-      "stage_title": "Step 3: Interactive Slider & Exam Intuition",
-      "problem": "How does changing parameters A and B transform the projected geometry?",
-      "trap": "Treating 3D projections as static drawings instead of dynamic matrix transformations.",
-      "proof": "Animating rotation sliders A and B reveals hidden symmetries, intersections, and curvature properties immediately.",
-      "visual_mode": "desmos_3d_parametric",
-      "params": {
-        "seed": 24
+        "hyp": 26,
+        "h": 14,
+        "max_h": 13
       }
     }
   ],
@@ -57,18 +40,17 @@
     "video_id": "DvQgpfrI4Ag",
     "title": "How do we fit the little triangle into the frame?#Puzzles #IQ #iqtest",
     "channel": "PuzzleHive",
-    "views": 13115981,
-    "likes": 200562,
+    "views": 13115988,
+    "likes": 200561,
     "duration": "PT1M2S",
     "thumbnail_url": "https://i.ytimg.com/vi/DvQgpfrI4Ag/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "desmos 3d graph",
-    "desmos 3d"
+    "altitude to the hypotenuse of a right triangle",
+    "right triangle altitude theorem",
+    "how to prove a triangle is a right triangle"
   ],
   "chapters": [
-    "00:00 - Visual Challenge: 3D Dodecahedron",
-    "00:51 - Step 2: Core Parametric & Rotation Equations",
-    "01:54 - Step 3: Interactive Slider & Exam Intuition"
+    "00:00 - Thales Semicircle Trap"
   ]
 }
