@@ -80,7 +80,8 @@
     "short_night_quad_019",
     "short_morn_semi_021_r60",
     "short_aft_desmos3d_ep020",
-    "short_night_oly_020_base6"
+    "short_night_oly_020_base6",
+    "short_morn_circle_022_9x2_r17"
   ],
   "records": [
     {
@@ -635,6 +636,13 @@
       "blueprint_id": "short_night_oly_020_base6",
       "video_id": "CjxDS82W90I",
       "title": "Olympiad Hack: 6^x + 36^x = 216^x! #Shorts"
+    },
+    {
+      "published_at_utc": "2026-12-31T11:35:33.075929+00:00",
+      "format": "short",
+      "blueprint_id": "short_morn_circle_022_9x2_r17",
+      "video_id": "qUN31sGDOo4",
+      "title": "Find Radius R (9x2 Corner Puzzle #22) #Shorts"
     }
   ]
 }
