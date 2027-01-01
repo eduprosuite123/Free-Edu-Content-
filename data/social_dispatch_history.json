@@ -1,12 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-12-18T23:26:07.240845+00:00",
-    "slot_id": "youtube_shorts",
-    "platform": "YouTube",
-    "type": "Shorts",
-    "mode": "live"
-  },
-  {
     "timestamp_utc": "2026-12-18T23:56:03.766877+00:00",
     "slot_id": "youtube_shorts",
     "platform": "YouTube",
@@ -1394,6 +1387,13 @@
   },
   {
     "timestamp_utc": "2027-01-01T20:20:07.202009+00:00",
+    "slot_id": "bluesky_2",
+    "platform": "Bluesky",
+    "type": "Resource Link",
+    "mode": "live"
+  },
+  {
+    "timestamp_utc": "2027-01-01T20:42:47.494153+00:00",
     "slot_id": "bluesky_2",
     "platform": "Bluesky",
     "type": "Resource Link",
