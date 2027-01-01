@@ -1,12 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-12-18T19:38:02.128125+00:00",
-    "slot_id": "youtube_long",
-    "platform": "YouTube",
-    "type": "Long Video",
-    "mode": "live"
-  },
-  {
     "timestamp_utc": "2026-12-18T21:02:48.193783+00:00",
     "slot_id": "bluesky_2",
     "platform": "Bluesky",
@@ -1394,6 +1387,13 @@
   },
   {
     "timestamp_utc": "2027-01-01T03:38:42.141504+00:00",
+    "slot_id": "threads_night",
+    "platform": "Threads",
+    "type": "Night Recap",
+    "mode": "live"
+  },
+  {
+    "timestamp_utc": "2027-01-01T03:55:38.844585+00:00",
     "slot_id": "threads_night",
     "platform": "Threads",
     "type": "Night Recap",

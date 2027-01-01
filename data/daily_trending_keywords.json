@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2027-01-01T03:38:15.861659+00:00",
+  "last_updated_utc": "2027-01-01T03:55:09.240109+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -23,15 +23,15 @@
         "journeyman electrician exam 2023",
         "journeyman electrician exam prep",
         "nec box fill calculations",
-        "nec conduit fill calculations",
         "box fill calculations mike holt",
+        "nec 2020 box fill",
         "conduit bending formulas",
         "conduit bending calculations",
         "electrician apprenticeship test study guide",
         "electrician apprenticeship aptitude test",
         "electrical apprenticeship assessment test",
-        "electrician apprenticeship aptitude test study guide",
-        "electrician apprenticeship test prep"
+        "electrician apprenticeship test prep",
+        "electrical apprenticeship aptitude test"
       ],
       "top_hook": "Master Electrician Exam Prep 2026"
     },
@@ -55,10 +55,8 @@
         "journeyman plumber practice exam",
         "plumbing journeyman test prep",
         "journeyman plumbing test questions",
-        "plumbing 45 degree offset",
         "upc code problem",
         "upc number check digit",
-        "upc code without sms",
         "upc code"
       ],
       "top_hook": "Master Plumber Exam Study Guide"
@@ -110,7 +108,8 @@
       ],
       "youtube_queries": [
         "ap calculus fundamental theorem of calculus",
-        "ap calc ab fundamental theorem of calculus"
+        "ap calc ab fundamental theorem of calculus",
+        "calculus fundamental theorem of calculus"
       ],
       "top_hook": "Ap Calculus Ab Review Sheet Pdf"
     },
@@ -129,9 +128,9 @@
       ],
       "youtube_queries": [
         "ap stats normal cdf",
-        "stats hypothesis testing (p-value method)",
         "ap stats hypothesis testing review",
-        "ap stats hypothesis testing"
+        "ap stats hypothesis testing",
+        "p value approach hypothesis testing"
       ],
       "top_hook": "Ap Stats Normalcdf"
     },
