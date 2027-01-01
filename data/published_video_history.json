@@ -18,7 +18,8 @@
     "desmos3d_long_ep008",
     "desmos3d_long_ep009",
     "desmos3d_long_ep010",
-    "desmos3d_long_ep011"
+    "desmos3d_long_ep011",
+    "desmos3d_long_ep012"
   ],
   "published_ids_short": [
     "viral_geom_01_circle_radius",
@@ -675,6 +676,13 @@
       "blueprint_id": "short_morn_semi_023_r65",
       "video_id": "wxy8eGfKzr8",
       "title": "Square Inside Semicircle (R=65) #Shorts"
+    },
+    {
+      "published_at_utc": "2027-01-01T20:46:18.771035+00:00",
+      "format": "long",
+      "blueprint_id": "desmos3d_long_ep012",
+      "video_id": "EBkJ0wJhyvw",
+      "title": "20 Triangular Faces: The Regular Icosahedron in Desmos (Full Visual & Equation Breakdown)"
     }
   ]
 }

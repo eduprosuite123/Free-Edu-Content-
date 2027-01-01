@@ -1,35 +1,54 @@
 {
-  "generated_at_utc": "2027-01-01T11:51:34.366442+00:00",
-  "format": "short",
-  "blueprint_id": "short_morn_semi_023_r65",
-  "category": "Geometry Puzzle",
+  "generated_at_utc": "2027-01-01T20:44:22.012855+00:00",
+  "format": "long",
+  "blueprint_id": "desmos3d_long_ep012",
+  "category": "3D Wireframe & Mesh Engines",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "10-SEC PUZZLE",
-    "focal_label": "AREA = ?",
-    "sub_tag": "R = 65",
-    "theme": "gold_navy",
-    "visual_type": "square_in_semicircle"
+    "badge_top": "DESMOS 3D HACK",
+    "focal_label": "PURE MATH",
+    "sub_tag": "DUAL POLYHEDRA",
+    "theme": "purple_cyan",
+    "visual_type": "desmos_3d_parametric"
   },
-  "title": "Square Inside Semicircle (R=65) #Shorts",
-  "short_hook": "A square sits inside a semicircle of radius 65. What is its exact area?",
+  "title": "20 Triangular Faces: The Regular Icosahedron in Desmos (Full Visual & Equation Breakdown)",
+  "short_hook": "Watch how pure calculus builds 3D Icosahedron inside Desmos!",
   "desmos_expressions": [
-    "x^2 + y^2 = 4225 {y >= 0}"
+    "\\phi = (1 + \\sqrt{5}) / 2"
   ],
   "stages": [
     {
-      "stage_title": "Semicircle Square R=65",
-      "problem": "A square is inscribed in a semicircle of radius R = 65. Find the exact area of the square.",
-      "trap": "Solving for irrational side length s first.",
-      "proof": "From (s/2)^2 + s^2 = R^2, we get (5/4)*s^2 = 65^2. Thus Area = s^2 = 0.8 * 4225 = 3380!",
-      "visual_mode": "square_in_semicircle",
+      "stage_title": "Visual Challenge: 3D Icosahedron",
+      "problem": "How can we project 3D Icosahedron onto a 2D Desmos plane using pure equations?",
+      "trap": "Trying to draw 3D surfaces manually without parametric angles and rotation matrices.",
+      "proof": "The icosahedron has 12 vertices formed by three mutually perpendicular golden rectangles. It is the dual polyhedron to the dodecahedron.",
+      "visual_mode": "desmos_3d_parametric",
       "params": {
-        "R": 65,
-        "area": 3380
+        "seed": 12
+      }
+    },
+    {
+      "stage_title": "Step 2: Core Parametric & Rotation Equations",
+      "problem": "Examine the key math concepts behind Episode 12: Dual Polyhedra, Golden Rectangles, Equilateral Triangles.",
+      "trap": "Forgetting perspective depth scaling (Z + K2) when rotating around X and Z axes.",
+      "proof": "Three golden rectangles placed mutually perpendicular to each other form the twelve vertices of the regular icosahedron. Connecting these points reveals twenty equilateral triangular faces, demonstrating the supreme elegance of three-dimensional symmetry.",
+      "visual_mode": "desmos_3d_parametric",
+      "params": {
+        "seed": 19
+      }
+    },
+    {
+      "stage_title": "Step 3: Interactive Slider & Exam Intuition",
+      "problem": "How does changing parameters A and B transform the projected geometry?",
+      "trap": "Treating 3D projections as static drawings instead of dynamic matrix transformations.",
+      "proof": "Animating rotation sliders A and B reveals hidden symmetries, intersections, and curvature properties immediately.",
+      "visual_mode": "desmos_3d_parametric",
+      "params": {
+        "seed": 25
       }
     }
   ],
@@ -38,17 +57,18 @@
     "video_id": "nqNsSLdTmfY",
     "title": "Can you build a letter T with four pieces?#iqtest #puzzle",
     "channel": "PuzzleHive",
-    "views": 71628946,
-    "likes": 1255473,
+    "views": 71629134,
+    "likes": 1255468,
     "duration": "PT1M2S",
     "thumbnail_url": "https://i.ytimg.com/vi/nqNsSLdTmfY/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "square inscribed in a triangle",
-    "square inscribed in a circle",
-    "construct square inscribed in a circle"
+    "desmos 3d graph",
+    "desmos 3d"
   ],
   "chapters": [
-    "00:00 - Semicircle Square R=65"
+    "00:00 - Visual Challenge: 3D Icosahedron",
+    "00:49 - Step 2: Core Parametric & Rotation Equations",
+    "01:50 - Step 3: Interactive Slider & Exam Intuition"
   ]
 }
