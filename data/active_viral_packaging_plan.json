@@ -1,54 +1,36 @@
 {
-  "generated_at_utc": "2027-01-01T20:44:22.012855+00:00",
-  "format": "long",
-  "blueprint_id": "desmos3d_long_ep012",
-  "category": "3D Wireframe & Mesh Engines",
+  "generated_at_utc": "2027-01-01T22:11:22.779123+00:00",
+  "format": "short",
+  "blueprint_id": "short_night_quad_022",
+  "category": "SAT Algebra Hack",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "DESMOS 3D HACK",
-    "focal_label": "PURE MATH",
-    "sub_tag": "DUAL POLYHEDRA",
-    "theme": "purple_cyan",
-    "visual_type": "desmos_3d_parametric"
+    "badge_top": "5-SEC SAT HACK",
+    "focal_label": "x^2-28x+192",
+    "sub_tag": "NO FORMULA!",
+    "theme": "emerald_dark",
+    "visual_type": "parabola_symmetry"
   },
-  "title": "20 Triangular Faces: The Regular Icosahedron in Desmos (Full Visual & Equation Breakdown)",
-  "short_hook": "Watch how pure calculus builds 3D Icosahedron inside Desmos!",
+  "title": "Solve x^2-28x+192=0 in 5 Seconds! #Shorts",
+  "short_hook": "Solve x squared minus 28 x plus 192 equals 0 without the quadratic formula!",
   "desmos_expressions": [
-    "\\phi = (1 + \\sqrt{5}) / 2"
+    "y = x^2 - 28x + 192"
   ],
   "stages": [
     {
-      "stage_title": "Visual Challenge: 3D Icosahedron",
-      "problem": "How can we project 3D Icosahedron onto a 2D Desmos plane using pure equations?",
-      "trap": "Trying to draw 3D surfaces manually without parametric angles and rotation matrices.",
-      "proof": "The icosahedron has 12 vertices formed by three mutually perpendicular golden rectangles. It is the dual polyhedron to the dodecahedron.",
-      "visual_mode": "desmos_3d_parametric",
+      "stage_title": "Symmetry Quadratic Trick",
+      "problem": "Solve x^2 - 28x + 192 = 0 in 5 seconds.",
+      "trap": "Plugging huge numbers into b^2 - 4ac.",
+      "proof": "Midpoint is 14. Solve (14-u)(14+u) = 192, so 196 - u^2 = 192, giving u = 2. Roots are 12 and 16!",
+      "visual_mode": "parabola_symmetry",
       "params": {
-        "seed": 12
-      }
-    },
-    {
-      "stage_title": "Step 2: Core Parametric & Rotation Equations",
-      "problem": "Examine the key math concepts behind Episode 12: Dual Polyhedra, Golden Rectangles, Equilateral Triangles.",
-      "trap": "Forgetting perspective depth scaling (Z + K2) when rotating around X and Z axes.",
-      "proof": "Three golden rectangles placed mutually perpendicular to each other form the twelve vertices of the regular icosahedron. Connecting these points reveals twenty equilateral triangular faces, demonstrating the supreme elegance of three-dimensional symmetry.",
-      "visual_mode": "desmos_3d_parametric",
-      "params": {
-        "seed": 19
-      }
-    },
-    {
-      "stage_title": "Step 3: Interactive Slider & Exam Intuition",
-      "problem": "How does changing parameters A and B transform the projected geometry?",
-      "trap": "Treating 3D projections as static drawings instead of dynamic matrix transformations.",
-      "proof": "Animating rotation sliders A and B reveals hidden symmetries, intersections, and curvature properties immediately.",
-      "visual_mode": "desmos_3d_parametric",
-      "params": {
-        "seed": 25
+        "mid": 14,
+        "u": 2,
+        "c": 192
       }
     }
   ],
@@ -57,18 +39,13 @@
     "video_id": "nqNsSLdTmfY",
     "title": "Can you build a letter T with four pieces?#iqtest #puzzle",
     "channel": "PuzzleHive",
-    "views": 71629134,
+    "views": 71629136,
     "likes": 1255468,
     "duration": "PT1M2S",
     "thumbnail_url": "https://i.ytimg.com/vi/nqNsSLdTmfY/maxresdefault.jpg"
   },
-  "autocomplete_keywords": [
-    "desmos 3d graph",
-    "desmos 3d"
-  ],
+  "autocomplete_keywords": [],
   "chapters": [
-    "00:00 - Visual Challenge: 3D Icosahedron",
-    "00:49 - Step 2: Core Parametric & Rotation Equations",
-    "01:50 - Step 3: Interactive Slider & Exam Intuition"
+    "00:00 - Symmetry Quadratic Trick"
   ]
 }
