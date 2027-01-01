@@ -1,56 +1,54 @@
 {
-  "generated_at_utc": "2026-12-31T21:50:34.717531+00:00",
+  "generated_at_utc": "2027-01-01T11:51:34.366442+00:00",
   "format": "short",
-  "blueprint_id": "short_night_trap_021_h26",
-  "category": "Interview Trap",
+  "blueprint_id": "short_morn_semi_023_r65",
+  "category": "Geometry Puzzle",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "INTERVIEW TRAP",
+    "badge_top": "10-SEC PUZZLE",
     "focal_label": "AREA = ?",
-    "sub_tag": "HYP=26, H=14",
-    "theme": "cyan_red",
-    "visual_type": "impossible_triangle"
+    "sub_tag": "R = 65",
+    "theme": "gold_navy",
+    "visual_type": "square_in_semicircle"
   },
-  "title": "99% Miss This Triangle Trap (Hyp=26, H=14) #Shorts",
-  "short_hook": "A right triangle has hypotenuse 26 and height 14. What is its area?",
+  "title": "Square Inside Semicircle (R=65) #Shorts",
+  "short_hook": "A square sits inside a semicircle of radius 65. What is its exact area?",
   "desmos_expressions": [
-    "x^2 + y^2 = 169 {y >= 0}",
-    "y = 14"
+    "x^2 + y^2 = 4225 {y >= 0}"
   ],
   "stages": [
     {
-      "stage_title": "Thales Semicircle Trap",
-      "problem": "A right triangle has hypotenuse 26 and altitude 14. Find its area.",
-      "trap": "Multiplying 0.5 * 26 * 14 = 182 blindly!",
-      "proof": "Max height on a semicircle of diameter 26 is radius 13! Since 14 > 13, this triangle is geometrically IMPOSSIBLE!",
-      "visual_mode": "impossible_triangle",
+      "stage_title": "Semicircle Square R=65",
+      "problem": "A square is inscribed in a semicircle of radius R = 65. Find the exact area of the square.",
+      "trap": "Solving for irrational side length s first.",
+      "proof": "From (s/2)^2 + s^2 = R^2, we get (5/4)*s^2 = 65^2. Thus Area = s^2 = 0.8 * 4225 = 3380!",
+      "visual_mode": "square_in_semicircle",
       "params": {
-        "hyp": 26,
-        "h": 14,
-        "max_h": 13
+        "R": 65,
+        "area": 3380
       }
     }
   ],
   "competitor_reference": {
     "query": "viral math puzzle geometry",
-    "video_id": "DvQgpfrI4Ag",
-    "title": "How do we fit the little triangle into the frame?#Puzzles #IQ #iqtest",
+    "video_id": "nqNsSLdTmfY",
+    "title": "Can you build a letter T with four pieces?#iqtest #puzzle",
     "channel": "PuzzleHive",
-    "views": 13115988,
-    "likes": 200561,
+    "views": 71628946,
+    "likes": 1255473,
     "duration": "PT1M2S",
-    "thumbnail_url": "https://i.ytimg.com/vi/DvQgpfrI4Ag/maxresdefault.jpg"
+    "thumbnail_url": "https://i.ytimg.com/vi/nqNsSLdTmfY/maxresdefault.jpg"
   },
   "autocomplete_keywords": [
-    "altitude to the hypotenuse of a right triangle",
-    "right triangle altitude theorem",
-    "how to prove a triangle is a right triangle"
+    "square inscribed in a triangle",
+    "square inscribed in a circle",
+    "construct square inscribed in a circle"
   ],
   "chapters": [
-    "00:00 - Thales Semicircle Trap"
+    "00:00 - Semicircle Square R=65"
   ]
 }

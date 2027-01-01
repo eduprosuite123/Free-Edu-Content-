@@ -84,7 +84,8 @@
     "short_night_oly_020_base6",
     "short_morn_circle_022_9x2_r17",
     "short_aft_desmos3d_ep021",
-    "short_night_trap_021_h26"
+    "short_night_trap_021_h26",
+    "short_morn_semi_023_r65"
   ],
   "records": [
     {
@@ -667,6 +668,13 @@
       "blueprint_id": "short_night_trap_021_h26",
       "video_id": "dyD_UzLWxLE",
       "title": "99% Miss This Triangle Trap (Hyp=26, H=14) #Shorts"
+    },
+    {
+      "published_at_utc": "2027-01-01T11:52:06.618562+00:00",
+      "format": "short",
+      "blueprint_id": "short_morn_semi_023_r65",
+      "video_id": "wxy8eGfKzr8",
+      "title": "Square Inside Semicircle (R=65) #Shorts"
     }
   ]
 }
