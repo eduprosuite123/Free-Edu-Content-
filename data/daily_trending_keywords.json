@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2027-01-02T02:49:08.925392+00:00",
+  "last_updated_utc": "2027-01-02T03:12:48.830793+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -21,17 +21,15 @@
         "master electrician exam prep 2026",
         "journeyman electrician exam prep 2023",
         "journeyman electrician exam 2023",
-        "journeyman electrician practice test",
+        "journeyman electrician exam prep",
         "nec box fill calculations",
-        "nec conduit fill calculations",
         "box fill calculations mike holt",
-        "conduit bending formulas",
-        "conduit bending calculations",
+        "nec conduit fill calculations",
         "electrician apprenticeship test study guide",
         "electrician apprenticeship aptitude test",
         "electrical apprenticeship assessment test",
         "electrician apprenticeship test prep",
-        "electrician apprenticeship aptitude test study guide"
+        "electrical apprenticeship aptitude test"
       ],
       "top_hook": "Master Electrician Exam Prep 2026"
     },
@@ -51,10 +49,10 @@
       ],
       "youtube_queries": [
         "master plumber exam study guide philippines",
-        "journeyman plumber test prep",
-        "journeyman plumber practice exam",
-        "plumbing journeyman test prep",
-        "journeyman plumbing test questions"
+        "plumbing 45 degree offset",
+        "upc code problem",
+        "upc number check digit",
+        "upc code"
       ],
       "top_hook": "Master Plumber Exam Study Guide"
     },
@@ -75,7 +73,12 @@
         "epa certification test answers",
         "epa 608 type 2 practice test",
         "hvac vacuum micron gauge",
-        "hvac vacuum pump oil"
+        "hvac vacuum pump oil",
+        "hvac vacuum pump not working",
+        "epa 608 core test answers",
+        "epa core test answers",
+        "epa 608 exam practice questions",
+        "epa 608 type 1 test answers"
       ],
       "top_hook": "Epa 608 Universal Practice Test Pdf"
     },
@@ -100,8 +103,7 @@
       ],
       "youtube_queries": [
         "ap calculus fundamental theorem of calculus",
-        "ap calc bc integrals",
-        "proof for fundamental theorem of calculus"
+        "ap calc ab fundamental theorem of calculus"
       ],
       "top_hook": "Ap Calculus Ab Review Sheet Pdf"
     },
@@ -118,7 +120,10 @@
         "ap stats formula sheet pdf",
         "ap stats formula sheet given"
       ],
-      "youtube_queries": [],
+      "youtube_queries": [
+        "ap stats hypothesis testing review",
+        "ap stats hypothesis testing"
+      ],
       "top_hook": "Ap Stats Normalcdf"
     },
     "gitseo": {
@@ -136,8 +141,7 @@
         "programmatic seo with ai",
         "programmatic seo case study",
         "sitemap google search console",
-        "sitemap url google search console",
-        "submitting sitemap to google search console"
+        "sitemap url google search console"
       ],
       "top_hook": "Self Service Programmatic"
     }
