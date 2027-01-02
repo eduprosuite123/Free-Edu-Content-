@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2027-01-01T23:59:14.407544+00:00",
+  "last_updated_utc": "2027-01-02T00:28:31.883235+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -21,7 +21,7 @@
         "master electrician exam prep 2026",
         "journeyman electrician exam prep 2023",
         "journeyman electrician exam 2023",
-        "journeyman electrician practice test",
+        "journeyman electrician exam prep",
         "nec box fill calculations",
         "nec conduit fill calculations",
         "box fill calculations mike holt",
@@ -55,7 +55,11 @@
         "journeyman plumber practice exam",
         "plumbing journeyman test prep",
         "journeyman plumbing test questions",
-        "plumbing math formulas"
+        "plumbing 45 degree offset",
+        "upc code problem",
+        "upc number check digit",
+        "upc code without sms",
+        "upc code"
       ],
       "top_hook": "Master Plumber Exam Study Guide"
     },
@@ -77,7 +81,6 @@
         "epa 608 type 2 practice test",
         "hvac vacuum micron gauge",
         "hvac vacuum pump oil",
-        "vg200 digital vacuum gauge",
         "epa 608 core test answers",
         "epa core test answers",
         "epa 608 exam practice questions",
@@ -132,22 +135,17 @@
     },
     "gitseo": {
       "badge": "GITSEO PROGRAMMATIC ENGINE",
-      "google_queries": [
-        "self service programmatic",
-        "self serve programmatic",
-        "self hosted productivity",
-        "self hosted segment"
-      ],
+      "google_queries": [],
       "youtube_queries": [
         "programmatic seo tutorial",
         "programmatic seo webflow",
         "programmatic seo wordpress",
         "programmatic seo with ai",
-        "programmatic seo case study",
+        "programmatic seo course",
         "sitemap google search console",
         "sitemap url google search console"
       ],
-      "top_hook": "Self Service Programmatic"
+      "top_hook": "Programmatic Seo Github Pages"
     }
   }
 }
