@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2027-01-02T00:28:31.883235+00:00",
+  "last_updated_utc": "2027-01-02T01:26:40.009905+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -21,7 +21,7 @@
         "master electrician exam prep 2026",
         "journeyman electrician exam prep 2023",
         "journeyman electrician exam 2023",
-        "journeyman electrician exam prep",
+        "journeyman electrician practice test",
         "nec box fill calculations",
         "nec conduit fill calculations",
         "box fill calculations mike holt",
@@ -135,17 +135,22 @@
     },
     "gitseo": {
       "badge": "GITSEO PROGRAMMATIC ENGINE",
-      "google_queries": [],
+      "google_queries": [
+        "self service programmatic",
+        "self serve programmatic",
+        "self hosted productivity",
+        "self hosted segment"
+      ],
       "youtube_queries": [
         "programmatic seo tutorial",
         "programmatic seo webflow",
         "programmatic seo wordpress",
         "programmatic seo with ai",
-        "programmatic seo course",
+        "programmatic seo case study",
         "sitemap google search console",
         "sitemap url google search console"
       ],
-      "top_hook": "Programmatic Seo Github Pages"
+      "top_hook": "Self Service Programmatic"
     }
   }
 }
