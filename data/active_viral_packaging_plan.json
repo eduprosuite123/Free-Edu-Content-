@@ -1,36 +1,36 @@
 {
-  "generated_at_utc": "2027-01-01T22:11:22.779123+00:00",
+  "generated_at_utc": "2027-01-02T10:50:06.280175+00:00",
   "format": "short",
-  "blueprint_id": "short_night_quad_022",
-  "category": "SAT Algebra Hack",
+  "blueprint_id": "short_morn_circle_024_8x4_r20",
+  "category": "Geometry Puzzle",
   "packaging_order": [
     "1. THUMBNAIL FIRST (1280x720 high-contrast focal diagram, 2-4 words max)",
     "2. MATCHED TITLE (Curiosity gap without repeating badge verbatim)",
     "3. PROMISE-ALIGNED CONTENT (0-5s shows thumbnail diagram immediately)"
   ],
   "thumbnail": {
-    "badge_top": "5-SEC SAT HACK",
-    "focal_label": "x^2-28x+192",
-    "sub_tag": "NO FORMULA!",
-    "theme": "emerald_dark",
-    "visual_type": "parabola_symmetry"
+    "badge_top": "99% FAIL THIS",
+    "focal_label": "R = ?",
+    "sub_tag": "8x4 CORNER",
+    "theme": "red_gold",
+    "visual_type": "corner_rectangle_circle"
   },
-  "title": "Solve x^2-28x+192=0 in 5 Seconds! #Shorts",
-  "short_hook": "Solve x squared minus 28 x plus 192 equals 0 without the quadratic formula!",
+  "title": "Find Radius R (8x4 Corner Puzzle #24) #Shorts",
+  "short_hook": "A 8 by 4 rectangle sits in the corner. Find circle radius R in 10 seconds!",
   "desmos_expressions": [
-    "y = x^2 - 28x + 192"
+    "(x - 20)^2 + (y - 20)^2 = 400"
   ],
   "stages": [
     {
-      "stage_title": "Symmetry Quadratic Trick",
-      "problem": "Solve x^2 - 28x + 192 = 0 in 5 seconds.",
-      "trap": "Plugging huge numbers into b^2 - 4ac.",
-      "proof": "Midpoint is 14. Solve (14-u)(14+u) = 192, so 196 - u^2 = 192, giving u = 2. Roots are 12 and 16!",
-      "visual_mode": "parabola_symmetry",
+      "stage_title": "Corner 8x4 Circle Puzzle",
+      "problem": "A 8 by 4 rectangle sits in the corner of a square. A tangent circle passes through (8, 4). Find radius R.",
+      "trap": "Guessing R by eye instead of drawing the right triangle to center (R, R).",
+      "proof": "By Pythagoras: (R - 8)^2 + (R - 4)^2 = R^2. Expanding gives the 12-16-20 right triangle, so R = 20!",
+      "visual_mode": "corner_rectangle_circle",
       "params": {
-        "mid": 14,
-        "u": 2,
-        "c": 192
+        "w": 8,
+        "h": 4,
+        "R": 20
       }
     }
   ],
@@ -39,13 +39,13 @@
     "video_id": "nqNsSLdTmfY",
     "title": "Can you build a letter T with four pieces?#iqtest #puzzle",
     "channel": "PuzzleHive",
-    "views": 71629136,
+    "views": 71629257,
     "likes": 1255468,
     "duration": "PT1M2S",
     "thumbnail_url": "https://i.ytimg.com/vi/nqNsSLdTmfY/maxresdefault.jpg"
   },
   "autocomplete_keywords": [],
   "chapters": [
-    "00:00 - Symmetry Quadratic Trick"
+    "00:00 - Corner 8x4 Circle Puzzle"
   ]
 }

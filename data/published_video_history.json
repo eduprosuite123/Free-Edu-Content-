@@ -87,7 +87,8 @@
     "short_aft_desmos3d_ep021",
     "short_night_trap_021_h26",
     "short_morn_semi_023_r65",
-    "short_night_quad_022"
+    "short_night_quad_022",
+    "short_morn_circle_024_8x4_r20"
   ],
   "records": [
     {
@@ -691,6 +692,13 @@
       "blueprint_id": "short_night_quad_022",
       "video_id": "ugsdo8AjMUU",
       "title": "Solve x^2-28x+192=0 in 5 Seconds! #Shorts"
+    },
+    {
+      "published_at_utc": "2027-01-02T10:50:48.335728+00:00",
+      "format": "short",
+      "blueprint_id": "short_morn_circle_024_8x4_r20",
+      "video_id": "5DQoTreZ_50",
+      "title": "Find Radius R (8x4 Corner Puzzle #24) #Shorts"
     }
   ]
 }
