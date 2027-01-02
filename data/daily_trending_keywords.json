@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2027-01-02T03:12:48.830793+00:00",
+  "last_updated_utc": "2027-01-02T03:36:45.258544+00:00",
   "niche_count": 6,
   "products": {
     "electrical": {
@@ -23,13 +23,15 @@
         "journeyman electrician exam 2023",
         "journeyman electrician exam prep",
         "nec box fill calculations",
-        "box fill calculations mike holt",
         "nec conduit fill calculations",
+        "box fill calculations mike holt",
+        "conduit bending formulas",
+        "conduit bending calculations",
         "electrician apprenticeship test study guide",
         "electrician apprenticeship aptitude test",
         "electrical apprenticeship assessment test",
-        "electrician apprenticeship test prep",
-        "electrical apprenticeship aptitude test"
+        "electrician apprenticeship aptitude test study guide",
+        "electrician apprenticeship test prep"
       ],
       "top_hook": "Master Electrician Exam Prep 2026"
     },
@@ -49,9 +51,14 @@
       ],
       "youtube_queries": [
         "master plumber exam study guide philippines",
+        "journeyman plumber test prep",
+        "journeyman plumber practice exam",
+        "plumbing journeyman test prep",
+        "journeyman plumbing test questions",
         "plumbing 45 degree offset",
         "upc code problem",
         "upc number check digit",
+        "upc code without sms",
         "upc code"
       ],
       "top_hook": "Master Plumber Exam Study Guide"
@@ -74,7 +81,6 @@
         "epa 608 type 2 practice test",
         "hvac vacuum micron gauge",
         "hvac vacuum pump oil",
-        "hvac vacuum pump not working",
         "epa 608 core test answers",
         "epa core test answers",
         "epa 608 exam practice questions",
@@ -121,6 +127,7 @@
         "ap stats formula sheet given"
       ],
       "youtube_queries": [
+        "stats hypothesis testing (p-value method)",
         "ap stats hypothesis testing review",
         "ap stats hypothesis testing"
       ],
@@ -138,8 +145,6 @@
         "programmatic seo tutorial",
         "programmatic seo webflow",
         "programmatic seo wordpress",
-        "programmatic seo with ai",
-        "programmatic seo case study",
         "sitemap google search console",
         "sitemap url google search console"
       ],
